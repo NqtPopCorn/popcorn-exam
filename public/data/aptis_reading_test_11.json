@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 11,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Rescheduling a dental appointment & coffee",
+    "instruction": "Choose one word (A, B, or C) for each gap (1-5). The first one (0) has been done for you as an example.",
+    "text_with_gaps": "Hi Claire,\n\nI am really sorry, but I need to change our (0) _____ for Thursday morning. My dental clinic just called and asked to move my appointment (1) _____ ten o'clock instead of two. I cannot say no because it is very (2) _____ to get another slot this month. Would you (3) _____ meeting for coffee on Friday morning instead? That new bakery next to the station makes wonderful (4) _____ and sandwiches. Send me a quick text when you have a (5) _____ to check your diary.\n\nSee you soon,\nTom",
+    "example_gap_0": {
+      "options": {
+        "A": "plans",
+        "B": "shoes",
+        "C": "windows"
+      },
+      "correct_option": "A",
+      "correct_word": "plans"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "preposition",
+        "test_focus": "preposition of change/target time",
+        "options": {
+          "A": "to",
+          "B": "of",
+          "C": "from"
+        },
+        "correct_option": "A",
+        "answer_evidence": "move my appointment to ten o'clock instead of two",
+        "distractor_notes": "'move X to [new time]' requires 'to'; 'from' indicates the original time and 'of' does not express time rescheduling."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "adjective",
+        "test_focus": "contextual adjective",
+        "options": {
+          "A": "soft",
+          "B": "tall",
+          "C": "hard"
+        },
+        "correct_option": "C",
+        "answer_evidence": "it is very hard to get another slot this month",
+        "distractor_notes": "'soft' and 'tall' describe physical qualities, whereas 'hard' means difficult."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "polite request collocation",
+        "options": {
+          "A": "like",
+          "B": "mind",
+          "C": "wait"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Would you mind meeting for coffee on Friday morning instead?",
+        "distractor_notes": "'Would you mind + -ing' is the standard polite pattern; 'would you like' takes 'to + infinitive' and 'wait' does not fit."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "noun",
+        "test_focus": "contextual vocabulary",
+        "options": {
+          "A": "cakes",
+          "B": "trains",
+          "C": "pillows"
+        },
+        "correct_option": "A",
+        "answer_evidence": "That new bakery next to the station makes wonderful cakes and sandwiches.",
+        "distractor_notes": "'trains' and 'pillows' are plural nouns that a bakery does not make."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "noun",
+        "test_focus": "high-frequency collocation",
+        "options": {
+          "A": "plate",
+          "B": "minute",
+          "C": "street"
+        },
+        "correct_option": "B",
+        "answer_evidence": "when you have a minute to check your diary",
+        "distractor_notes": "'have a minute' means having a brief moment of free time; 'plate' and 'street' do not collocate."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal narrative",
+      "topic": "A weekend cycling adventure",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Early on Sunday morning, Marco and two college friends packed their backpacks and set off along the coastal bike path.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Fortunately, a friendly farmer who lived nearby lent them a spare inner tube and a strong hand pump."
+        },
+        {
+          "label": "B",
+          "text": "About halfway to the lighthouse, however, Marco rode over a sharp stone and heard a loud hiss from his back wheel."
+        },
+        {
+          "label": "C",
+          "text": "With the tyre fixed, they cycled the remaining ten kilometres and celebrated with hot soup by the harbour."
+        },
+        {
+          "label": "D",
+          "text": "For the first hour, the flat road and cool sea breeze made the ride feel effortless."
+        },
+        {
+          "label": "E",
+          "text": "They stopped immediately to inspect the puncture, only to realise nobody had remembered to bring a repair kit."
+        }
+      ],
+      "correct_order": [
+        "D",
+        "B",
+        "E",
+        "A",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'For the first hour' in D directly follows setting off early on Sunday morning in Sentence 0."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "logical_connector",
+          "explanation": "'About halfway to the lighthouse, however' in B contrasts the smooth first hour in D with the sudden flat tyre."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'the puncture' in E refers directly back to riding over a sharp stone and hearing a loud hiss from the wheel in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Fortunately' in A resolves the problem of having no repair kit introduced in E."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'With the tyre fixed' in C directly follows borrowing the spare inner tube and hand pump in A."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "historical sequence",
+      "topic": "How electric bicycles developed",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Although electric bicycles seem like a recent invention, the first patents for battery-powered bikes actually appeared in the 1890s.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "In the late 1990s, the arrival of lighter lithium-ion batteries finally solved that weight problem."
+        },
+        {
+          "label": "B",
+          "text": "Today, millions of commuters ride these modern e-bikes to climb steep hills without arriving at work exhausted."
+        },
+        {
+          "label": "C",
+          "text": "Those early machines used heavy lead batteries that ran out of power after just a few kilometres."
+        },
+        {
+          "label": "D",
+          "text": "As battery prices dropped further in the 2010s, manufacturers began hiding compact motors neatly inside the bicycle frame."
+        },
+        {
+          "label": "E",
+          "text": "Because of their bulk and short range, electric models remained rare curiosities for most of the twentieth century."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "E",
+        "A",
+        "D",
+        "B"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Those early machines' in C refers directly back to 'the first patents for battery-powered bikes... in the 1890s' in Sentence 0."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Because of their bulk and short range' in E refers directly to 'heavy lead batteries' and running out after a few kilometres in C."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'In the late 1990s' follows 'most of the twentieth century' in E, and 'that weight problem' refers back to 'bulk' in E."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'in the 2010s' and 'As battery prices dropped further' in D chronologically extend the lithium-ion breakthrough of the late 1990s in A."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today' and 'these modern e-bikes' in B bring the 2010s compact-motor designs in D into the present day."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Free time activities and hobbies",
+    "instruction": "Four people share their views on free time activities and hobbies. Read the texts (A-D) and match each question (1-7) to the correct person.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Hands-on maker who values unplugging from screens through slow craft work.",
+        "text": "Since I stare at spreadsheets for eight hours a day, the last thing I want in the evening is another glowing screen. Two years ago I took up woodworking in a tiny corner of my garage. Measuring timber, sanding edges, and building a simple bookshelf forces my mind to slow down completely. The tools were fairly pricey to buy at the start, yet finishing something solid that my family actually uses gives me a satisfaction no streaming service has ever matched."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Social hobbyist who chooses group activities primarily to build friendships outside work.",
+        "text": "When I relocated to a new city for my job, weekends felt painfully quiet until I joined a local board-game society and a Tuesday running club. For me, the activity itself matters far less than the conversations that happen around it. You do not need expensive equipment or natural talent to show up and laugh with strangers. Over the past year, almost all of my closest friends have come from those regular group meetups."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Critical observer who warns against turning relaxing pastimes into stressful side businesses.",
+        "text": "I used to love baking sourdough loaves on Sunday afternoons just to unwind. After friends praised my bread, I opened an online page and started taking paid weekend orders. Within three months, what had once been my favourite escape felt like an unpaid second job with strict deadlines and customer complaints. I shut the page down last autumn. Modern culture pressures everyone to monetise their passions, but some skills are much healthier when kept purely for pleasure."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Restless experimenter who prefers sampling short-term interests over mastering a single pursuit.",
+        "text": "People often admire friends who have practised the same instrument or sport for twenty years, yet sticking to one hobby has never appealed to me. Every few months I pick up something completely unfamiliar—last winter it was pottery, this spring it is birdwatching, and next month I plan to try beginner fencing. I know I will never reach an expert standard in any of them, but the thrill of being a clumsy beginner keeps my curiosity alive."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who stopped earning money from a hobby because it ruined their enjoyment?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Within three months, what had once been my favourite escape felt like an unpaid second job... I shut the page down last autumn.",
+        "paraphrase_mapping": "'stopped earning money' paraphrases 'started taking paid weekend orders... shut the page down'; 'ruined their enjoyment' paraphrases 'favourite escape felt like an unpaid second job'.",
+        "distractor_trap_notes": "Person A mentions 'pricey' tools and Person B mentions 'expensive equipment', neither involves earning money from a hobby."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who deliberately avoids hobbies that resemble their daily office routine?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Since I stare at spreadsheets for eight hours a day, the last thing I want in the evening is another glowing screen.",
+        "paraphrase_mapping": "'deliberately avoids hobbies that resemble their daily office routine' paraphrases 'stare at spreadsheets for eight hours a day, the last thing I want... is another glowing screen'.",
+        "distractor_trap_notes": "Person B mentions relocating for a job, not choosing a hobby to contrast with office screen time."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who values meeting people more than the specific pastime being done?",
+        "correct_person": "B",
+        "answer_evidence_quote": "For me, the activity itself matters far less than the conversations that happen around it.",
+        "paraphrase_mapping": "'meeting people' paraphrases 'conversations that happen around it' and 'closest friends'; 'more than the specific pastime' paraphrases 'activity itself matters far less'.",
+        "distractor_trap_notes": "Person C mentions 'friends praised my bread', but friends are not the primary reason C baked."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who happily accepts never becoming highly skilled at any single activity?",
+        "correct_person": "D",
+        "answer_evidence_quote": "I know I will never reach an expert standard in any of them, but the thrill of being a clumsy beginner keeps my curiosity alive.",
+        "paraphrase_mapping": "'happily accepts never becoming highly skilled' paraphrases 'know I will never reach an expert standard... thrill of being a clumsy beginner'.",
+        "distractor_trap_notes": "Person B says 'You do not need... natural talent to show up', which describes barrier to entry rather than intentionally avoiding mastery."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who criticises social expectations to turn personal interests into income?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Modern culture pressures everyone to monetise their passions, but some skills are much healthier when kept purely for pleasure.",
+        "paraphrase_mapping": "'criticises social expectations to turn personal interests into income' paraphrases 'Modern culture pressures everyone to monetise their passions'.",
+        "distractor_trap_notes": "Person D mentions what 'People often admire', which is about long-term commitment rather than making money."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who used organised leisure groups to overcome loneliness in an unfamiliar place?",
+        "correct_person": "B",
+        "answer_evidence_quote": "When I relocated to a new city for my job, weekends felt painfully quiet until I joined a local board-game society and a Tuesday running club.",
+        "paraphrase_mapping": "'overcome loneliness in an unfamiliar place' paraphrases 'relocated to a new city... weekends felt painfully quiet'; 'organised leisure groups' paraphrases 'board-game society and a Tuesday running club'.",
+        "distractor_trap_notes": "Person D uses the word 'unfamiliar' ('something completely unfamiliar'), referring to new hobbies rather than moving to a new city."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who regularly switches to fresh pursuits to stay mentally stimulated?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Every few months I pick up something completely unfamiliar... keeps my curiosity alive.",
+        "paraphrase_mapping": "'regularly switches to fresh pursuits' paraphrases 'Every few months I pick up something completely unfamiliar'; 'stay mentally stimulated' paraphrases 'keeps my curiosity alive'.",
+        "distractor_trap_notes": "Person A mentions 'forces my mind to slow down', focusing on relaxation through one craft rather than switching pursuits."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "The rise of independent podcasting",
+    "article_title": "Voices Without Gatekeepers: The Quiet Revolution of Independent Podcasts",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "Twenty years ago, reaching a national radio audience required a broadcast licence, an expensive studio, and the approval of network executives. Today, a teacher, a marine biologist, or a pair of local historians can record a thoughtful conversation at a kitchen table and publish it to listeners on six continents before dinner. Independent podcasting has quietly evolved from a niche hobby for technology enthusiasts into one of the most influential storytelling mediums of the twenty-first century.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "The rapid spread of independent audio owes much to a dramatic fall in technical barriers. A reliable USB microphone, free editing software, and low-cost hosting services now allow almost anyone to produce crisp, broadcast-quality sound without formal engineering training or studio rent. Equally crucial was the widespread adoption of smartphones and wireless earbuds, which turned daily commutes, gym workouts, and household chores into prime listening hours. Unlike video platforms that demand a viewer's undivided gaze, podcasts fit effortlessly into the background of busy lives, unlocking hours of screen-free attention.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains how affordable equipment and mobile listening habits fuelled podcasting's rapid expansion.",
+        "answer_evidence_quote": "The rapid spread of independent audio owes much to a dramatic fall in technical barriers.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions USB microphones, smartphones, and gym workouts as supporting details for the broader theme of accessible production and convenient consumption."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Traditional broadcast radio was built around broad appeal: a programme had to entertain hundreds of thousands of general listeners simultaneously or risk sudden cancellation. Independent podcasts flipped that commercial logic completely on its head. Because digital distribution costs barely increase with global reach, a series devoted exclusively to medieval architecture, amateur beekeeping, or regional folk music can thrive with just a few thousand devoted subscribers scattered across different continents. Rather than chasing fleeting mass ratings, independent creators cultivate tightly focused communities united by genuine, lasting curiosity.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Shows how podcasting enables specialised niche subjects to find dedicated global audiences.",
+        "answer_evidence_quote": "a series devoted exclusively to medieval architecture, amateur beekeeping, or regional folk music can thrive",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Contrasts traditional broadcast radio with podcasts, but never claims traditional radio stations have completely disappeared (unused Heading 8)."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Listeners frequently remark that favourite podcast hosts feel less like distant celebrities and more like familiar friends sharing a sofa. Audio researchers attribute this unusual closeness to the physical experience of hearing unscripted human voices directly inside one's ears, complete with pauses, spontaneous laughter, and occasional hesitation. Without bright television studios, flashy graphics, or rigid three-minute news segments, complex conversations can unfold at a natural human pace. That sense of unhurried intimacy builds remarkable listener loyalty, even when detailed episodes stretch well past ninety minutes.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Explores why conversational, unhurried audio creates an unusually personal bond with audiences.",
+        "answer_evidence_quote": "favourite podcast hosts feel less like distant celebrities and more like familiar friends sharing a sofa",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions ninety-minute episodes and television studios, which illustrate the wider point about conversational intimacy."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Although launching a show takes only an afternoon, sustaining one financially remains a formidable challenge. Most independent producers discover quickly that advertising networks rarely offer meaningful sponsorships until an episode consistently attracts tens of thousands of downloads. To stay afloat, many creators rely on direct listener memberships, subscriber-only bonus episodes, live theatre tours, or voluntary monthly tips. Even then, the hours spent researching guests, recording interviews, and editing audio often exceed a full-time job, leading thousands of promising shows to fade into silence after fewer than ten episodes.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Highlights the steep financial and workload difficulties that cause many independent shows to quit.",
+        "answer_evidence_quote": "Although launching a show takes only an afternoon, sustaining one financially remains a formidable challenge.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens by acknowledging how easy it is to launch before pivoting to the economic struggle of keeping a show alive."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "As podcasting matured into a lucrative global market, major streaming platforms and entertainment conglomerates began buying top independent shows and signing well-known celebrities to multi-million-dollar exclusive deals. Defenders of these corporate investments argue that generous studio budgets fund ambitious investigative journalism, rich orchestral sound design, and polished audio dramas that lone amateurs could never afford to produce on their own. Critics counter that walled-garden exclusives threaten the open RSS ecosystem that originally allowed small, unheard voices to compete alongside powerful media giants on equal footing.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Examines the tension between corporate money entering podcasting and the medium's open independent roots.",
+        "answer_evidence_quote": "major streaming platforms and entertainment conglomerates began buying top independent shows",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 4: Paragraph 4 covers individual creators' struggle to earn income, whereas Paragraph 5 addresses big corporate buyouts and industry consolidation."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While the absence of traditional editorial gatekeepers has democratised modern storytelling, it has also complicated urgent questions of factual accuracy and public accountability. Unlike established daily newspapers or national public broadcasters, independent shows rarely employ dedicated fact-checkers or legal reviewers before hitting publish. When charismatic hosts speak confidently on sensitive subjects such as preventive medicine, political history, or personal finance, everyday listeners may easily mistake an engaging tone for verified academic expertise. Distinguishing rigorous independent research from persuasive speculation increasingly falls on the ordinary audience itself.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Warns that removing editorial oversight makes it harder for listeners to verify factual reliability.",
+        "answer_evidence_quote": "independent shows rarely employ dedicated fact-checkers or legal reviewers before hitting publish",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'While the absence of traditional editorial gatekeepers has democratised storytelling' before pivoting to accuracy risks."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Despite mounting commercial pressures and a crowded directory, the open architecture of podcasting continues to evolve in surprising directions. Automated transcription, searchable archives, and multilingual dubbing tools are beginning to carry compelling regional stories across language barriers that once kept small producers strictly local. Meanwhile, schools, local museums, and community heritage groups increasingly use short audio documentaries to preserve endangered dialects and neighbourhood memories for future generations. Whatever shape the business model takes next, the core appeal of attentive listening shows no sign of fading.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Looks ahead to emerging translation tools and cultural uses expanding podcasting's future reach.",
+        "answer_evidence_quote": "the open architecture of podcasting continues to evolve in surprising directions",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 1 (past technological catalysts) by focusing on future innovations and cultural preservation."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Affordable tools and habits that sparked rapid growth"
+      },
+      {
+        "heading_id": 2,
+        "text": "How specialised topics find loyal global niches"
+      },
+      {
+        "heading_id": 3,
+        "text": "The unique personal bond of conversational audio"
+      },
+      {
+        "heading_id": 4,
+        "text": "Why many small creators struggle to stay afloat"
+      },
+      {
+        "heading_id": 5,
+        "text": "Corporate investment reshaping an open medium"
+      },
+      {
+        "heading_id": 6,
+        "text": "Reliability concerns without formal editorial checks"
+      },
+      {
+        "heading_id": 7,
+        "text": "New technologies and cultural roles on the horizon"
+      },
+      {
+        "heading_id": 8,
+        "text": "The total disappearance of traditional broadcast radio"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows 'traditional broadcast radio' from Paragraph 2 and the introduction, but no paragraph claims traditional radio has completely disappeared."
+  }
+}

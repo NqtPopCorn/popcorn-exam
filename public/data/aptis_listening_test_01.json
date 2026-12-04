@@ -1,0 +1,592 @@
+{
+  "metadata": {
+    "test_id": "aptis_listening_test_01",
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Listening",
+    "year": 2026,
+    "total_tasks": 17,
+    "total_recordings": 20,
+    "time_limit_minutes": 40,
+    "max_replays": 2
+  },
+  "part_1": [
+    {
+      "task_id": 1,
+      "cefr_level": "A1",
+      "context_prompt": "A woman is leaving a voicemail to reschedule a dental appointment. What time is her new appointment?",
+      "speakers": [
+        {
+          "role": "Caller",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-A"
+        }
+      ],
+      "transcript": "Hi, it's Claire calling about my dental check-up tomorrow. I was booked in for ten thirty, which usually works fine, but my train gets in late. Could we move it to two fifteen? Oh, sorry, I've just checked my diary and I have a meeting then. Let's make it three forty-five instead.",
+      "question": "What time is Claire's new dental appointment?",
+      "options": [
+        "A. 10:30",
+        "B. 2:15",
+        "C. 3:45"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "Let's make it three forty-five instead.",
+      "distractor_trap_type": "Self-Correction",
+      "distractor_notes": "A (10:30) is the original booked time cancelled due to a late train; B (2:15) is proposed first but immediately rejected with 'Oh, sorry, I've just checked my diary' due to a meeting clash."
+    },
+    {
+      "task_id": 2,
+      "cefr_level": "A1",
+      "context_prompt": "A shop assistant is telling a customer the final price of a jacket. How much does the customer pay?",
+      "speakers": [
+        {
+          "role": "Shop Assistant",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-B"
+        }
+      ],
+      "transcript": "Good afternoon! That blue rain jacket is normally sixty-five pounds, and we did have it marked down to fifty pounds earlier this week. Actually, because you're using your student loyalty card today, the system takes another five pounds off, so it's just forty-five pounds at the till.",
+      "question": "How much does the customer pay for the jacket?",
+      "options": [
+        "A. £45",
+        "B. £50",
+        "C. £65"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "so it's just forty-five pounds at the till.",
+      "distractor_trap_type": "Price-Calculation",
+      "distractor_notes": "C (£65) is the regular price; B (£50) was the earlier sale price before the extra £5 student loyalty discount introduced with 'Actually'."
+    },
+    {
+      "task_id": 3,
+      "cefr_level": "A1",
+      "context_prompt": "A man is calling his friend about where to meet for lunch. Where will they meet?",
+      "speakers": [
+        {
+          "role": "Friend",
+          "gender": "Male",
+          "accent": "en-AU",
+          "voice_profile_code": "en-AU-Neural2-B"
+        }
+      ],
+      "transcript": "Hey Sam, I know we agreed to meet outside the central library at noon, and then walk over to the Italian café. Actually, it's pouring with rain here, so standing outside isn't great. Let's skip the library and meet straight inside the train station bookshop instead—it's nice and dry.",
+      "question": "Where will the two friends meet?",
+      "options": [
+        "A. Outside the central library",
+        "B. Inside the train station bookshop",
+        "C. At the Italian café"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "Let's skip the library and meet straight inside the train station bookshop instead",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "A (central library) was the original plan cancelled with 'Actually, it's pouring with rain' and 'skip the library'; C (Italian café) was only the planned follow-up stop, not the revised meeting point."
+    },
+    {
+      "task_id": 4,
+      "cefr_level": "A1",
+      "context_prompt": "A receptionist is leaving a phone number for a client to call back. Which phone number should the client dial?",
+      "speakers": [
+        {
+          "role": "Receptionist",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-C"
+        }
+      ],
+      "transcript": "Hello Mr Patel, this is Hannah from Westgate Repairs. Your laptop is ready to collect. Please call our front desk on 020 7946 0318—oh, sorry, that's our old workshop line. You'll actually need our new reception number, which is 020 7946 0813. Thanks very much!",
+      "question": "Which phone number should Mr Patel call?",
+      "options": [
+        "A. 020 7946 0318",
+        "B. 020 7946 0831",
+        "C. 020 7946 0813"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "You'll actually need our new reception number, which is 020 7946 0813.",
+      "distractor_trap_type": "Self-Correction",
+      "distractor_notes": "A (0318) is stated first but immediately corrected with 'oh, sorry, that's our old workshop line'; B (0831) swaps the last two digits as a listening accuracy trap."
+    },
+    {
+      "task_id": 5,
+      "cefr_level": "A1",
+      "context_prompt": "A university announcer is giving information about a guest lecture. Which room is the lecture in?",
+      "speakers": [
+        {
+          "role": "Announcer",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-D"
+        }
+      ],
+      "transcript": "Attention students attending Professor Evans's history lecture. The timetable listed Room 204 in the main building, and some posters mentioned Hall 308. Sorry for the confusion, everyone—the projector in 204 broke this morning, so we've moved the talk to Room 112 on the ground floor instead.",
+      "question": "Where will Professor Evans's lecture take place?",
+      "options": [
+        "A. Room 112",
+        "B. Room 204",
+        "C. Hall 308"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "so we've moved the talk to Room 112 on the ground floor instead.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "B (Room 204) is ruled out because its projector broke; C (Hall 308) was an inaccurate poster listing corrected with 'Sorry for the confusion'."
+    },
+    {
+      "task_id": 6,
+      "cefr_level": "A1",
+      "context_prompt": "A woman is talking to her husband about buying a birthday gift for her sister. What will they buy?",
+      "speakers": [
+        {
+          "role": "Wife",
+          "gender": "Female",
+          "accent": "en-US",
+          "voice_profile_code": "en-US-Neural2-F"
+        }
+      ],
+      "transcript": "I was planning to get Maya that leather handbag she admired last month, or maybe a silk scarf. Actually, Mom just texted me saying she already bought her a scarf, and the handbag is out of stock online. Let's get her that silver watch she liked instead.",
+      "question": "What gift will they buy for Maya?",
+      "options": [
+        "A. A leather handbag",
+        "B. A silver watch",
+        "C. A silk scarf"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "Let's get her that silver watch she liked instead.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "A (leather handbag) is out of stock online; C (silk scarf) was already purchased by her mother, invalidated after 'Actually'."
+    },
+    {
+      "task_id": 7,
+      "cefr_level": "A2",
+      "context_prompt": "A station announcement informs passengers about a train to Bristol. Which platform should passengers go to?",
+      "speakers": [
+        {
+          "role": "Station Announcer",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-F"
+        }
+      ],
+      "transcript": "This is a platform alteration for the 14:20 Great Western service to Bristol. Passengers waiting on Platform 4, please note this train will not depart from there today. Due to a delayed express on Platform 6, the Bristol service will now leave from Platform 9 instead. Sorry for the inconvenience.",
+      "question": "Which platform will the train to Bristol leave from?",
+      "options": [
+        "A. Platform 4",
+        "B. Platform 6",
+        "C. Platform 9"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "the Bristol service will now leave from Platform 9 instead.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "A (Platform 4) is explicitly negated ('will not depart from there'); B (Platform 6) is occupied by a delayed express train."
+    },
+    {
+      "task_id": 8,
+      "cefr_level": "A2",
+      "context_prompt": "A teacher is reminding students about a project deadline. When must students submit the project?",
+      "speakers": [
+        {
+          "role": "Teacher",
+          "gender": "Male",
+          "accent": "en-IE",
+          "voice_profile_code": "en-GB-Neural2-B"
+        }
+      ],
+      "transcript": "Just a quick reminder about your geography presentations. On the syllabus it says Tuesday the twelfth, and I did consider pushing it to Thursday the fourteenth. Actually, the library computers are closed on Thursday for maintenance, so please hand everything in by Wednesday the thirteenth instead.",
+      "question": "When must students submit their presentations?",
+      "options": [
+        "A. Tuesday 12th",
+        "B. Wednesday 13th",
+        "C. Thursday 14th"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "so please hand everything in by Wednesday the thirteenth instead.",
+      "distractor_trap_type": "Temporal-Confusion",
+      "distractor_notes": "A (Tuesday 12th) is the original syllabus date; C (Thursday 14th) was considered but ruled out after 'Actually' due to library computer maintenance."
+    },
+    {
+      "task_id": 9,
+      "cefr_level": "A2",
+      "context_prompt": "A woman is calling a restaurant to change her dinner booking. How many people will be at the table?",
+      "speakers": [
+        {
+          "role": "Customer",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-A"
+        }
+      ],
+      "transcript": "Hi there, I have a table booked under Taylor for Saturday evening. Originally I booked for six people, and I called yesterday to add two more for eight. Sorry to mess you about, but my brother and his wife caught the flu, so there'll actually just be five of us now.",
+      "question": "How many people will attend the dinner?",
+      "options": [
+        "A. Five",
+        "B. Six",
+        "C. Eight"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "so there'll actually just be five of us now.",
+      "distractor_trap_type": "Self-Correction",
+      "distractor_notes": "B (Six) was the original booking; C (Eight) was yesterday's update before her brother and his wife fell ill, revised with 'Sorry' and 'actually'."
+    },
+    {
+      "task_id": 10,
+      "cefr_level": "A2",
+      "context_prompt": "A man is calling a colleague about how he will travel to a conference. How is he going to travel?",
+      "speakers": [
+        {
+          "role": "Colleague",
+          "gender": "Male",
+          "accent": "en-IN",
+          "voice_profile_code": "en-IN-Neural2-B"
+        }
+      ],
+      "transcript": "Hi Rachel, about the Manchester conference tomorrow. I was going to drive up early, or maybe take the direct coach since the tickets are cheap. Actually, there's major roadwork on the motorway all morning, so I've booked a seat on the seven-thirty train instead to be safe.",
+      "question": "How will the man travel to Manchester?",
+      "options": [
+        "A. By car",
+        "B. By coach",
+        "C. By train"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "so I've booked a seat on the seven-thirty train instead to be safe.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "A (car) and B (coach) are both rejected after 'Actually' because of major motorway roadwork."
+    },
+    {
+      "task_id": 11,
+      "cefr_level": "A2",
+      "context_prompt": "A woman is leaving a message for her team leader explaining why she cannot attend a farewell party. Why is she missing the party?",
+      "speakers": [
+        {
+          "role": "Employee",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-C"
+        }
+      ],
+      "transcript": "Hi Martin, it's Sophie. I'm really sorry, but I won't be able to make it to Liam's farewell dinner tonight. I know everyone thought I was still stuck finishing the quarterly budget, and honestly my cold is much better now too. Actually, my elderly neighbour locked herself out and hurt her ankle, so I'm waiting with her at the clinic until her daughter arrives. Please pass my card on to Liam and tell him I'll catch up next week.",
+      "question": "Why can't Sophie attend Liam's farewell dinner?",
+      "options": [
+        "A. She has to finish the quarterly budget.",
+        "B. She is helping an injured neighbour.",
+        "C. She has not recovered from a cold."
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "Actually, my elderly neighbour locked herself out and hurt her ankle, so I'm waiting with her at the clinic",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "A (quarterly budget) is dismissed as what others assumed; C (cold) is explicitly negated ('my cold is much better now'). The true reason is introduced with 'Actually'."
+    },
+    {
+      "task_id": 12,
+      "cefr_level": "A2",
+      "context_prompt": "Two people are talking about a flat they just visited. What is the relationship between the speakers?",
+      "speakers": [
+        {
+          "role": "Man",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-D"
+        },
+        {
+          "role": "Woman",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-F"
+        }
+      ],
+      "transcript": "Man: Well, the kitchen is tiny, isn't it? Sorry, I know you loved the balcony, but I'm not sure we can split the rent on this one. Woman: Actually, I agree—the landlord seemed nice, like our old university tutor, didn't he? Look, if we're going to share a flat for the whole year, we need two decent bedrooms, not one tiny box room. Let's ask the estate agent to show us the place on Oak Street instead.",
+      "question": "What is the relationship between the two speakers?",
+      "options": [
+        "A. Potential flatmates",
+        "B. Landlord and tenant",
+        "C. Estate agent and client"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "if we're going to share a flat for the whole year, we need two decent bedrooms",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "B (landlord and tenant) and C (estate agent and client) are mentioned as third parties ('the landlord seemed nice', 'ask the estate agent'), whereas the speakers plan to 'split the rent' and 'share a flat'."
+    },
+    {
+      "task_id": 13,
+      "cefr_level": "A2",
+      "context_prompt": "A man is talking about a local music concert he went to last night. What did he dislike most about the event?",
+      "speakers": [
+        {
+          "role": "Concertgoer",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-B"
+        }
+      ],
+      "transcript": "I went to that outdoor jazz concert in the park last night. People warned me the ticket price was steep, and I was worried the rain would ruin it, but the sky stayed clear and the band played brilliantly for two hours. Actually, what really spoiled it for me was the sound system—it kept crackling every time the singer hit a high note. Sorry to say, I probably wouldn't go back to that venue instead of the town hall.",
+      "question": "What did the man dislike most about the concert?",
+      "options": [
+        "A. The expensive tickets",
+        "B. The poor audio quality",
+        "C. The bad weather"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "Actually, what really spoiled it for me was the sound system—it kept crackling every time the singer hit a high note.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "A (expensive tickets) is only mentioned as what others warned him about; C (bad weather) is negated ('the sky stayed clear'). The real complaint is introduced via 'Actually'."
+    }
+  ],
+  "part_2": {
+    "task_id": 14,
+    "cefr_level": "A2-B1",
+    "topic": "The place to run",
+    "instruction": "Four people are talking about the place where they like to run. Complete the sentences below. Use each option only once. There are two options you do not need.",
+    "options_pool": [
+      {
+        "option_id": 1,
+        "text": "enjoys the changing natural scenery along the route"
+      },
+      {
+        "option_id": 2,
+        "text": "chooses an indoor venue to avoid unpredictable weather"
+      },
+      {
+        "option_id": 3,
+        "text": "prefers a flat surface to protect their joints"
+      },
+      {
+        "option_id": 4,
+        "text": "feels safer exercising in well-lit public areas"
+      },
+      {
+        "option_id": 5,
+        "text": "likes meeting fellow joggers to stay motivated"
+      },
+      {
+        "option_id": 6,
+        "text": "uses a nearby track to save commuting time"
+      }
+    ],
+    "speakers": [
+      {
+        "speaker_label": "Speaker A",
+        "gender": "Female",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-A",
+        "transcript": "I used to jog on a treadmill at the gym, even though it felt pretty dull. These days I head straight for the coastal trail behind the cliffs. Every week looks completely different—wildflowers in spring, golden grasses in autumn, and seabirds wheeling over the waves. Even when the wind picks up, watching the landscape shift keeps my mind off how tired my legs are.",
+        "correct_option_id": 1,
+        "answer_evidence_quote": "Every week looks completely different—wildflowers in spring, golden grasses in autumn, and seabirds wheeling over the waves.",
+        "paraphrase_explanation": "'changing natural scenery along the route' is paraphrased as 'Every week looks completely different—wildflowers... golden grasses... watching the landscape shift'.",
+        "distractor_notes": "Mentions 'treadmill at the gym' and 'wind picks up' as past/concessive traps for Option 2 (indoor venue / weather)."
+      },
+      {
+        "speaker_label": "Speaker B",
+        "gender": "Male",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-B",
+        "transcript": "After I twisted my ankle on a rocky forest path last year, my physiotherapist warned me to stay off uneven ground. That's why I stick exclusively to the smooth rubber lane around the municipal stadium now. There are no hidden tree roots or steep curbs to jar my knees, so I can build up my distance without worrying about another painful setback.",
+        "correct_option_id": 3,
+        "answer_evidence_quote": "That's why I stick exclusively to the smooth rubber lane around the municipal stadium now. There are no hidden tree roots or steep curbs to jar my knees",
+        "paraphrase_explanation": "'prefers a flat surface to protect their joints' is paraphrased as 'stay off uneven ground', 'smooth rubber lane', and 'no hidden tree roots... to jar my knees'.",
+        "distractor_notes": "Mentions 'municipal stadium' as a surface trap for Option 6 (nearby track to save commuting time), without mentioning distance or commuting."
+      },
+      {
+        "speaker_label": "Speaker C",
+        "gender": "Female",
+        "accent": "en-AU",
+        "voice_profile_code": "en-AU-Neural2-A",
+        "transcript": "Because I work late shifts at the hospital, I can only get out for a jog after nine o'clock at night. Quiet country lanes look lovely in daylight, sure, but after dark they make me uneasy. Instead, I loop around the main riverside promenade where the streetlamps are bright and there are always dog walkers and café staff around. Knowing I'm never completely isolated gives me real peace of mind.",
+        "correct_option_id": 4,
+        "answer_evidence_quote": "Instead, I loop around the main riverside promenade where the streetlamps are bright and there are always dog walkers and café staff around. Knowing I'm never completely isolated gives me real peace of mind.",
+        "paraphrase_explanation": "'feels safer exercising in well-lit public areas' is paraphrased as 'streetlamps are bright', 'dog walkers and café staff around', and 'peace of mind'.",
+        "distractor_notes": "Mentions 'dog walkers and café staff' as a trap for Option 5 (meeting fellow joggers), though she does not run with them or seek motivation from them."
+      },
+      {
+        "speaker_label": "Speaker D",
+        "gender": "Male",
+        "accent": "en-IE",
+        "voice_profile_code": "en-GB-Neural2-D",
+        "transcript": "Honestly, I'd love to train along the river, but driving twenty minutes each way just eats into my lunch break. Luckily, the local college opened its oval to residents, and it's barely two blocks from my front door. I can lace up my trainers, get a solid five kilometres done, and be back at my desk in under forty minutes without wasting half my day in traffic.",
+        "correct_option_id": 6,
+        "answer_evidence_quote": "it's barely two blocks from my front door. I can lace up my trainers, get a solid five kilometres done, and be back at my desk in under forty minutes without wasting half my day in traffic.",
+        "paraphrase_explanation": "'uses a nearby track to save commuting time' is paraphrased as 'local college opened its oval... barely two blocks from my front door' and 'without wasting half my day in traffic'.",
+        "distractor_notes": "Options 2 (indoor venue) and 5 (meeting fellow joggers) are the two unused distractors."
+      }
+    ]
+  },
+  "part_3": {
+    "task_id": 15,
+    "cefr_level": "B1-B2",
+    "topic": "Urban Farming",
+    "instruction": "Listen to a man and a woman discussing urban farming. Read the opinions below and decide who expresses which opinion: the Man, the Woman, or Both.",
+    "participants": {
+      "man": {
+        "name": "David",
+        "gender": "Male",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-B"
+      },
+      "woman": {
+        "name": "Priya",
+        "gender": "Female",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-F"
+      }
+    },
+    "dialogue_turns": [
+      {
+        "speaker": "Woman",
+        "text": "Did you see the council's plan to turn three empty parking roofs into vegetable farms? I think it's a brilliant way to make cities more sustainable."
+      },
+      {
+        "speaker": "Man",
+        "text": "It certainly looks inspiring on paper, Priya, though I'm a bit sceptical about how much food they can realistically produce. Rooftop plots are tiny compared to rural farms."
+      },
+      {
+        "speaker": "Woman",
+        "text": "True, they'll never replace countryside agriculture completely. Still, cutting down food miles for leafy greens and herbs genuinely lowers transport emissions."
+      },
+      {
+        "speaker": "Man",
+        "text": "I take your point on transport, yet have you seen the electricity bills for indoor vertical farms? Heating and artificial lighting can wipe out those carbon savings."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Fair enough for high-tech warehouses, but open-air community gardens don't need fancy lamps. What excites me most is how they bring neighbours together—people who've lived on the same street for years finally talk."
+      },
+      {
+        "speaker": "Man",
+        "text": "Couldn't agree more on that. My sister joined an allotment project in Bristol, and the sense of belonging among retirees and young families is remarkable."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Exactly! And surely the council should fund these projects directly through local taxes? Without public grants, volunteers can't afford soil testing or water systems."
+      },
+      {
+        "speaker": "Man",
+        "text": "Hmm, I'm not so sure taxpayers should foot the entire bill when hospitals and buses are stretched. Private supermarkets could sponsor them instead as part of their green commitments."
+      },
+      {
+        "speaker": "Woman",
+        "text": "I'd worry supermarkets would only back projects that boost their publicity, then pull out once the cameras leave."
+      },
+      {
+        "speaker": "Man",
+        "text": "Maybe, though strict multi-year contracts could prevent that. One thing I do worry about is city air and soil contamination—if produce absorbs heavy metals, it defeats the whole health purpose."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Spot on. Strict safety inspections are non-negotiable before anything gets served on dinner plates."
+      },
+      {
+        "speaker": "Man",
+        "text": "Well, at least we're on the same page about keeping the food safe and getting communities involved."
+      }
+    ],
+    "statements": [
+      {
+        "statement_id": 1,
+        "statement_text": "Urban farming can meaningfully reduce the environmental impact of food transport.",
+        "correct_answer": "Woman",
+        "answer_evidence_quote": "cutting down food miles for leafy greens and herbs genuinely lowers transport emissions.",
+        "reasoning": "The woman argues that reducing food miles lowers transport emissions; the man concedes the point briefly ('I take your point on transport, yet...') and immediately counters that electricity for heating and lighting wipes out the carbon savings.",
+        "distractor_notes": "Man uses a classic conditional concession ('I take your point, yet...'), which traps listeners into wrongly choosing 'Both'."
+      },
+      {
+        "statement_id": 2,
+        "statement_text": "City gardening initiatives help strengthen relationships within local neighbourhoods.",
+        "correct_answer": "Both",
+        "answer_evidence_quote": "Woman: What excites me most is how they bring neighbours together... Man: Couldn't agree more on that.",
+        "reasoning": "The woman highlights how community gardens get neighbours talking, and the man expresses full agreement ('Couldn't agree more') supported by his sister's experience in Bristol.",
+        "distractor_notes": "Both speakers explicitly endorse the social cohesion benefit, reiterated in the closing turn."
+      },
+      {
+        "statement_id": 3,
+        "statement_text": "Commercial companies rather than taxpayers should finance urban farming projects.",
+        "correct_answer": "Man",
+        "answer_evidence_quote": "I'm not so sure taxpayers should foot the entire bill... Private supermarkets could sponsor them instead",
+        "reasoning": "The man proposes supermarket sponsorship instead of public taxes, while the woman argues for public grants and expresses distrust of commercial sponsors pulling out after publicity fades.",
+        "distractor_notes": "The woman explicitly rejects corporate funding, preventing 'Both' or 'Woman' from being correct."
+      },
+      {
+        "statement_id": 4,
+        "statement_text": "Strict quality checks are essential to ensure urban-grown food is safe to eat.",
+        "correct_answer": "Both",
+        "answer_evidence_quote": "Man: One thing I do worry about is city air and soil contamination... Woman: Spot on. Strict safety inspections are non-negotiable",
+        "reasoning": "The man raises pollution and heavy-metal contamination as a serious concern, and the woman strongly agrees ('Spot on. Strict safety inspections are non-negotiable').",
+        "distractor_notes": "Even though the man introduces the safety concern, the woman's emphatic 'Spot on' confirms shared agreement ('Both')."
+      }
+    ]
+  },
+  "part_4": [
+    {
+      "task_id": 16,
+      "cefr_level": "B2-C1",
+      "topic": "A break from studying",
+      "speaker_role": "Education Adviser on a Radio Programme",
+      "gender": "Female",
+      "accent": "en-GB",
+      "voice_profile_code": "en-GB-Neural2-C",
+      "transcript": "Every autumn, anxious parents ask me whether letting their teenager take a year away from university will derail their academic momentum. Having advised undergraduates for nearly two decades, I'd say the opposite is usually true—provided the time isn't spent drifting aimlessly. Many eighteen-year-olds enter degree courses purely out of habit, exhausted by endless school exams and unsure why they chose their subject in the first place. When those students pause to work in a café, volunteer abroad, or simply learn to budget on a modest wage, something remarkable happens. They return to lecture halls with sharper focus, better time management, and a far clearer sense of what they want from higher education. Of course, universities rarely advertise that dropping out during the first term is significantly lower among older entrants, perhaps because institutions prefer steady annual enrolment figures. That said, a gap year isn't a magic cure for indecision. I've seen plenty of young people book expensive, overly structured tours that look impressive on social media yet teach them very little about independence. If you're considering stepping back from your textbooks, my strongest recommendation is to draft a loose plan before you leave school: set two or three concrete goals, earn at least part of your own expenses, and resist the urge to compare your timeline with your classmates'. Stepping off the conveyor belt briefly isn't falling behind; often, it's the smartest way to catch up with yourself.",
+      "questions": [
+        {
+          "sub_question_id": "16.1",
+          "question_text": "What is the speaker's overall view on taking a year off before university?",
+          "options": [
+            "A. It generally helps students mature if approached with purpose.",
+            "B. It causes most teenagers to lose interest in returning to education.",
+            "C. It is only worthwhile when organised through formal travel programmes."
+          ],
+          "correct_option": "A",
+          "inference_type": "Main Evaluation",
+          "answer_evidence_quote": "I'd say the opposite is usually true—provided the time isn't spent drifting aimlessly... They return to lecture halls with sharper focus",
+          "distractor_notes": "B reverses the speaker's claim (she says dropout rates are actually lower); C twists her criticism of 'expensive, overly structured tours' that teach very little about independence."
+        },
+        {
+          "sub_question_id": "16.2",
+          "question_text": "What does the speaker advise students who are thinking about taking a study break?",
+          "options": [
+            "A. Follow the same schedule as their peers to avoid feeling isolated.",
+            "B. Establish clear personal targets and contribute financially to their plans.",
+            "C. Wait until after completing the first term of university before deciding."
+          ],
+          "correct_option": "B",
+          "inference_type": "Practical Advice",
+          "answer_evidence_quote": "set two or three concrete goals, earn at least part of your own expenses",
+          "distractor_notes": "A contradicts 'resist the urge to compare your timeline with your classmates''; C distorts the earlier mention of 'dropping out during the first term' into unstated advice."
+        }
+      ]
+    },
+    {
+      "task_id": 17,
+      "cefr_level": "B2-C1",
+      "topic": "Security cameras",
+      "speaker_role": "Urban Policy Analyst on a Podcast",
+      "gender": "Male",
+      "accent": "en-US",
+      "voice_profile_code": "en-US-Neural2-D",
+      "transcript": "Walk down almost any high street today and you'll pass dozens of lenses quietly tracking every corner. Local councils frequently justify expanding surveillance networks by promising a dramatic drop in street crime. Yet when independent criminologists examine long-term data, the picture is far messier than those press releases suggest. Cameras certainly help police identify suspects after an incident occurs, and they do deter opportunistic theft in enclosed spaces like car parks. On open residential streets, however, studies repeatedly show that installing more poles rarely reduces violent offences; it mostly shifts minor troublemaking two blocks away into unmonitored alleys. Meanwhile, the hidden bill for maintaining servers, replacing ageing hardware, and paying trained operators to review footage drains budgets that could fund street lighting or youth centres—interventions with a much stronger track record. What troubles me most isn't the technology itself, but how casually we've accepted constant monitoring without demanding clear rules on who stores the footage and for how long. Surprisingly, recent surveys reveal that residents aren't demanding the removal of existing cameras; rather, they're growing uneasy about private companies linking facial-recognition software to public feeds without consent. Until lawmakers enforce strict transparency and independent oversight, adding ever sharper cameras will keep giving cities the illusion of safety while quietly eroding everyday trust.",
+      "questions": [
+        {
+          "sub_question_id": "17.1",
+          "question_text": "What is the speaker's main criticism of expanding public security camera networks?",
+          "options": [
+            "A. They are completely useless for helping police solve crimes.",
+            "B. They are costly and far less effective at preventing street crime than claimed.",
+            "C. They have been rejected outright by local councils due to technical faults."
+          ],
+          "correct_option": "B",
+          "inference_type": "Speaker Attitude",
+          "answer_evidence_quote": "the picture is far messier than those press releases suggest... the hidden bill for maintaining servers... drains budgets that could fund street lighting or youth centres",
+          "distractor_notes": "A introduces an unstated extreme (the speaker admits cameras help identify suspects and deter theft in car parks); C reverses the text (councils actively justify expanding cameras)."
+        },
+        {
+          "sub_question_id": "17.2",
+          "question_text": "According to the speaker, how does the public currently react to surveillance cameras?",
+          "options": [
+            "A. Most residents want all street cameras dismantled immediately.",
+            "B. People are largely unconcerned as long as crime rates stay low.",
+            "C. Citizens accept basic monitoring but worry about unregulated data and facial recognition."
+          ],
+          "correct_option": "C",
+          "inference_type": "Future Implication",
+          "answer_evidence_quote": "residents aren't demanding the removal of existing cameras; rather, they're growing uneasy about private companies linking facial-recognition software to public feeds without consent.",
+          "distractor_notes": "A directly contradicts 'aren't demanding the removal of existing cameras'; B ignores the growing public unease regarding private facial-recognition tracking."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "test_number": 1,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Healthy morning routine",
+    "instruction": "Choose the word that fits in the gap. The first one (0) is done for you.",
+    "text_with_gaps": "Hi Maya,\n\nThanks for your message. I have started a (0) new morning routine this month, and I already feel much better. Every day, I wake (1) _____ at six o'clock and drink a large glass of water. After that, I put on my trainers and (2) _____ a short walk in the park near my flat. When I get home, I usually (3) _____ a healthy breakfast with eggs and fruit. I also stopped checking my phone (4) _____ breakfast because it made me feel stressed. Why don't you try it too? I am sure you will have more (5) _____ at work!\n\nBest,\nHannah",
+    "example_gap_0": {
+      "options": {
+        "A": "new",
+        "B": "tall",
+        "C": "slow"
+      },
+      "correct_option": "A",
+      "correct_word": "new"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adverb/particle",
+        "test_focus": "High-frequency phrasal verb (wake up)",
+        "options": {
+          "A": "on",
+          "B": "up",
+          "C": "in"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I wake up at six o'clock",
+        "distractor_notes": "All three are short particles/prepositions; 'wake on' and 'wake in' are unidiomatic for getting out of sleep."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "verb",
+        "test_focus": "Verb-noun collocation (take a walk)",
+        "options": {
+          "A": "take",
+          "B": "make",
+          "C": "give"
+        },
+        "correct_option": "A",
+        "answer_evidence": "take a short walk in the park",
+        "distractor_notes": "Common A1-A2 learner confusables 'make' and 'give' do not collocate with 'a walk'."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "Verb-noun collocation for meals (prepare/eat/cook -> make)",
+        "options": {
+          "A": "do",
+          "B": "build",
+          "C": "make"
+        },
+        "correct_option": "C",
+        "answer_evidence": "I usually make a healthy breakfast with eggs and fruit",
+        "distractor_notes": "'do breakfast' is a classic L1 transfer trap; 'build' is semantically incompatible with meals."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "preposition",
+        "test_focus": "Time preposition (during/before/until -> before)",
+        "options": {
+          "A": "before",
+          "B": "between",
+          "C": "through"
+        },
+        "correct_option": "A",
+        "answer_evidence": "stopped checking my phone before breakfast",
+        "distractor_notes": "'between' requires two reference points; 'through' does not fit a meal event as a time boundary."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "noun",
+        "test_focus": "Contextual uncountable noun (energy)",
+        "options": {
+          "A": "weather",
+          "B": "energy",
+          "C": "traffic"
+        },
+        "correct_option": "B",
+        "answer_evidence": "you will have more energy at work",
+        "distractor_notes": "All three are uncountable nouns; only 'energy' logically connects to feeling better from a healthy routine."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "historical_progression",
+      "topic": "Films Then and Now",
+      "instruction": "The sentences below are from a short text about cinema. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "The very first films shown to the public in the late nineteenth century were silent and lasted only a few minutes.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Today, however, many viewers skip cinemas completely and stream the latest releases on phones or laptops at home."
+        },
+        {
+          "label": "B",
+          "text": "Because these early clips had no recorded sound, a pianist often played live music beside the screen."
+        },
+        {
+          "label": "C",
+          "text": "Once audiences got used to hearing actors speak, filmmakers soon introduced bright colour to make stories look more realistic."
+        },
+        {
+          "label": "D",
+          "text": "With both sound and colour in place, large movie theatres became the most popular places for evening entertainment."
+        },
+        {
+          "label": "E",
+          "text": "This quiet style of viewing changed dramatically in 1927, when new technology allowed spoken dialogue to be heard."
+        }
+      ],
+      "correct_order": ["B", "E", "C", "D", "A"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'these early clips' and 'had no recorded sound' refer directly back to 'The very first films ... were silent' in Sentence 0."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'This quiet style of viewing' encapsulates the silent-film era described in 0 and B, then introduces the 1927 shift to 'spoken dialogue'."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Once audiences got used to hearing actors speak' directly follows 'spoken dialogue to be heard' in E and introduces 'colour'."
+        },
+        {
+          "transition": "C -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'With both sound and colour in place' synthesizes the two innovations from E (sound) and C (colour), leading to the rise of 'large movie theatres'."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Today, however, many viewers skip cinemas completely' contrasts the present-day decline of cinema attendance with the peak popularity of 'large movie theatres' in D."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "project_instructions",
+      "topic": "End-of-term local history project",
+      "instruction": "The sentences below are from a teacher's instructions for a school project. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For your end-of-term local history project, each student must choose one historic building in our town to research.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once you have gathered those facts, arrange them into a short timeline showing how the building changed over the years."
+        },
+        {
+          "label": "B",
+          "text": "Finally, bring your finished poster to class next Friday so you can present your findings in five minutes."
+        },
+        {
+          "label": "C",
+          "text": "After I approve your choice, visit the town library to collect old photographs and newspaper articles about it."
+        },
+        {
+          "label": "D",
+          "text": "Next, copy this timeline neatly onto a large poster board and glue your best archival photos beside each date."
+        },
+        {
+          "label": "E",
+          "text": "Before you begin reading anything, write the name of your selected building on the sign-up sheet by my desk."
+        }
+      ],
+      "correct_order": ["E", "C", "A", "D", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'your selected building' refers back to 'choose one historic building' in Sentence 0, and 'Before you begin reading' establishes the mandatory first step."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'After I approve your choice' follows writing the name on the sign-up sheet in E, and 'it' refers to the approved building."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those facts' refers back to the 'old photographs and newspaper articles' collected at the library in C, introducing the 'short timeline'."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Next, copy this timeline' links directly to 'arrange them into a short timeline' in A and introduces the 'large poster board'."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Finally, bring your finished poster' concludes the sequence and refers directly back to the 'large poster board' assembled in D."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Games from childhood",
+    "instruction": "Four people share their opinions about childhood games. Read the texts and then decide who expresses each opinion below.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Values traditional outdoor group games for building social negotiation skills and creativity without screens.",
+        "text": "Growing up, my friends and I spent every summer evening inventing tag variations in the alley behind our flats. We had no fancy toys or digital screens, just chalk and an old rubber ball. Whenever someone disagreed about a boundary line, we had to talk it through ourselves because no adults were supervising. I honestly believe those unscripted outdoor games taught me how to compromise far better than any classroom lesson ever did. Kids today miss out on that quiet independence."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Appreciates structured board games played with relatives for strengthening family bonds across generations.",
+        "text": "My fondest childhood memories are rainy Sunday afternoons around the dining table playing chess and word games with my grandfather. Unlike noisy playground chases, tabletop games let relatives of completely different ages compete on equal terms. Even when I lost badly, I looked forward to next week's rematch because it gave us a reason to sit together and actually converse. People sometimes dismiss classic board games as slow, yet that unhurried pace is precisely what brings generations closer."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Believes modern video games are unfairly criticized and offer valuable problem-solving skills similar to older pastimes.",
+        "text": "Whenever older relatives complain that video games have ruined childhood, I remind them that every generation worries about new entertainment. I spent hours playing puzzle adventures on a handheld console as a child, and those challenges sharpened my spatial reasoning and persistence. Of course, children still need fresh air and outdoor exercise, so balance matters. However, pretending that traditional street games were automatically superior ignores how deeply interactive digital worlds can stimulate young minds."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Recalls childhood games as overly competitive and stressful, preferring solitary creative hobbies instead.",
+        "text": "To be honest, I never shared the nostalgia most people feel for childhood playground games. At my primary school, team sports and card trading quickly turned fiercely competitive, and slower children were always picked last or teased. I was much happier staying inside to sketch cartoons or build model aeroplanes at my own speed. Looking back, I think adults romanticize those early years and forget how isolating group play can feel for a shy child."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who believes that resolving arguments without grown-ups present was a key benefit of early play?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Whenever someone disagreed about a boundary line, we had to talk it through ourselves because no adults were supervising. I honestly believe those unscripted outdoor games taught me how to compromise",
+        "paraphrase_mapping": "'resolving arguments' = 'disagreed ... talk it through / compromise'; 'without grown-ups present' = 'no adults were supervising'.",
+        "distractor_trap_notes": "Person D mentions 'adults romanticize those early years', acting as a keyword trap for 'adults/grown-ups', but D never talks about resolving arguments without supervision."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who argues that newer electronic pastimes are just as capable of developing mental skills as older ones?",
+        "correct_person": "C",
+        "answer_evidence_quote": "those challenges sharpened my spatial reasoning and persistence... pretending that traditional street games were automatically superior ignores how deeply interactive digital worlds can stimulate young minds.",
+        "paraphrase_mapping": "'newer electronic pastimes' = 'video games / interactive digital worlds'; 'developing mental skills' = 'sharpened my spatial reasoning and persistence / stimulate young minds'.",
+        "distractor_trap_notes": "Person A mentions 'no fancy toys or digital screens', a keyword trap for electronic pastimes, but A views their absence positively."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who values a relaxed rhythm of play because it encourages conversation between young and old?",
+        "correct_person": "B",
+        "answer_evidence_quote": "it gave us a reason to sit together and actually converse. People sometimes dismiss classic board games as slow, yet that unhurried pace is precisely what brings generations closer.",
+        "paraphrase_mapping": "'relaxed rhythm' = 'unhurried pace'; 'conversation between young and old' = 'actually converse / brings generations closer'.",
+        "distractor_trap_notes": "Person C mentions 'older relatives complain' (keyword trap for young and old), but C is describing criticism rather than bonding through slow-paced play."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who felt excluded during group activities and preferred doing creative projects alone?",
+        "correct_person": "D",
+        "answer_evidence_quote": "slower children were always picked last or teased. I was much happier staying inside to sketch cartoons or build model aeroplanes at my own speed.",
+        "paraphrase_mapping": "'felt excluded' = 'picked last or teased / isolating'; 'creative projects alone' = 'staying inside to sketch cartoons or build model aeroplanes at my own speed'.",
+        "distractor_trap_notes": "Person A mentions 'inventing tag variations' (creativity trap), but A enjoyed group outdoor play rather than feeling excluded."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who points out that people have always been suspicious of unfamiliar forms of youth amusement?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I remind them that every generation worries about new entertainment.",
+        "paraphrase_mapping": "'people have always been suspicious' = 'every generation worries'; 'unfamiliar forms of youth amusement' = 'new entertainment'.",
+        "distractor_trap_notes": "Person B mentions 'generations' (keyword trap), but refers to bonding across ages rather than generational skepticism of new media."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who thinks modern children have lost a valuable sense of freedom by not playing outside with simple items?",
+        "correct_person": "A",
+        "answer_evidence_quote": "We had no fancy toys or digital screens, just chalk and an old rubber ball... Kids today miss out on that quiet independence.",
+        "paraphrase_mapping": "'modern children have lost' = 'Kids today miss out on'; 'sense of freedom' = 'quiet independence'; 'simple items' = 'just chalk and an old rubber ball'.",
+        "distractor_trap_notes": "Person C says 'children still need fresh air and outdoor exercise', a keyword trap for playing outside, but C does not claim modern children have lost independence."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who enjoyed competing in activities where age differences did not give anyone an unfair advantage?",
+        "correct_person": "B",
+        "answer_evidence_quote": "tabletop games let relatives of completely different ages compete on equal terms.",
+        "paraphrase_mapping": "'age differences did not give anyone an unfair advantage' = 'completely different ages compete on equal terms'.",
+        "distractor_trap_notes": "Person D mentions 'fiercely competitive' (keyword trap for competing), but D disliked competition and felt disadvantaged."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "The arrival of the four-day workweek",
+    "article_title": "Rethinking the Clock: Inside the Four-Day Workweek Experiment",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use. Paragraph 0 is an introduction and does not need a heading.",
+    "intro_paragraph_0": "For nearly a century, the five-day, forty-hour workweek has structured urban life, commuting patterns, and family routines across much of the industrialized world. Yet in recent years, a growing number of employers, economists, and policymakers have begun questioning whether measuring hours at a desk still makes sense in a knowledge economy. Large-scale national trials from Iceland to the United Kingdom have thrust the four-day workweek from utopian fantasy into serious corporate debate.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "The modern five-day schedule was never a timeless law of nature; it emerged from early twentieth-century factory floors. Industrialists such as Henry Ford realized that exhausted assembly-line workers made costly mistakes and had little leisure time left to buy consumer goods. By granting a two-day weekend without cutting wages, factories saw output stabilize and morale rise. Labour unions subsequently campaigned to enshrine the forty-hour standard in national law. Understanding this industrial origin reminds us that working hours have always evolved alongside technology and economic priorities rather than remaining permanently fixed.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Explains how the five-day workweek was historically invented during the industrial era rather than being a permanent rule.",
+        "answer_evidence_quote": "The modern five-day schedule was never a timeless law of nature; it emerged from early twentieth-century factory floors.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions Henry Ford and consumer goods as supporting examples, while the global idea is the historical origin of the five-day standard."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "At first glance, cutting twenty percent of working time while keeping full pay sounds like a recipe for shrinking revenue. However, major pilot studies conducted between 2022 and 2025 produced startlingly different results. Across dozens of participating firms in finance, marketing, and software, overall output remained steady or even climbed slightly. Managers discovered that knowing a three-day weekend awaited them motivated staff to eliminate bloated status meetings, silence distracting notifications, and protect blocks of deep focus. In practice, shorter weeks exposed just how much traditional office time had been lost to performative busyness.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Shows that reducing hours maintained or boosted productivity by forcing teams to cut wasted time and meetings.",
+        "answer_evidence_quote": "overall output remained steady or even climbed slightly. Managers discovered that knowing a three-day weekend awaited them motivated staff to eliminate bloated status meetings",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession ('At first glance, cutting twenty percent... sounds like a recipe for shrinking revenue') before pivoting to productivity gains; contrasts with near-synonym Heading 6 (employee wellbeing)."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Beyond balance sheets, the most dramatic shifts appeared in workers' daily health and personal lives. Survey data collected after six-month trials consistently reported sharp drops in burnout, insomnia, and stress-related sick leave. Parents saved significantly on childcare expenses, while younger employees used the extra day for volunteering, medical appointments, or continuing education. Because staff returned on Monday genuinely rested rather than merely recovered from weekend chores, companies also noticed a steep fall in voluntary resignations. For many firms, retaining experienced talent proved just as valuable financially as any direct jump in sales.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Details the health, work-life balance, and retention gains experienced by employees under a shorter week.",
+        "answer_evidence_quote": "the most dramatic shifts appeared in workers' daily health and personal lives. Survey data... consistently reported sharp drops in burnout, insomnia, and stress-related sick leave.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 5 ('Maintaining output through smarter work habits'); Paragraph 3 centers on employee wellbeing and retention rather than operational output."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "While tech consultancies and design agencies can easily reorganize tasks around asynchronous software, many essential industries face far thornier constraints. Hospitals cannot simply close wards on Fridays, nor can public transit networks, primary schools, or busy hospitality venues halt operations without hiring additional shift staff. In sectors where presence equals service delivery, shrinking individual schedules without raising payroll costs becomes mathematically impossible. Critics therefore warn that an uncoordinated shift toward shorter weeks risks deepening a social divide between privileged desk workers enjoying long weekends and frontline staff left on traditional rotas.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Highlights the practical barriers and fairness concerns in applying a four-day week to frontline and service industries.",
+        "answer_evidence_quote": "many essential industries face far thornier constraints. Hospitals cannot simply close wards on Fridays... risks deepening a social divide",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about tech consultancies before focusing on operational barriers in frontline sectors; avoids Heading 8 (government laws)."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Even within office-based organizations, poorly planned transitions can backfire quickly. Some companies attempted to introduce a four-day week merely by compressing forty hours into four gruelling ten-hour shifts. Rather than feeling refreshed, employees reported severe late-afternoon fatigue, higher error rates, and difficulty managing school pickups on workdays. Other teams struggled when clients operating on standard five-day calendars grew frustrated by unanswered Friday emails. These missteps demonstrated that a genuine four-day model requires redesigning workflows and staggering team coverage rather than simply squeezing the same workload into fewer days.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Examines how poorly designed implementations—such as compressed ten-hour shifts or uncoordinated client coverage—cause the model to fail.",
+        "answer_evidence_quote": "Even within office-based organizations, poorly planned transitions can backfire quickly... squeezing the same workload into fewer days.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'severe late-afternoon fatigue' (bait for Heading 6 on wellbeing), but the central focus is flawed implementation design."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Encouraged by early pilot evidence, several national and regional governments have started testing policy frameworks to support shorter schedules. Belgium granted workers the legal right to request a compressed four-day arrangement, while Spain funded subsidies helping small manufacturers redesign shift systems without cutting pay. Meanwhile, local councils in Scotland and parts of Japan have experimented with optional shorter weeks for civil servants to attract scarce specialists. Although no major economy has yet mandated a universal thirty-two-hour law, public-sector experiments are steadily moving the idea from fringe activism into mainstream labour policy.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Surveys how national and regional governments are testing subsidies, legal rights, and public-sector pilots.",
+        "answer_evidence_quote": "several national and regional governments have started testing policy frameworks to support shorter schedules.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Cites Belgium, Spain, Scotland, and Japan as examples under the overarching idea of government policy trials; contrasts with unused Heading 8 (mandatory global ban)."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Looking ahead, most labour economists doubt that a single uniform calendar will replace the five-day week overnight. Instead, the coming decade is likely to bring a mosaic of flexible arrangements tailored to specific sectors: four-day weeks in creative industries, nine-day fortnights in corporate headquarters, and reduced-hour shift models supported by automation in logistics. As artificial intelligence absorbs routine administrative chores, the debate is shifting away from how long people stay logged on toward what they actually accomplish. Whatever shape it takes, the era of unquestioned forty-hour conformity appears to be ending.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Predicts a diverse future of flexible, sector-specific working schedules rather than a single universal model.",
+        "answer_evidence_quote": "most labour economists doubt that a single uniform calendar will replace the five-day week overnight. Instead, the coming decade is likely to bring a mosaic of flexible arrangements",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'artificial intelligence' briefly at the end, but the paragraph's main idea is the emergence of varied future work models."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Practical barriers in frontline and service sectors"
+      },
+      {
+        "heading_id": 2,
+        "text": "Historical origins of the five-day working standard"
+      },
+      {
+        "heading_id": 3,
+        "text": "Growing government trials and public policy support"
+      },
+      {
+        "heading_id": 4,
+        "text": "A future of varied and flexible schedules"
+      },
+      {
+        "heading_id": 5,
+        "text": "Maintaining output through smarter workplace habits"
+      },
+      {
+        "heading_id": 6,
+        "text": "Improved staff wellbeing and stronger talent retention"
+      },
+      {
+        "heading_id": 7,
+        "text": "Common pitfalls of poorly designed transitions"
+      },
+      {
+        "heading_id": 8,
+        "text": "Global agreements banning the forty-hour workweek"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows theme vocabulary ('forty-hour workweek', 'global/national governments') from Paragraphs 1 and 6, but Paragraph 6 explicitly states that no major economy has mandated a universal 32-hour law, and no global ban exists."
+  }
+}

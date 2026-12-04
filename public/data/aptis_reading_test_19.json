@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "test_number": 19,
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Booking train tickets for a concert",
+    "instruction": "Choose one word from the list for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Maya,\n\nGood news! I just (0) booked our train tickets to Manchester for Friday's jazz concert. I managed to reserve two window (1) _____ together near the quiet carriage. The express train (2) _____ at half past three, so we will arrive with plenty of time for dinner. Let us meet outside the main (3) _____ entrance twenty minutes beforehand. Buying our tickets online today was much (4) _____ than paying on the day of travel. Text me when you finish work so we can (5) _____ for coffee before boarding.\n\nBest,\nOwen",
+    "example_gap_0": {
+      "options": {
+        "A": "booked",
+        "B": "closed",
+        "C": "painted"
+      },
+      "correct_option": "A",
+      "correct_word": "booked"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "travel collocation (window seats)",
+        "options": {
+          "A": "shoes",
+          "B": "clouds",
+          "C": "seats"
+        },
+        "correct_option": "C",
+        "answer_evidence": "reserve two window seats together near the quiet carriage",
+        "distractor_notes": "'shoes' and 'clouds' are nouns that do not collocate with 'window' or train reservations."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "verb",
+        "test_focus": "transport timetable verb",
+        "options": {
+          "A": "leaves",
+          "B": "eats",
+          "C": "sleeps"
+        },
+        "correct_option": "A",
+        "answer_evidence": "The express train leaves at half past three",
+        "distractor_notes": "'eats' and 'sleeps' are animate verbs that cannot take 'train' as a subject."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "public transport place noun",
+        "options": {
+          "A": "kitchen",
+          "B": "station",
+          "C": "garden"
+        },
+        "correct_option": "B",
+        "answer_evidence": "meet outside the main station entrance twenty minutes beforehand",
+        "distractor_notes": "'kitchen' and 'garden' are domestic spaces rather than train departure points."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "adjective",
+        "test_focus": "comparative price adjective",
+        "options": {
+          "A": "cheaper",
+          "B": "louder",
+          "C": "darker"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Buying our tickets online today was much cheaper than paying on the day",
+        "distractor_notes": "'louder' and 'darker' are comparative adjectives that do not relate to ticket prices."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb",
+        "test_focus": "social arrangement verb",
+        "options": {
+          "A": "wash",
+          "B": "climb",
+          "C": "meet"
+        },
+        "correct_option": "C",
+        "answer_evidence": "so we can meet for coffee before boarding",
+        "distractor_notes": "'wash' and 'climb' do not collocate with 'for coffee' in a social invitation."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal_narrative",
+      "topic": "A teen inventor's solar lantern",
+      "instruction": "The sentences below are from a story. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "When sixteen-year-old Amina noticed frequent evening power cuts in her neighbourhood, she decided to build an affordable light.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Her first two prototypes failed quickly because the cheap batteries overheated during hot afternoons."
+        },
+        {
+          "label": "B",
+          "text": "Today, a local workshop produces hundreds of her durable lanterns each month for rural schoolchildren."
+        },
+        {
+          "label": "C",
+          "text": "Impressed by that brighter, safer version, her physics teacher encouraged her to enter a national science fair."
+        },
+        {
+          "label": "D",
+          "text": "She began by collecting discarded solar garden panels and wiring them inside empty plastic jars."
+        },
+        {
+          "label": "E",
+          "text": "Determined to fix this overheating issue, she added a tiny circuit board that controlled the charging speed."
+        }
+      ],
+      "correct_order": [
+        "D",
+        "A",
+        "E",
+        "C",
+        "B"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'She began by collecting...' starts the building process announced by 'she decided to build an affordable light' in Sentence 0."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Her first two prototypes' refers directly to the early plastic-jar lights assembled in D."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'this overheating issue' refers directly back to 'the cheap batteries overheated' in A."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that brighter, safer version' refers to the improved lantern fitted with the charging-control circuit board in E."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today, a local workshop produces hundreds of her durable lanterns' shows the present-day outcome after entering the national science fair in C."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_description",
+      "topic": "How urban bike-sharing systems work",
+      "instruction": "The sentences below explain how a bike-sharing system operates. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Modern urban bike-sharing networks allow residents to make short cross-city trips without owning a bicycle.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once the rider arrives near their destination, they push the front wheel into any empty slot at another dock."
+        },
+        {
+          "label": "B",
+          "text": "Overnight, maintenance vans rebalance the network by moving spare bicycles from full docks back to busy commuter stations."
+        },
+        {
+          "label": "C",
+          "text": "To start a journey, a user downloads the city app and registers a payment card for small per-minute fees."
+        },
+        {
+          "label": "D",
+          "text": "A green light then flashes to confirm the lock is secure, automatically ending the rental timer on the user's phone."
+        },
+        {
+          "label": "E",
+          "text": "Using that app, they scan a code on the handlebars to release a bicycle from a street docking station."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "E",
+        "A",
+        "D",
+        "B"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'To start a journey, a user downloads the city app' introduces the first practical step of using the network described in Sentence 0."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Using that app' refers directly back to 'the city app' downloaded in C."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Once the rider arrives near their destination' follows releasing the bicycle in E and moves to docking it at the end of the ride."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "logical_connector",
+          "explanation": "'A green light then flashes to confirm the lock is secure' is the immediate system response to pushing the wheel into the slot in A."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Overnight, maintenance vans rebalance the network' steps back from individual completed rides (D) to the after-hours operational cycle."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Reading printed books vs. e-books",
+    "instruction": "Four people share their opinions on reading printed books versus e-books. Read the texts and decide which person (A, B, C, or D) each statement refers to.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Strongly loyal to printed books for screen-free relaxation and visual memory of page layouts.",
+        "text": "After staring at spreadsheets on a monitor for eight hours every weekday, opening another glowing screen in the evening is the last thing my eyes need. Turning real paper pages feels like a genuine break from digital noise. I also remember stories far better when I can physically sense how far through a chapter I am; I can often picture whether a key quote sat near the top left or bottom right of a page, something an endless scrolling screen never gives me."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Enthusiastic e-book user for travel convenience, customisable text size, and instant dictionary lookup.",
+        "text": "My e-reader earned its place in my backpack on my very first long-haul flight. Carrying four bulky novels used to take up half my luggage allowance, whereas now my entire reading list weighs less than a single paperback. Because I read a lot of Spanish literature to improve my vocabulary, tapping an unfamiliar word to see an instant definition saves me from constantly interrupting the story. Being able to enlarge the font on dimly lit evening trains is another huge bonus."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Uses print for academic/reference study and e-books for casual fiction.",
+        "text": "Rather than picking a side, I match the format to why I am reading. When I am studying history or technical manuals, printed editions win easily because I can spread two volumes open on my desk, flip rapidly between maps and footnotes, and scribble thoughts in the margins. For light thrillers before bed, however, an e-book is much handier. I can hold it comfortably with one hand and read without switching on a bright lamp that might wake my partner."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Switched to e-books due to limited apartment storage and free digital library loans, though misses sharing physical books.",
+        "text": "Moving into a tiny studio flat forced me to donate three boxes of paperbacks, and I simply have no wall space left for another bookcase. Borrowing digital titles through my public library app has also cut my monthly spending dramatically, since I no longer buy new releases on impulse. The only aspect of printed books I genuinely regret losing is the simple pleasure of handing a favourite novel to a friend and watching their reaction when they return it."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels physical books make it easier to recall where specific details appeared?",
+        "correct_person": "A",
+        "answer_evidence_quote": "I can often picture whether a key quote sat near the top left or bottom right of a page, something an endless scrolling screen never gives me.",
+        "paraphrase_mapping": "'recall where specific details appeared' -> 'picture whether a key quote sat near the top left or bottom right of a page'.",
+        "distractor_trap_notes": "Person C mentions flipping between 'maps and footnotes' in printed books, which relates to quick reference navigation rather than spatial memory recall."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who finds an e-reader especially useful when reading in a foreign language?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Because I read a lot of Spanish literature to improve my vocabulary, tapping an unfamiliar word to see an instant definition saves me from constantly interrupting the story.",
+        "paraphrase_mapping": "'reading in a foreign language' -> 'read a lot of Spanish literature to improve my vocabulary'; 'especially useful' -> 'tapping an unfamiliar word to see an instant definition'.",
+        "distractor_trap_notes": "Person C mentions 'studying history or technical manuals', which involves academic study but not foreign-language vocabulary lookup."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who prefers paper copies when they need to compare sections and make handwritten notes?",
+        "correct_person": "C",
+        "answer_evidence_quote": "printed editions win easily because I can spread two volumes open on my desk, flip rapidly between maps and footnotes, and scribble thoughts in the margins.",
+        "paraphrase_mapping": "'compare sections and make handwritten notes' -> 'spread two volumes open ... flip rapidly between maps and footnotes, and scribble thoughts in the margins'.",
+        "distractor_trap_notes": "Person A also prefers printed books, but focuses on avoiding screens and visual memory rather than note-taking or comparing volumes."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who adopted digital reading partly because their home lacks room for storing books?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Moving into a tiny studio flat forced me to donate three boxes of paperbacks, and I simply have no wall space left for another bookcase.",
+        "paraphrase_mapping": "'home lacks room for storing books' -> 'tiny studio flat ... no wall space left for another bookcase'.",
+        "distractor_trap_notes": "Person B mentions space inside 'my luggage allowance', creating a keyword trap about space while travelling rather than home storage."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who likes e-books because they can adjust the display to read more comfortably in poor light?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Being able to enlarge the font on dimly lit evening trains is another huge bonus.",
+        "paraphrase_mapping": "'adjust the display to read more comfortably in poor light' -> 'enlarge the font on dimly lit evening trains'.",
+        "distractor_trap_notes": "Person C mentions reading in the dark without a 'bright lamp', which is about not disturbing a sleeping partner rather than adjusting font size."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who misses being able to pass favourite titles along to people they know?",
+        "correct_person": "D",
+        "answer_evidence_quote": "The only aspect of printed books I genuinely regret losing is the simple pleasure of handing a favourite novel to a friend",
+        "paraphrase_mapping": "'pass favourite titles along to people they know' -> 'handing a favourite novel to a friend'.",
+        "distractor_trap_notes": "Person D also mentions donating paperbacks, while the specific regret is lending a favourite book to friends."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who chooses digital fiction at night to avoid disturbing someone sleeping nearby?",
+        "correct_person": "C",
+        "answer_evidence_quote": "For light thrillers before bed, however, an e-book is much handier. I can hold it comfortably with one hand and read without switching on a bright lamp that might wake my partner.",
+        "paraphrase_mapping": "'digital fiction at night to avoid disturbing someone sleeping nearby' -> 'light thrillers before bed ... without switching on a bright lamp that might wake my partner'.",
+        "distractor_trap_notes": "Person A mentions reading 'in the evening', creating a time-of-day trap, but A rejects screens at night to rest their own eyes."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Architecture for extreme climates",
+    "article_title": "Built for the Extremes: How Architects Are Adapting to a Harsher Planet",
+    "instruction": "Read the article below. Match the headings (1-8) to paragraphs 1-7. There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "For much of the modern era, global architecture treated local weather as a minor inconvenience to be overpowered with reinforced steel, vast panes of glass, and heavy air-conditioning. Today, record-breaking heatwaves, thawing northern soils, and ferocious coastal storms have exposed the fragility of that one-size-fits-all approach. Across every climate zone, architects and structural engineers are rethinking how buildings shelter human life without exhausting local power grids.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "In arid regions from the Arabian Peninsula to the American Southwest, designers are rediscovering centuries-old cooling wisdom rather than relying solely on mechanical chillers. Thick earthen walls absorb fierce daytime heat and release it gradually after sunset, stabilizing indoor temperatures naturally. Narrow shaded courtyards paired with vertical windcatchers draw cooler night air down through living spaces while exhausting warm air through roof vents. By combining these vernacular principles with modern insulation and digital airflow modelling, contemporary desert developments can cut summer cooling demand by nearly half.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains how modern desert architects adapt traditional passive cooling features to cut air-conditioning demand.",
+        "answer_evidence_quote": "designers are rediscovering centuries-old cooling wisdom ... combining these vernacular principles with modern insulation",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'windcatchers' and 'earthen walls' as examples; the global idea is reviving traditional desert cooling methods."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "At the opposite end of the thermometer, Arctic towns face an unfamiliar structural crisis: the ground beneath them is no longer reliably solid. For generations, builders anchored northern homes and public facilities directly into permafrost—permanently frozen soil that behaved almost like bedrock. As average winter temperatures climb steadily, thawing layers shift unevenly, cracking concrete foundations, bursting water pipes, and tilting major roads. Engineers now elevate new structures on adjustable steel piles driven deep into stable strata, while installing passive thermosyphon pipes that extract heat from the ground to keep surrounding soil frozen.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Describes engineering adaptations required to keep buildings stable as Arctic permafrost thaws.",
+        "answer_evidence_quote": "Engineers now elevate new structures on adjustable steel piles ... installing passive thermosyphon pipes",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'heat' in thermosyphon pipes, but clearly focuses on cold-climate permafrost foundations rather than desert heat."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Along cyclone-prone coastlines, survival depends less on resisting water with rigid concrete walls than on letting floodwaters pass safely through. Architects in parts of Bangladesh, the Netherlands, and the Gulf Coast increasingly design amphibious or elevated buildings whose ground levels house open parking or floodable utility bays made of waterproof masonry. Critical electrical panels and living quarters sit well above projected storm-surge heights, while aerodynamic curved roofs reduce upward wind suction. When a severe storm strikes, water drains away rapidly without destroying the building's core structure.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Shows how coastal buildings are designed to let storm-surge water pass through and withstand extreme winds.",
+        "answer_evidence_quote": "survival depends less on resisting water with rigid concrete walls than on letting floodwaters pass safely through.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions specific countries and 'curved roofs', while the global focus is flood- and storm-resilient coastal design."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "At first glance, sleek floor-to-ceiling glass towers still symbolize urban prestige in rapidly growing capitals around the world. Yet building scientists increasingly criticize all-glass facades as thermal traps during prolonged summer heatwaves. Because glass offers relatively poor insulation, intense direct sunlight turns high-rise offices into sealed greenhouses that require enormous amounts of electricity to cool. If an extreme heat event triggers a municipal power blackout, sealed glass towers with inoperable windows can reach dangerous indoor temperatures within hours, prompting several cities to tighten energy codes on new curtain-wall skyscrapers.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Explains why all-glass skyscrapers overheat dangerously and consume excessive cooling energy in extreme heat.",
+        "answer_evidence_quote": "building scientists increasingly criticize all-glass facades as thermal traps during prolonged heatwaves.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession ('At first glance, sleek floor-to-ceiling glass towers still symbolize urban prestige') before pivoting to their severe heat vulnerability."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "To preserve natural daylight without suffering greenhouse overheating, a new generation of architects is developing kinetic building envelopes that adjust automatically to outdoor conditions. Motorized aluminium louvres, electrochromic glass panes that darken under fierce afternoon glare, and sun-tracking shading screens continuously regulate how much solar heat enters an interior room. Rather than acting as a static barrier against the elements, the exterior wall behaves like a responsive skin—opening wide during mild winter mornings to capture free solar warmth and folding shut before peak summer heat arrives.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Introduces adaptive, sensor-driven building exteriors that automatically shift to manage sunlight and temperature.",
+        "answer_evidence_quote": "developing kinetic building envelopes that adjust automatically to outdoor conditions ... behaves like a responsive skin",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 1 (traditional desert cooling) and Heading 4 (glass tower flaws), but focuses specifically on automated responsive facades."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While eye-catching new climate-proof landmarks dominate international architecture magazines and design awards, the vast majority of buildings people will inhabit in 2050 already stand today. Consequently, experienced urban planners stress that retrofitting aging apartment blocks is far more urgent than constructing futuristic signature towers. Practical, proven upgrades—such as applying reflective white roof coatings, mounting external window shutters, adding shaded balconies, and wrapping older brick walls in breathable exterior insulation—can lower indoor peak temperatures by several degrees at a tiny fraction of the carbon cost of demolition and complete rebuilding.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Argues that adapting existing older urban buildings is more urgent and practical than building new landmarks.",
+        "answer_evidence_quote": "urban planners stress that retrofitting aging apartment blocks is far more urgent than constructing futuristic towers.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about 'eye-catching new climate-proof landmarks' before pivoting to retrofitting existing urban housing."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Even when proven climate-resilient building designs already exist, household and municipal economics frequently determines who actually benefits from them in practice. Elevated foundations, triple-glazed windows, and storm-rated shutters significantly raise upfront construction expenses, creating a widening gap between luxury resilient estates and vulnerable low-income neighbourhoods. Housing advocates argue that targeted municipal grants, low-interest green renovation loans, and reliable insurance premium discounts for verified storm upgrades are urgently essential. Without targeted public financing and fair housing policy, climate-adapted architecture risks becoming an exclusive privilege rather than a basic civic safeguard.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Examines the financial inequality of climate-resilient construction and policy tools needed to keep it affordable.",
+        "answer_evidence_quote": "Without targeted public financing, climate-adapted architecture risks becoming an exclusive privilege rather than a basic civic safeguard.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'elevated foundations' and 'storm-rated shutters' as bait for Heading 3, but the controlling idea is affordability and financing."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Reviving traditional desert cooling techniques"
+      },
+      {
+        "heading_id": 2,
+        "text": "Engineering foundations for thawing permafrost"
+      },
+      {
+        "heading_id": 3,
+        "text": "Designing coastal structures for storm surges"
+      },
+      {
+        "heading_id": 4,
+        "text": "Why glass skyscrapers struggle in extreme heat"
+      },
+      {
+        "heading_id": 5,
+        "text": "Responsive facades that adapt to weather"
+      },
+      {
+        "heading_id": 6,
+        "text": "Upgrading existing urban housing for heatwaves"
+      },
+      {
+        "heading_id": 7,
+        "text": "Making resilient construction financially accessible"
+      },
+      {
+        "heading_id": 8,
+        "text": "Replacing steel and concrete with timber"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Heading 8 uses authentic architectural vocabulary ('steel', 'concrete', 'timber'), but no paragraph advocates replacing steel and concrete with timber across cities."
+  }
+}

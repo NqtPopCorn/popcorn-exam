@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "test_number": 20,
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "note",
+    "topic": "Thanking a colleague for covering a shift",
+    "instruction": "Choose one word from the list for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Clara,\n\nI am writing to (0) thank you for covering my afternoon shift at the bookshop yesterday. I felt terribly (1) _____ in the morning and had to stay in bed all day. Our manager told me that the shop was very (2) _____ because of the weekend sale. She also said you (3) _____ sorting all the new deliveries before closing time. I would love to buy you (4) _____ at the bakery across the street on Thursday. Please let me know if I can swap shifts with you (5) _____ week.\n\nWarmly,\nDavid",
+    "example_gap_0": {
+      "options": {
+        "A": "thank",
+        "B": "drive",
+        "C": "cook"
+      },
+      "correct_option": "A",
+      "correct_word": "thank"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "health condition adjective",
+        "options": {
+          "A": "tall",
+          "B": "ill",
+          "C": "round"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I felt terribly ill in the morning and had to stay in bed all day",
+        "distractor_notes": "'tall' and 'round' describe physical shape and cannot follow 'felt terribly' to explain staying in bed."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "adjective",
+        "test_focus": "workplace crowd adjective",
+        "options": {
+          "A": "busy",
+          "B": "salty",
+          "C": "wooden"
+        },
+        "correct_option": "A",
+        "answer_evidence": "the shop was very busy because of the weekend sale",
+        "distractor_notes": "'salty' describes taste and 'wooden' describes material, not a crowded shop during a sale."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "verb + gerund collocation (finish + -ing)",
+        "options": {
+          "A": "swam",
+          "B": "laughed",
+          "C": "finished"
+        },
+        "correct_option": "C",
+        "answer_evidence": "you finished sorting all the new deliveries before closing time",
+        "distractor_notes": "'swam' and 'laughed' cannot take the gerund complement 'sorting all the new deliveries'."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "noun",
+        "test_focus": "everyday meal noun",
+        "options": {
+          "A": "window",
+          "B": "lunch",
+          "C": "river"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I would love to buy you lunch at the bakery across the street",
+        "distractor_notes": "'window' and 'river' do not fit buying a colleague a meal at a bakery."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "adjective",
+        "test_focus": "future time collocation (next week)",
+        "options": {
+          "A": "next",
+          "B": "slow",
+          "C": "dry"
+        },
+        "correct_option": "A",
+        "answer_evidence": "if I can swap shifts with you next week",
+        "distractor_notes": "'slow' and 'dry' do not collocate with 'week' to express future time."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "event_recount",
+      "topic": "A community orchestra's first tour",
+      "instruction": "The sentences below are from a story. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For twelve years, the Riverside Community Orchestra performed exclusively in their local town hall.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "To cover those expenses, the musicians organised two weekend bake sales and a crowded charity concert."
+        },
+        {
+          "label": "B",
+          "text": "After returning home to a standing ovation, they immediately began planning a second tour for next autumn."
+        },
+        {
+          "label": "C",
+          "text": "Although everyone was thrilled by the invitation, hiring a coach and transporting heavy cellos proved surprisingly expensive."
+        },
+        {
+          "label": "D",
+          "text": "Thanks to their fundraising efforts, forty amateur players set off in July and played to packed halls across the region."
+        },
+        {
+          "label": "E",
+          "text": "Everything changed last spring when three neighbouring cities invited the group to join a summer arts festival."
+        }
+      ],
+      "correct_order": [
+        "E",
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Everything changed last spring' breaks the twelve-year local routine established in Sentence 0."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'the invitation' refers directly back to 'three neighbouring cities invited the group' in E."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those expenses' refers directly to the high cost of hiring a coach and transporting cellos mentioned in C."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'their fundraising efforts' summarizes the bake sales and charity concert organized in A, enabling the July tour."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'After returning home' follows playing across the region in D and concludes with plans for next autumn."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_description",
+      "topic": "Launching a student radio station",
+      "instruction": "The sentences below describe how to launch a student radio station. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Starting a campus radio station takes more than a microphone and a playlist of favourite songs.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Before going live to listeners, the technical crew runs a week of closed test broadcasts to check audio clarity."
+        },
+        {
+          "label": "B",
+          "text": "Once that plan receives approval, volunteers convert a quiet spare classroom into a soundproof studio with basic mixing gear."
+        },
+        {
+          "label": "C",
+          "text": "Only after those trial runs pass without glitches does the station launch its opening show across campus speakers and online."
+        },
+        {
+          "label": "D",
+          "text": "First, student founders must submit a formal budget and broadcasting plan to the university union for funding."
+        },
+        {
+          "label": "E",
+          "text": "With the studio equipped, programme directors recruit student hosts and build a weekly schedule covering news, sports, and music."
+        }
+      ],
+      "correct_order": [
+        "D",
+        "B",
+        "E",
+        "A",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'First, student founders must submit a formal budget and broadcasting plan' opens the sequence introduced in Sentence 0."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Once that plan receives approval' points directly back to 'a formal budget and broadcasting plan' in D."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'With the studio equipped' refers directly to converting the classroom into a soundproof studio with mixing gear in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before going live to listeners' introduces technical testing after the hosts and weekly schedule are assembled in E."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those trial runs' refers directly back to 'a week of closed test broadcasts' in A, leading to the final launch."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Owning a pet in an apartment",
+    "instruction": "Four people express their opinions about keeping a pet in an apartment. Read the texts and decide which person (A, B, C, or D) each statement refers to.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Strongly positive about apartment pet ownership for daily exercise and building neighbourhood friendships.",
+        "text": "Adopting a small terrier completely changed how I experience living on the sixth floor. Before he arrived, I could spend an entire rainy weekend indoors without speaking to another soul. Now, taking him down to the park twice a day guarantees I get fresh air and brisk walks regardless of my mood. Even better, other residents who used to ride the lift in awkward silence constantly stop to greet him, and I have made three genuine friends in my building."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Skeptical about keeping active animals in flats due to loneliness during long workdays and neighbour noise.",
+        "text": "I adore animals, yet I think keeping a lively dog in a cramped city flat is often unfair to the creature. When owners commute and work nine-hour days, a pet left alone in two small rooms quickly grows anxious and bored. Last year, a neighbour's puppy barked nonstop whenever the street door slammed, creating real tension along our corridor. Unless someone works from home or pays for daily daycare, apartment life simply cannot meet an active animal's needs."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Believes apartment pet ownership works well if owners match the species and energy level to the space.",
+        "text": "Whether an apartment suits a pet depends entirely on choosing the right species rather than the floor area itself. Energetic working breeds obviously struggle without a fenced yard, yet an older indoor cat or a pair of guinea pigs can thrive happily in a one-bedroom flat. Adding climbing shelves near a sunny window and setting aside twenty minutes of interactive play each evening keeps smaller companions mentally stimulated without ever disturbing the neighbours downstairs."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Focuses on housing restrictions, higher rental deposits, and ongoing financial costs of apartment pet ownership.",
+        "text": "Before bringing an animal into a rented flat, people rarely calculate how sharply it narrows their housing options. When I had to move last autumn, nearly eighty percent of landlords rejected my application the moment I mentioned my cat, and the few pet-friendly flats demanded an extra security deposit. On top of that, routine vaccinations, quality food, and emergency vet bills add up rapidly, so anyone on a tight monthly budget should think twice."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who believes having a pet has helped them connect socially with people living nearby?",
+        "correct_person": "A",
+        "answer_evidence_quote": "other residents who used to ride the lift in awkward silence constantly stop to greet him, and I have made three genuine friends in my building.",
+        "paraphrase_mapping": "'connect socially with people living nearby' -> 'other residents ... stop to greet him, and I have made three genuine friends in my building'.",
+        "distractor_trap_notes": "Person B also mentions 'neighbours' along their corridor, but in the context of conflict over barking rather than making friends."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who worries about the emotional well-being of pets left by themselves all day?",
+        "correct_person": "B",
+        "answer_evidence_quote": "When owners commute and work nine-hour days, a pet left alone in two small rooms quickly grows anxious and bored.",
+        "paraphrase_mapping": "'emotional well-being of pets left by themselves all day' -> 'work nine-hour days, a pet left alone ... grows anxious and bored'.",
+        "distractor_trap_notes": "Person A mentions spending a weekend 'indoors without speaking to another soul', which refers to the owner's isolation before getting a dog, not the pet's."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who warns that owning an animal makes finding a new place to rent much harder?",
+        "correct_person": "D",
+        "answer_evidence_quote": "nearly eighty percent of landlords rejected my application the moment I mentioned my cat",
+        "paraphrase_mapping": "'makes finding a new place to rent much harder' -> 'narrows their housing options ... nearly eighty percent of landlords rejected my application'.",
+        "distractor_trap_notes": "Person C mentions living in a 'one-bedroom flat', but focuses on choosing a suitable species rather than landlord rejections."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who argues that selecting a low-energy animal is the key to happy flat living?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Whether an apartment suits a pet depends entirely on choosing the right species ... an older indoor cat or a pair of guinea pigs can thrive happily in a one-bedroom flat.",
+        "paraphrase_mapping": "'selecting a low-energy animal is the key' -> 'depends entirely on choosing the right species ... an older indoor cat or a pair of guinea pigs can thrive happily'.",
+        "distractor_trap_notes": "Person A adopted a 'small terrier', and Person D owns a 'cat', but only C frames matching species/energy to the space as the core rule."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who appreciates that caring for a dog pushes them to stay physically active outdoors?",
+        "correct_person": "A",
+        "answer_evidence_quote": "taking him down to the park twice a day guarantees I get fresh air and brisk walks regardless of my mood.",
+        "paraphrase_mapping": "'pushes them to stay physically active outdoors' -> 'guarantees I get fresh air and brisk walks regardless of my mood'.",
+        "distractor_trap_notes": "Person C mentions 'twenty minutes of interactive play', which takes place indoors for the pet's stimulation rather than outdoor exercise for the owner."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who points out that pet noise can harm relationships between people in the same building?",
+        "correct_person": "B",
+        "answer_evidence_quote": "a neighbour's puppy barked nonstop whenever the street door slammed, creating real tension along our corridor.",
+        "paraphrase_mapping": "'pet noise can harm relationships between people in the same building' -> 'barked nonstop ... creating real tension along our corridor'.",
+        "distractor_trap_notes": "Person C mentions 'without ever disturbing the neighbours downstairs', creating a keyword trap with the opposite outcome."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who highlights that unexpected medical and everyday care expenses can strain a renter's finances?",
+        "correct_person": "D",
+        "answer_evidence_quote": "routine vaccinations, quality food, and emergency vet bills add up rapidly, so anyone on a tight monthly budget should think twice.",
+        "paraphrase_mapping": "'unexpected medical and everyday care expenses can strain a renter's finances' -> 'routine vaccinations, quality food, and emergency vet bills add up rapidly ... tight monthly budget'.",
+        "distractor_trap_notes": "Person B mentions paying for 'daily daycare', which is raised as a condition for active dogs rather than a general breakdown of medical and care costs."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Rewilding landscapes and biodiversity",
+    "article_title": "Stepping Back to Restore Nature: The Promise and Complexity of Rewilding",
+    "instruction": "Read the article below. Match the headings (1-8) to paragraphs 1-7. There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "For generations, wildlife conservation meant carefully tending nature reserves like fragile botanical gardens—mowing meadows on fixed dates, fencing out grazing animals, and protecting one endangered species at a time. Over the past two decades, however, ecologists have championed a bolder, broader philosophy called rewilding. Instead of micromanaging every square metre, rewilding aims to restore self-sustaining natural processes and let damaged ecosystems recover their own dynamic balance.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "At the heart of rewilding lies a willingness to surrender rigid human control. Rather than planting neat rows of uniform trees, project managers often remove drainage ditches, halt chemical spraying, and allow wind-blown seeds and natural scrub to reclaim exhausted farmland. Free-roaming herbivores such as semi-wild ponies and hardy cattle browse uneven patches of bushes, creating a messy mosaic of open glades, dense thickets, and fallen deadwood. Ecologists note that this unpredictable variety of habitats supports far richer insect and bird populations than tidily manicured parks ever could.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains the core rewilding principle of stepping back so natural grazing and unscripted plant growth restore habitat diversity.",
+        "answer_evidence_quote": "At the heart of rewilding lies a willingness to surrender rigid human control.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'ponies' and 'cattle' as examples, while the global idea is letting natural processes replace rigid management."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "In larger wild corridors, reintroducing missing keystone species can trigger dramatic chain reactions across an entire landscape. When wolves or lynx return to forests previously overrun by deer, the herbivores grow more cautious and stop lingering in sensitive river valleys. Freed from constant overgrazing, young willow and aspen saplings shoot upward along stream banks, stabilizing soil and shading the water. Those cooler streams soon attract trout, amphibians, and songbirds, illustrating how a single top predator can reshape vegetation and wildlife far below it on the food web.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Illustrates how reintroducing keystone predators initiates trophic cascades that transform whole ecosystems.",
+        "answer_evidence_quote": "illustrating how a single top predator can reshape vegetation and wildlife far below it on the food web.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 1 (natural processes) and Heading 3 (river wetlands), but focuses specifically on top-down predator cascades."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Rewilding is not solely about rescuing rare wildlife; it also delivers powerful practical protection against extreme weather. Across Europe and North America, civil engineers have spent decades straightening winding rivers into concrete channels that rush rainwater rapidly downstream—often overwhelming riverside towns during heavy storms. By dismantling obsolete embankments and reintroducing dam-building beavers, river-restoration projects reconnect streams to their natural floodplains. The resulting marshes and boggy meadows act like giant living sponges, soaking up storm runoff, filtering agricultural pollution, and releasing clean water slowly during severe summer droughts.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Explains how restoring natural river floodplains and wetlands buffers communities against floods and droughts.",
+        "answer_evidence_quote": "The resulting marshes and boggy meadows act like giant living sponges, soaking up storm runoff",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'beavers' as a reintroduction detail, but the paragraph's controlling idea is flood and drought mitigation through restored wetlands."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Although urban environmentalists often greet rewilding with genuine enthusiasm, rural communities frequently view the movement with understandable suspicion. For sheep farmers and traditional forestry workers, returning predators directly threaten livestock livelihoods, while converting productive agricultural fields into wild scrubland can feel like an outsider's dismissal of local heritage. Successful initiatives increasingly recognize that ecological recovery fails without social consent. By offering fair compensation for livestock losses, funding protective electric fencing, and hiring local landowners as ecological stewards, newer schemes are gradually turning bitter land disputes into workable partnerships.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Addresses rural skepticism over livestock and land use and explains how collaborative schemes build local trust.",
+        "answer_evidence_quote": "Successful initiatives increasingly recognize that ecological recovery fails without social consent.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'Although urban environmentalists often greet rewilding with enthusiasm...' before pivoting to rural farmers' concerns and practical compromises."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Rewilding does not require vast mountain national parks to make a measurable difference. Municipal planners in densely populated cities are adapting its principles to rooftops, railway embankments, and underused lawn strips. Replacing closely shaved grass with native wildflower meadows, leaving small piles of decaying logs for beetles, and daylighting buried urban brooks create vital stepping stones for pollinators and migrating birds. Residents gain cooler, greener streets in summer, proving that wild nature can weave directly through modern neighbourhoods rather than existing only behind distant reserve fences.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Shows how cities apply small-scale rewilding techniques to create urban wildlife corridors and greener streets.",
+        "answer_evidence_quote": "Municipal planners in densely populated cities are adapting its principles to rooftops, railway embankments, and underused lawn strips.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'national parks' in the opening sentence as bait for Heading 8, while the paragraph is entirely about urban rewilding."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While counting the return of charismatic birds or large mammals provides inspiring news headlines, conservation scientists warn that simple species tallies tell only part of the story. True ecosystem recovery takes decades and must be tracked through deeper functional indicators across food webs. Researchers now deploy acoustic sensors to monitor nocturnal insect choruses, sample soil microbes to gauge long-term carbon storage, and analyse satellite imagery to measure vegetation complexity. Evaluating how robustly energy and nutrients circulate across a landscape offers a far more reliable test of long-term ecological health.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Explains why ecologists use functional indicators like soil health and soundscapes rather than simple species counts to judge success.",
+        "answer_evidence_quote": "conservation scientists warn that simple species tallies tell only part of the story ... tracked through deeper functional indicators.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about 'counting the return of charismatic birds or mammals' before pivoting to deeper ecosystem measurement."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Beyond measurable ecological gains, restored wild areas are beginning to revitalize struggling rural economies across several continents. Regions once heavily dependent on declining agricultural subsidies for marginal grazing land now attract dedicated wildlife photographers, keen birdwatchers, and nature-focused eco-tourists throughout all four seasons. Locally run guesthouses, guided wildlife safaris, village cafes, and artisan food producers capture steady year-round visitor spending that stays directly inside nearby communities. When local residents see wild landscapes generating dependable jobs and genuine regional pride, conservation shifts from an imposed restriction into a shared regional asset.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Highlights how nature-based tourism around rewilded areas generates sustainable year-round income for rural villages.",
+        "answer_evidence_quote": "restored wild areas are beginning to revitalize struggling rural economies ... capture year-round visitor spending",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs with Heading 4 (rural livelihoods/concerns), but shifts focus from managing farming conflicts to new eco-tourism revenue."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Letting natural processes replace rigid management"
+      },
+      {
+        "heading_id": 2,
+        "text": "How returning predators reshape entire ecosystems"
+      },
+      {
+        "heading_id": 3,
+        "text": "Restoring wetlands to buffer extreme weather"
+      },
+      {
+        "heading_id": 4,
+        "text": "Addressing rural concerns over land and livestock"
+      },
+      {
+        "heading_id": 5,
+        "text": "Bringing small-scale wildness into dense cities"
+      },
+      {
+        "heading_id": 6,
+        "text": "Measuring recovery beyond simple species counts"
+      },
+      {
+        "heading_id": 7,
+        "text": "Rural economic benefits from wildlife tourism"
+      },
+      {
+        "heading_id": 8,
+        "text": "Relocating rural towns out of national parks"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Heading 8 borrows article vocabulary ('rural', 'national parks') to suggest forced relocation, whereas Paragraphs 4 and 7 emphasize keeping rural communities thriving through partnerships and eco-tourism."
+  }
+}

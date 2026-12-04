@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 9,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Returning a borrowed jacket",
+    "instruction": "Choose one word (A, B, or C) for each gap (1-5). The first one (0) has been done for you as an example.",
+    "text_with_gaps": "Hi Sam,\n\nThanks again for lending me your warm (0) _____ on Saturday night. It was much colder than I expected after the concert, so I was really glad to have it. I washed it carefully yesterday, and it is completely (1) _____ now. Are you going to be at the library (2) _____ Tuesday afternoon? I can leave it at the front desk if you are busy, or we could (3) _____ a quick coffee nearby. Please let me know what time (4) _____ best for you. I hope you had a great (5) _____ of the weekend!\n\nBest,\nMaya",
+    "example_gap_0": {
+      "options": {
+        "A": "jacket",
+        "B": "shoe",
+        "C": "bottle"
+      },
+      "correct_option": "A",
+      "correct_word": "jacket"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "contextual vocabulary",
+        "options": {
+          "A": "clean",
+          "B": "loud",
+          "C": "heavy"
+        },
+        "correct_option": "A",
+        "answer_evidence": "I washed it carefully yesterday, and it is completely clean now.",
+        "distractor_notes": "'loud' describes sound and 'heavy' describes weight; neither results from washing a jacket."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "preposition",
+        "test_focus": "preposition of time",
+        "options": {
+          "A": "in",
+          "B": "on",
+          "C": "at"
+        },
+        "correct_option": "B",
+        "answer_evidence": "at the library on Tuesday afternoon",
+        "distractor_notes": "'in' is used for parts of the day without a named day ('in the afternoon'), and 'at' is used for exact clock times."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "high-frequency collocation",
+        "options": {
+          "A": "say",
+          "B": "put",
+          "C": "have"
+        },
+        "correct_option": "C",
+        "answer_evidence": "we could have a quick coffee nearby",
+        "distractor_notes": "'say' and 'put' do not collocate with 'a quick coffee'."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "verb",
+        "test_focus": "everyday scheduling verb",
+        "options": {
+          "A": "works",
+          "B": "plays",
+          "C": "drives"
+        },
+        "correct_option": "A",
+        "answer_evidence": "let me know what time works best for you",
+        "distractor_notes": "'plays' and 'drives' are grammatically compatible third-person singular verbs but do not express schedule suitability."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "noun",
+        "test_focus": "fixed expression",
+        "options": {
+          "A": "side",
+          "B": "piece",
+          "C": "rest"
+        },
+        "correct_option": "C",
+        "answer_evidence": "had a great rest of the weekend",
+        "distractor_notes": "'side' and 'piece' are countable nouns that do not form the idiomatic time phrase 'the rest of the weekend'."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal narrative",
+      "topic": "Learning to play the guitar",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Last autumn, Daniel bought a second-hand acoustic guitar from a small shop near his apartment.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once he could play three simple songs without stopping, he joined a weekend music group at the community centre."
+        },
+        {
+          "label": "B",
+          "text": "To get past that painful stage, he started watching short beginner lessons online every evening."
+        },
+        {
+          "label": "C",
+          "text": "Playing alongside other learners there soon gave him the confidence to perform at a local open-mic night."
+        },
+        {
+          "label": "D",
+          "text": "During his first two weeks, his fingertips felt so sore that he could only practise for ten minutes a day."
+        },
+        {
+          "label": "E",
+          "text": "These daily videos helped him learn basic chords and switch between them smoothly."
+        }
+      ],
+      "correct_order": [
+        "D",
+        "B",
+        "E",
+        "A",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Last autumn, Daniel bought a... guitar' sets the starting point, which 'During his first two weeks' immediately follows."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that painful stage' in B refers directly back to 'his fingertips felt so sore' in D."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'These daily videos' in E refers back to 'watching short beginner lessons online every evening' in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Once he could play three simple songs without stopping' in A builds causally on learning basic chords and switching smoothly in E."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'other learners there' in C refers back to 'a weekend music group at the community centre' in A."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process and restoration recount",
+      "topic": "How a local museum restored an old hall",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "In 2023, the Riverside Museum decided to restore its nineteenth-century exhibition hall, which had been closed for decades.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "While removing the dark dust, they discovered faint botanical paintings that nobody had seen since the 1950s."
+        },
+        {
+          "label": "B",
+          "text": "Finally, modern energy-saving lighting was installed so visitors could admire the newly revealed artwork without harming it."
+        },
+        {
+          "label": "C",
+          "text": "First, structural engineers inspected the timber roof and replaced dozens of damaged beams to make the building safe."
+        },
+        {
+          "label": "D",
+          "text": "Specialist artists were then hired to touch up those faded designs using traditional natural pigments."
+        },
+        {
+          "label": "E",
+          "text": "After this essential repair work was completed, conservators carefully cleaned layers of soot from the original stone walls."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "E",
+        "A",
+        "D",
+        "B"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'First' in C initiates the restoration sequence announced in Sentence 0 and links 'the building' to 'exhibition hall'."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'this essential repair work' in E refers back to replacing damaged roof beams in C."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'While removing the dark dust, they' in A refers directly to 'conservators carefully cleaned layers of soot' in E."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those faded designs' in D refers back to 'faint botanical paintings' discovered in A."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Finally' closes the sequence, and 'the newly revealed artwork' refers back to the restored designs in D."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Social media habits and misinformation",
+    "instruction": "Four people share their views on social media habits and online misinformation. Read the texts (A-D) and match each question (1-7) to the correct person.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Cautious verifier who keeps accounts mainly for work contacts while double-checking viral claims.",
+        "text": "I still check social platforms every morning, mostly because freelance editors post job leads there before anywhere else. When it comes to news, though, I never trust a dramatic headline at face value. Before I mention a story to friends, I look up at least two established newspapers to see whether the facts hold up. People often blame younger users for sharing rumours, yet in my family it is usually my older relatives who forward unverified health tips without pausing to check the source."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Former heavy scroller who deleted news apps to protect mood and returned to weekly print journalism.",
+        "text": "A year ago I used to scroll through breaking updates late at night, and it left me constantly anxious and exhausted. Even when posts were completely accurate, the endless arguments in the comments drained my patience. Removing social apps from my phone was the smartest decision I have made recently. Now I read a weekend print magazine instead. I might hear about minor events a day or two later than my colleagues, but my concentration at work has improved dramatically."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Optimistic educator who believes teaching critical evaluation is more effective than banning platforms.",
+        "text": "I get frustrated when commentators treat social media purely as a threat. Online communities helped me connect with fellow teachers across the country and exchange classroom resources I could never afford to buy. Rather than telling teenagers to stay offline, schools should train them to spot edited images and check who funded a post. Misleading stories have existed in print for centuries; the real solution is giving citizens sharper judgement, not expecting governments to police every conversation."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Pragmatic critic who blames recommendation algorithms and calls for legal accountability for tech companies.",
+        "text": "Expecting ordinary users to fact-check every clip they see on a busy commute is unrealistic. The deeper issue is that platform algorithms deliberately promote outrage because angry viewers stay glued to their screens longer. Until technology firms face heavy financial penalties for amplifying false claims, nothing meaningful will change. I still watch short cooking videos occasionally, so I am not against the internet itself, but self-regulation by billion-dollar companies has clearly failed."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who continues using social networks primarily for career opportunities?",
+        "correct_person": "A",
+        "answer_evidence_quote": "I still check social platforms every morning, mostly because freelance editors post job leads there before anywhere else.",
+        "paraphrase_mapping": "'career opportunities' paraphrases 'job leads'; 'continues using' paraphrases 'still check'.",
+        "distractor_trap_notes": "Person B mentions 'work' ('concentration at work') and Person C mentions 'fellow teachers', but neither uses platforms primarily to find jobs."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who believes that strict official fines are necessary to stop false information spreading?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Until technology firms face heavy financial penalties for amplifying false claims, nothing meaningful will change.",
+        "paraphrase_mapping": "'strict official fines' paraphrases 'heavy financial penalties'; 'stop false information spreading' paraphrases 'amplifying false claims'.",
+        "distractor_trap_notes": "Person C mentions 'governments' but explicitly rejects relying on them to police every conversation."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who felt negatively affected even by truthful online discussions?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Even when posts were completely accurate, the endless arguments in the comments drained my patience.",
+        "paraphrase_mapping": "'truthful' paraphrases 'completely accurate'; 'felt negatively affected' paraphrases 'drained my patience' and 'constantly anxious'.",
+        "distractor_trap_notes": "Person D mentions 'angry viewers', but describes algorithmic incentives rather than their own emotional reaction to accurate posts."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who challenges a common stereotype about which age group spreads unreliable content?",
+        "correct_person": "A",
+        "answer_evidence_quote": "People often blame younger users for sharing rumours, yet in my family it is usually my older relatives who forward unverified health tips",
+        "paraphrase_mapping": "'challenges a common stereotype about which age group' paraphrases 'People often blame younger users... yet in my family it is usually my older relatives'.",
+        "distractor_trap_notes": "Person C mentions 'teenagers', but in the context of school training rather than comparing age groups spreading rumours."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who argues that educating young people is better than limiting their online access?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Rather than telling teenagers to stay offline, schools should train them to spot edited images and check who funded a post.",
+        "paraphrase_mapping": "'educating young people' paraphrases 'schools should train them'; 'limiting their online access' paraphrases 'telling teenagers to stay offline'.",
+        "distractor_trap_notes": "Person D says expecting ordinary users to fact-check is unrealistic, contrasting directly with C's focus on user training."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who accepts being slightly slower to learn about minor news as a fair trade-off?",
+        "correct_person": "B",
+        "answer_evidence_quote": "I might hear about minor events a day or two later than my colleagues, but my concentration at work has improved dramatically.",
+        "paraphrase_mapping": "'slightly slower to learn about minor news' paraphrases 'hear about minor events a day or two later'; 'fair trade-off' paraphrases 'but my concentration... has improved dramatically'.",
+        "distractor_trap_notes": "Person A mentions checking news before mentioning it to friends, not accepting delayed awareness of minor events."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who points out that deceptive reporting existed long before the digital era?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Misleading stories have existed in print for centuries",
+        "paraphrase_mapping": "'deceptive reporting' paraphrases 'Misleading stories'; 'long before the digital era' paraphrases 'in print for centuries'.",
+        "distractor_trap_notes": "Person B mentions a 'weekend print magazine' as a current habit, not as a historical comparison of deceptive reporting."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "The evolution of tourism and overtourism",
+    "article_title": "Beyond the Postcard: How Global Tourism Outgrew Its Welcome",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "For much of modern history, welcoming visitors from abroad was seen almost universally as an economic triumph. Cities competed fiercely for international flights, cruise terminals, and heritage designations, convinced that every additional arrival brought prosperity. In recent years, however, record-breaking traveller numbers have forced many famous destinations to confront an uncomfortable reality: when visitor demand exceeds a place's physical and social capacity, tourism begins to erode the very qualities that attracted people in the first place.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Until the mid-twentieth century, recreational travel across borders remained largely the privilege of aristocratic families and wealthy scholars undertaking extended cultural tours. That picture changed rapidly after the Second World War, as paid annual leave became standard across industrialised nations and commercial aviation reduced long-distance fares. Package holidays in the 1960s and, decades later, budget airlines and online booking portals transformed international trips from once-in-a-lifetime luxuries into routine weekend escapes. By the late 2010s, global arrivals had climbed above one billion a year, reshaping coastal towns and historic capitals alike.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Traces how international travel shifted from a wealthy privilege to an affordable mass industry.",
+        "answer_evidence_quote": "transformed international trips from once-in-a-lifetime luxuries into routine weekend escapes",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions commercial aviation and budget airlines, tempting careless readers toward unused Heading 8 ('The complete collapse of international air travel'), which contradicts the text."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Supporters of rapid tourism expansion frequently point to impressive revenue figures, noting that hospitality generates millions of jobs and sustains airlines, guides, and souvenir shops. Yet those headline numbers often obscure how unevenly the benefits are distributed inside host communities. When investors convert residential flats into high-yield holiday rentals, long-term rents surge and essential workers such as nurses and teachers are pushed to distant suburbs. Neighbourhood bakeries and hardware stores gradually give way to identical gift boutiques, leaving remaining residents paying higher living costs while enjoying fewer everyday services.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Although tourism creates jobs and revenue, it often drives up housing costs and displaces local services.",
+        "answer_evidence_quote": "Yet those headline numbers often obscure how unevenly the benefits are distributed inside host communities.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens by acknowledging job creation and revenue before pivoting with 'Yet' to the hidden local economic pressures."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Beyond crowded pavements, heavy footfall inflicts lasting physical damage on ecosystems that evolved without human traffic. Coral reefs near popular dive resorts suffer bleaching from chemical sunscreens and careless anchoring, while alpine trails erode into muddy gullies under thousands of hiking boots each week. Even water supplies come under severe strain on dry Mediterranean islands, where hotel swimming pools and golf courses draw down reserves needed by local farms. Once these delicate landscapes degrade, restoration can take decades and rarely returns a habitat to its former resilience.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Explains how intense visitor numbers damage fragile ecosystems and deplete natural resources.",
+        "answer_evidence_quote": "heavy footfall inflicts lasting physical damage on ecosystems that evolved without human traffic",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions specific examples like coral reefs, alpine trails, and swimming pools, all serving the global idea of environmental damage."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Strangely enough, overtourism is rarely spread evenly across an entire country; instead, it clusters around a handful of photogenic streets and viewpoints. Social media feeds have accelerated this bottleneck dramatically. A single viral video of a narrow alleyway, a cliffside cafe, or a hidden waterfall can send tens of thousands of visitors to the exact same spot within weeks, even when equally charming towns sit twenty minutes away. Guided by identical online itineraries, travellers end up queuing for the same photograph rather than exploring the wider region.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Shows how viral social media content funnels huge crowds into the same narrow locations.",
+        "answer_evidence_quote": "Social media feeds have accelerated this bottleneck dramatically.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'equally charming towns' twenty minutes away, which might lure readers toward Heading 6, though the paragraph focuses on digital concentration rather than shifting habits."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Confronted with angry protests from residents, municipal authorities have moved from polite appeals to enforceable restrictions. Venice introduced a day-tripper entry fee on peak weekends, Amsterdam capped annual cruise ship dockings and banned new hotel construction, and several Spanish cities began revoking short-term rental licences. In national parks from Peru to New Zealand, timed ticketing systems now limit daily entry to fixed quotas. Officials acknowledge that such rules will never eliminate congestion overnight, but they argue that clear legal boundaries are essential to keep historic centres liveable.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Details official fees, caps, and quotas introduced by authorities to restrict visitor volume.",
+        "answer_evidence_quote": "municipal authorities have moved from polite appeals to enforceable restrictions",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Forms a near-synonym pair with Heading 6: Paragraph 5 focuses on top-down official restrictions, whereas Paragraph 6 focuses on voluntary changes in traveller behaviour."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Regulation is not the only force reshaping the map; growing numbers of travellers are voluntarily rethinking where and when they go. Tired of sweltering July queues and inflated peak-season prices, holidaymakers are increasingly booking 'shoulder-season' trips in spring or late autumn. Travel agencies also report rising demand for lesser-known secondary cities that offer comparable architecture, local markets, and regional cuisine without the crush. Rather than racing through five capitals in ten days, younger visitors in particular are embracing slower rail journeys that prioritise depth over checklist sightseeing.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Describes how travellers themselves are choosing off-peak dates, quieter cities, and slower trips.",
+        "answer_evidence_quote": "growing numbers of travellers are voluntarily rethinking where and when they go",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 5 by highlighting bottom-up traveller choices rather than government rules."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Critics occasionally suggest that the only ethical response to overtourism is to abandon leisure travel altogether. Yet completely halting visitor flows would devastate rural regions and conservation projects that genuinely depend on responsible spending. A more constructive path is emerging where local cooperatives design and manage their own hospitality networks, ensuring profits remain in neighbourhood hands. When residents help decide how many guests to host and what cultural stories to share, tourism can return to its original promise: fostering genuine exchange without overwhelming the place people call home.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Advocates locally managed tourism models that keep benefits in communities while avoiding extreme bans.",
+        "answer_evidence_quote": "A more constructive path is emerging where local cooperatives design and manage their own hospitality networks",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with critics calling to abandon leisure travel before pivoting with 'Yet' to community-led sustainable models."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "From elite pastime to mass global industry"
+      },
+      {
+        "heading_id": 2,
+        "text": "Economic gains that mask local living pressures"
+      },
+      {
+        "heading_id": 3,
+        "text": "Environmental toll on fragile natural sites"
+      },
+      {
+        "heading_id": 4,
+        "text": "How digital trends concentrate visitor crowds"
+      },
+      {
+        "heading_id": 5,
+        "text": "Regulatory measures limiting short-term access"
+      },
+      {
+        "heading_id": 6,
+        "text": "Shifting traveller habits toward quieter destinations"
+      },
+      {
+        "heading_id": 7,
+        "text": "Community-led models for sustainable hospitality"
+      },
+      {
+        "heading_id": 8,
+        "text": "The complete collapse of international air travel"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows aviation and travel vocabulary from Paragraph 1 and the anti-travel critique in Paragraph 7, but no paragraph claims that international air travel has collapsed."
+  }
+}

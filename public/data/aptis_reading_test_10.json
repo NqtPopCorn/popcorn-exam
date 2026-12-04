@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 10,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "message",
+    "topic": "Joining an evening swimming class",
+    "instruction": "Choose one word (A, B, or C) for each gap (1-5). The first one (0) has been done for you as an example.",
+    "text_with_gaps": "Hi Leo,\n\nI am thinking about joining the evening swimming (0) _____ at the sports centre next month. It meets every Wednesday at seven o'clock, and the (1) _____ is only forty pounds for eight weeks. I know you wanted to get more (2) _____ this winter, so would you like to come with me? We do not need to be fast swimmers because the teacher (3) _____ everyone at their own speed. You just need to bring a towel and a pair (4) _____ goggles. Call me tonight if you are (5) _____ in signing up!\n\nCheers,\nHannah",
+    "example_gap_0": {
+      "options": {
+        "A": "class",
+        "B": "desk",
+        "C": "chair"
+      },
+      "correct_option": "A",
+      "correct_word": "class"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "contextual vocabulary",
+        "options": {
+          "A": "roof",
+          "B": "price",
+          "C": "weather"
+        },
+        "correct_option": "B",
+        "answer_evidence": "the price is only forty pounds for eight weeks",
+        "distractor_notes": "'roof' and 'weather' are nouns that cannot be measured in pounds."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "noun",
+        "test_focus": "high-frequency collocation",
+        "options": {
+          "A": "exercise",
+          "B": "homework",
+          "C": "luggage"
+        },
+        "correct_option": "A",
+        "answer_evidence": "wanted to get more exercise this winter",
+        "distractor_notes": "'homework' and 'luggage' are uncountable nouns that do not fit the swimming class context."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "contextual verb",
+        "options": {
+          "A": "cooks",
+          "B": "helps",
+          "C": "buys"
+        },
+        "correct_option": "B",
+        "answer_evidence": "the teacher helps everyone at their own speed",
+        "distractor_notes": "'cooks' and 'buys' are third-person singular verbs that make no sense with a swimming instructor."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "preposition",
+        "test_focus": "prepositional collocation",
+        "options": {
+          "A": "to",
+          "B": "by",
+          "C": "of"
+        },
+        "correct_option": "C",
+        "answer_evidence": "a pair of goggles",
+        "distractor_notes": "'a pair' requires the preposition 'of' before the paired item."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "adjective",
+        "test_focus": "adjective + preposition collocation",
+        "options": {
+          "A": "hungry",
+          "B": "afraid",
+          "C": "interested"
+        },
+        "correct_option": "C",
+        "answer_evidence": "if you are interested in signing up",
+        "distractor_notes": "'hungry' does not take 'in' and 'afraid' takes 'of', whereas 'interested' collocates with 'in'."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "event recount",
+      "topic": "Eating out at a newly opened restaurant",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "On Friday evening, Priya and her sister booked a table at a small noodle restaurant that had just opened downtown.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "When those steaming bowls finally arrived, the rich smell of ginger and herbs made the wait worthwhile."
+        },
+        {
+          "label": "B",
+          "text": "After looking through that short menu, they both chose the house special soup with handmade noodles."
+        },
+        {
+          "label": "C",
+          "text": "Because it was their first busy weekend, the waiter apologised and offered them free jasmine tea while they waited."
+        },
+        {
+          "label": "D",
+          "text": "Before leaving, Priya asked the chef for a business card so she could recommend the place to her friends."
+        },
+        {
+          "label": "E",
+          "text": "As soon as they sat down by the window, a cheerful waiter handed them a single-page list of freshly made dishes."
+        }
+      ],
+      "correct_order": [
+        "E",
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'As soon as they sat down by the window' in E immediately follows booking a table in Sentence 0."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that short menu' in B refers directly back to 'a single-page list of freshly made dishes' in E."
+        },
+        {
+          "transition": "B -> C",
+          "cohesion_device": "logical_connector",
+          "explanation": "After ordering in B, C explains the kitchen delay ('while they waited') during the restaurant's first busy weekend."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those steaming bowls' and 'made the wait worthwhile' in A refer back to the ordered soups in B and the wait introduced in C."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before leaving' in D closes the meal after enjoying the food in A."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process and instructions",
+      "topic": "Preparing for a charity fun run",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Every spring, our town organises a five-kilometre charity fun run to raise money for the local children's hospital.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "On the morning of the event, you should pin that number clearly onto the front of your shirt before warming up."
+        },
+        {
+          "label": "B",
+          "text": "Once your registration is confirmed, the organisers will email you a simple six-week training schedule."
+        },
+        {
+          "label": "C",
+          "text": "To take part, runners must first complete an online form and pay a small entry fee at least two weeks in advance."
+        },
+        {
+          "label": "D",
+          "text": "After you cross the finish line, volunteers will hand you a bottle of water and a commemorative medal."
+        },
+        {
+          "label": "E",
+          "text": "A few days before race day, you also need to visit the town hall to collect your printed runner number."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "B",
+        "E",
+        "A",
+        "D"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'To take part, runners must first complete an online form' in C begins the participation process for the fun run introduced in Sentence 0."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Once your registration is confirmed' in B refers back to completing the online form and paying the fee in C."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'A few days before race day' in E moves forward from the six-week preparation period in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that number' in A refers directly back to 'your printed runner number' collected in E, and 'On the morning of the event' follows 'A few days before race day'."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'After you cross the finish line' in D concludes the race day sequence started in A."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Learning a foreign language abroad",
+    "instruction": "Four people share their views on learning a foreign language abroad. Read the texts (A-D) and match each question (1-7) to the correct person.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Enthusiastic advocate of everyday immersion who felt living with locals beat classroom study.",
+        "text": "I studied Spanish at university for three years and still froze whenever a native speaker asked me a simple question. Moving to Valencia for six months changed everything. Sharing an apartment with two local students meant I had to negotiate bills, cook together, and joke around in Spanish every single evening. My grammar was messy at first, and I made embarrassing mistakes, yet being surrounded by real conversations built a speed and confidence that no textbook ever gave me."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Cautious realist who warns that living abroad fails if learners stay inside expat bubbles.",
+        "text": "People assume that stepping off a plane automatically makes you fluent, which is simply not true. When I moved to Tokyo, I ended up working in an international office and socialising mostly with English-speaking colleagues. After a full year, I could barely order more than basic meals. Going abroad only pays off if you deliberately step outside your comfort zone, join local clubs, and resist the easy habit of switching back to your mother tongue."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Practical budget-minded learner who argues modern online tools make expensive travel unnecessary.",
+        "text": "Travelling overseas for a language course is wonderful if you have savings, but for most people the flights and rent are far too steep. Over the past two years, I reached an upper-intermediate level in French without leaving my hometown. I listen to French podcasts while walking the dog and book three affordable video sessions a week with a tutor in Lyon. With today's technology, daily discipline matters much more than your physical address."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Structured learner who believes building a strong foundation at home first makes immersion worthwhile.",
+        "text": "I went to Germany as a complete beginner and spent my first month feeling completely lost. Because I lacked basic vocabulary, even simple trips to the bank or pharmacy left me stressed rather than motivated. Looking back, I wish I had completed at least two structured courses before buying my ticket. Immersion is a fantastic accelerator once you can hold a basic conversation, but starting from zero in a foreign country can be needlessly overwhelming."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels that high living and travel costs put overseas study out of reach for many learners?",
+        "correct_person": "C",
+        "answer_evidence_quote": "for most people the flights and rent are far too steep.",
+        "paraphrase_mapping": "'high living and travel costs' paraphrases 'flights and rent are far too steep'.",
+        "distractor_trap_notes": "Person A mentions negotiating 'bills' and Person D mentions 'buying my ticket', but neither argues that overseas study is unaffordable."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who regrets not learning the basics before moving to another country?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Looking back, I wish I had completed at least two structured courses before buying my ticket.",
+        "paraphrase_mapping": "'regrets not learning the basics before moving' paraphrases 'I wish I had completed at least two structured courses before buying my ticket'.",
+        "distractor_trap_notes": "Person A studied Spanish for three years before moving, so A had prior basics rather than regretting starting from zero."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who found that formal academic study did not prepare them for spontaneous speech?",
+        "correct_person": "A",
+        "answer_evidence_quote": "I studied Spanish at university for three years and still froze whenever a native speaker asked me a simple question.",
+        "paraphrase_mapping": "'formal academic study' paraphrases 'studied Spanish at university'; 'spontaneous speech' paraphrases 'whenever a native speaker asked me a simple question'.",
+        "distractor_trap_notes": "Person D wished for structured courses, whereas Person A had university study and still froze in real conversation."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who points out that surrounding yourself with fellow speakers of your own language slows progress?",
+        "correct_person": "B",
+        "answer_evidence_quote": "I ended up working in an international office and socialising mostly with English-speaking colleagues. After a full year, I could barely order more than basic meals.",
+        "paraphrase_mapping": "'surrounding yourself with fellow speakers of your own language' paraphrases 'socialising mostly with English-speaking colleagues' and 'switching back to your mother tongue'.",
+        "distractor_trap_notes": "Person A lived with local students rather than compatriots, and Person C stayed in their hometown intentionally."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who achieved strong fluency using digital media and remote one-to-one lessons?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I listen to French podcasts while walking the dog and book three affordable video sessions a week with a tutor in Lyon.",
+        "paraphrase_mapping": "'digital media' paraphrases 'French podcasts'; 'remote one-to-one lessons' paraphrases 'video sessions... with a tutor'.",
+        "distractor_trap_notes": "Person B mentions working in an international office, not using online podcasts or video tutoring."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who gained fluency mainly through routine domestic interactions with flatmates?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Sharing an apartment with two local students meant I had to negotiate bills, cook together, and joke around in Spanish every single evening.",
+        "paraphrase_mapping": "'routine domestic interactions with flatmates' paraphrases 'Sharing an apartment with two local students... negotiate bills, cook together, and joke around'.",
+        "distractor_trap_notes": "Person D mentions everyday errands like the bank and pharmacy, which caused stress rather than fluency."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who thinks living abroad works best as a second stage after initial preparation?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Immersion is a fantastic accelerator once you can hold a basic conversation, but starting from zero in a foreign country can be needlessly overwhelming.",
+        "paraphrase_mapping": "'works best as a second stage after initial preparation' paraphrases 'fantastic accelerator once you can hold a basic conversation'.",
+        "distractor_trap_notes": "Person B says going abroad 'only pays off' if you join local clubs, focusing on social effort rather than pre-departure preparation."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Sleep science and modern productivity",
+    "article_title": "The Rest Deficit: Why Modern Work Is Rethinking Sleep",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "For generations, ambitious professionals treated short nights as a badge of honour. Executives boasted about answering emails before dawn, and students wore dark circles under their eyes as proof of dedication. Over the past two decades, however, neuroscience has quietly dismantled the myth that cutting back on rest buys extra productive hours. Far from being passive downtime, sleep is now recognised as an active biological maintenance cycle that underpins memory, judgement, and long-term health.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "When we drift off, the brain does not simply power down like an idle computer; instead, it shifts into a highly organised cleaning and filing routine. During deep slow-wave sleep, specialised fluid washes steadily through neural tissue to clear metabolic waste products that accumulate throughout waking hours. Meanwhile, in rapid-eye-movement stages, the hippocampus replays newly learned facts and transfers fragile short-term impressions into durable long-term storage. Cutting sleep short interrupts both vital biological processes, leaving people struggling to recall details, regulate emotions, and connect complex ideas the following morning.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains the active biological repair and memory-consolidation work the brain performs during sleep.",
+        "answer_evidence_quote": "instead, it shifts into a highly organised cleaning and filing routine",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions slow-wave sleep, metabolic waste, and the hippocampus, all supporting the overarching biological functions of sleep."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "At first glance, staying awake an extra two hours each night appears to give busy workers ten additional hours of output every week. In reality, laboratory experiments reveal the opposite effect. People restricted to six hours of sleep for ten consecutive nights perform as poorly on attention and reaction tests as individuals who have stayed awake for twenty-four hours straight. Worse still, sleep-deprived participants consistently overestimate their own alertness, continuing to make avoidable errors and sluggish workplace decisions while believing they are coping reasonably well.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Shows that sleeping less lowers cognitive performance and blinds people to their own mistakes.",
+        "answer_evidence_quote": "In reality, laboratory experiments reveal the opposite effect.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with the tempting 'At first glance' assumption that extra waking hours mean more output before pivoting to hidden performance decline."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Chronic rest deprivation rarely stays confined to sluggish mornings; its consequences ripple across entire industries and public services. In hospitals, commercial aviation, and long-haul transport, fatigued shift workers account for a disproportionate share of serious safety incidents. Even in ordinary office settings, tired teams take longer to solve routine problems, communicate less patiently with colleagues, and rely more heavily on hasty shortcuts. Economists who estimate the combined toll of workplace accidents, sick days, and reduced efficiency calculate that insufficient sleep costs major national economies billions every year.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Highlights the wide-ranging safety hazards and financial losses caused by fatigued workforces.",
+        "answer_evidence_quote": "insufficient sleep costs major national economies billions every year",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 2: Paragraph 2 examines individual cognitive impairment, whereas Paragraph 3 focuses on organisational safety and macroeconomic costs."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Modern lifestyles have made protecting a full night's rest harder than ever. Artificial indoor lighting allows work and entertainment to spill effortlessly past midnight, while smartphones and tablets emit short-wavelength blue light that tricks the brain into delaying melatonin release. Equally disruptive is the psychological habit of staying permanently reachable: knowing that a colleague, manager, or client might message at any hour keeps stress hormones elevated long after people climb into bed. As a result, millions lie awake staring at the ceiling despite feeling physically drained.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Identifies how artificial light, screens, and always-on digital culture disrupt natural sleep.",
+        "answer_evidence_quote": "Modern lifestyles have made protecting a full night's rest harder than ever.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions smartphones and melatonin, which does not support unused Heading 8 ('Replacing natural sleep with medical supplements')."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Although eight hours is often quoted as a universal rule, sleep scientists emphasise that biological timing varies widely from person to person. Genetics strongly influence whether an individual is naturally alert at sunrise or reaches peak focus late in the evening. Teenagers also experience a temporary biological shift that pushes their sleep cycle roughly two hours later, making early school bells particularly punishing for adolescent learning. Forcing every student and employee onto the exact same dawn schedule ignores these natural rhythms and penalises night owls unfairly.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Explains how genetic and age-related chronotypes clash with rigid early schedules.",
+        "answer_evidence_quote": "sleep scientists emphasise that biological timing varies widely from person to person",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'Although eight hours is often quoted as a universal rule' before pivoting to individual biological clocks."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Recognising that exhausted staff are neither creative nor reliable, a growing number of employers are redesigning workplace norms across major industries. Several European countries have introduced 'right to disconnect' laws that shield workers from out-of-hours messages, while forward-thinking firms experiment with flexible start times that accommodate different body clocks. A few large corporations have even installed quiet nap pods, trained team managers to discourage late-night emailing, and adjusted factory shift rotations so work schedules move forward rather than backward, making weekly transitions much gentler on human biology.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Describes concrete policy and workplace changes aimed at protecting employees' rest.",
+        "answer_evidence_quote": "a growing number of employers are redesigning workplace norms",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 7 by focusing on employer and legal interventions rather than personal bedroom habits."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Policy reforms can only go so far without small adjustments in individual daily routines. Specialists consistently recommend anchoring morning wake-up times—even on relaxed weekends—so the internal clock stays steady rather than suffering weekly social jet lag. Dimming household lights an hour before bed, keeping bedrooms cool, dark, and screen-free, and avoiding caffeine in the late afternoon produce measurable improvements in daytime alertness within days. Treating rest with the same deliberate planning we give to balanced diet or regular exercise may be the simplest productivity upgrade available.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Outlines practical personal habits that improve sleep quality and daily alertness.",
+        "answer_evidence_quote": "Policy reforms can only go so far without small adjustments in individual daily routines.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 6 by focusing on individual sleep-hygiene practices."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Essential overnight maintenance inside the brain"
+      },
+      {
+        "heading_id": 2,
+        "text": "The hidden cognitive penalty of shorter nights"
+      },
+      {
+        "heading_id": 3,
+        "text": "Broader safety and economic costs of fatigue"
+      },
+      {
+        "heading_id": 4,
+        "text": "How technology and lighting delay natural rest"
+      },
+      {
+        "heading_id": 5,
+        "text": "Why one rigid schedule fails different body clocks"
+      },
+      {
+        "heading_id": 6,
+        "text": "Organisational policies designed to protect worker rest"
+      },
+      {
+        "heading_id": 7,
+        "text": "Practical daily habits for better sleep quality"
+      },
+      {
+        "heading_id": 8,
+        "text": "Replacing natural sleep with medical supplements"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows scientific and health vocabulary (such as melatonin in Paragraph 4), but no paragraph discusses using medical supplements to replace sleep."
+  }
+}

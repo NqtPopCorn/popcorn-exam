@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "test_number": 5,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Offering a ride to school in winter",
+    "instruction": "Choose one word (A, B, or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Maya,\nThe weather forecast says it will be very (0) ___ tomorrow morning, and heavy snow is expected before eight o'clock. Waiting at the bus stop in this freezing wind is never (1) ___, so my dad offered to drive us both to school. He usually leaves our house at half past seven to (2) ___ the worst traffic near the bridge. Could you be ready outside your gate (3) ___ twenty to eight? Remember to wear a warm (4) ___ because the car heater takes a few minutes to work. Send me a quick (5) ___ tonight if you would like to join us.\nBest,\nHannah",
+    "example_gap_0": {
+      "options": {
+        "A": "cold",
+        "B": "tall",
+        "C": "loud"
+      },
+      "correct_option": "A",
+      "correct_word": "cold"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "contextual adjective describing experience",
+        "options": {
+          "A": "cheap",
+          "B": "pleasant",
+          "C": "narrow"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Waiting at the bus stop in this freezing wind is never pleasant.",
+        "distractor_notes": "All three options are adjectives; 'cheap' applies to price and 'narrow' to physical width, whereas 'pleasant' fits comfort in bad weather."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "verb",
+        "test_focus": "verb-noun collocation (avoid traffic)",
+        "options": {
+          "A": "avoid",
+          "B": "borrow",
+          "C": "repair"
+        },
+        "correct_option": "A",
+        "answer_evidence": "He usually leaves our house at half past seven to avoid the worst traffic near the bridge.",
+        "distractor_notes": "All three are transitive base verbs; 'avoid' naturally collocates with 'traffic' when leaving early, while 'borrow' and 'repair' are semantically incongruous."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "preposition",
+        "test_focus": "preposition of deadline time (by)",
+        "options": {
+          "A": "under",
+          "B": "among",
+          "C": "by"
+        },
+        "correct_option": "C",
+        "answer_evidence": "Could you be ready outside your gate by twenty to eight?",
+        "distractor_notes": "All three are prepositions; 'by' expresses a deadline ('no later than'), whereas 'under' and 'among' express spatial relations."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "noun",
+        "test_focus": "winter clothing vocabulary",
+        "options": {
+          "A": "coat",
+          "B": "plate",
+          "C": "ticket"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Remember to wear a warm coat because the car heater takes a few minutes to work.",
+        "distractor_notes": "All three are singular countable nouns; only 'coat' collocates with 'wear' and 'warm'."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "noun",
+        "test_focus": "communication collocation (send a message)",
+        "options": {
+          "A": "lesson",
+          "B": "message",
+          "C": "blanket"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Send me a quick message tonight if you would like to join us.",
+        "distractor_notes": "All three are singular countable nouns; 'send a quick message' is a high-frequency collocation, whereas 'lesson' and 'blanket' do not fit."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "narrative_event_recount",
+      "topic": "A busy coffee shop morning",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Every weekday morning, the small corner coffee shop near the station opens its doors at six o'clock.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "By half past seven, however, commuters begin streaming off the trains and quickly fill every table inside."
+        },
+        {
+          "label": "B",
+          "text": "After those final cups are handed out, the exhausted baristas wipe the counters and prepare for the quieter lunch shift."
+        },
+        {
+          "label": "C",
+          "text": "During this first quiet hour, the baker arranges fresh croissants while the baristas warm up the espresso machines."
+        },
+        {
+          "label": "D",
+          "text": "At around nine o'clock, the rush finally eases as the last late office workers grab their takeaway cups."
+        },
+        {
+          "label": "E",
+          "text": "To keep that growing queue moving smoothly, one staff member takes orders in line while two others make drinks."
+        }
+      ],
+      "correct_order": ["C", "A", "E", "D", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'During this first quiet hour' in C refers directly back to opening at six o'clock in Sentence 0."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "logical_connector",
+          "explanation": "'By half past seven, however,' in A contrasts the sudden commuter crowd with the 'quiet hour' in C and advances the clock."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that growing queue' in E refers directly to the commuters streaming in and filling every table in A."
+        },
+        {
+          "transition": "E -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'At around nine o'clock, the rush finally eases' in D advances the timeline from the 7:30 peak handled in E to the end of the morning rush."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'After those final cups are handed out' in B directly links back to 'the last late office workers grab their takeaway cups' in D."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_instructions",
+      "topic": "Steps for a group presentation",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Delivering a clear group presentation requires careful planning well before you step in front of the class.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once everyone has gathered their findings, combine the strongest points into a single set of clean, readable slides."
+        },
+        {
+          "label": "B",
+          "text": "Before the actual assessment day, rehearse the complete talk aloud with a timer so each speaker stays within the limit."
+        },
+        {
+          "label": "C",
+          "text": "First, meet with your teammates to agree on a central message and divide the research into balanced sections."
+        },
+        {
+          "label": "D",
+          "text": "Next, give each member a few days to investigate their assigned part and collect reliable facts or examples."
+        },
+        {
+          "label": "E",
+          "text": "While reviewing those slides together, check that the fonts, colours, and headings look consistent from start to finish."
+        }
+      ],
+      "correct_order": ["C", "D", "A", "E", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'First, meet with your teammates' in C initiates the step-by-step planning sequence introduced in Sentence 0."
+        },
+        {
+          "transition": "C -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Next' and 'their assigned part' in D refer directly back to dividing the research into balanced sections in C."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Once everyone has gathered their findings' in A summarizes completing the investigation and fact collection in D."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'While reviewing those slides together' in E refers directly back to 'a single set of clean, readable slides' created in A."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before the actual assessment day, rehearse the complete talk' in B forms the final preparation stage after the slides are finalized in E."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Job and training opportunities",
+    "instruction": "Read the four people's opinions about job and training opportunities. Then match each statement (1-7) to the correct person (A, B, C, or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Favours practical workplace apprenticeships over expensive university degrees, though acknowledges promotion can be slow without formal qualifications.",
+        "text": "When I left secondary school, I skipped university and joined an electrical apprenticeship instead. Earning a modest wage while learning real skills on site made far more sense to me than accumulating years of student debt. Even though my friends with degrees started on higher salaries, I already have three years of hands-on experience and zero loans to repay. The only drawback is that some large firms still insist on a formal certificate before considering you for management roles."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Criticizes employers who expect staff to fund their own upskilling and praises structured mentorship for recent graduates.",
+        "text": "Too many companies advertise 'career development' during interviews, yet once you are hired they expect you to pay for evening courses out of your own pocket. In my previous role, nobody offered proper guidance, so I wasted months guessing what my manager wanted. Switching to a firm with a structured mentoring programme completely changed my outlook. Having an experienced colleague review my work each week taught me more than any online certificate ever could."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Believes short digital courses allow flexible mid-career pivots, provided learners stay disciplined and choose recognised providers.",
+        "text": "After ten years in retail, I never imagined moving into data analysis without quitting my job. Short online training modules made that transition possible because I could study late at night after putting my children to bed. Of course, not every course is worthwhile; several free videos I tried were outdated and poorly organised. Once I invested in an accredited programme and built a small portfolio of projects, recruiters began taking my applications seriously."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Argues that general soft skills and adaptability matter more to long-term employability than chasing narrow technical certificates.",
+        "text": "People often panic about learning the latest software, forgetting that specific tools go out of fashion within a few years. Throughout my career in hospitality and logistics, what consistently opened doors was knowing how to communicate clearly, calm frustrated clients, and adapt when plans fell apart. Employers can easily teach a new system during your first fortnight on the job, whereas genuine teamwork and problem-solving take years to develop and remain valuable in any industry."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels frustrated by businesses that make misleading promises about staff training?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Too many companies advertise 'career development' during interviews, yet once you are hired they expect you to pay for evening courses out of your own pocket.",
+        "paraphrase_mapping": "misleading promises about staff training -> advertise 'career development' during interviews, yet expect you to pay out of your own pocket",
+        "distractor_trap_notes": "Person A mentions large firms insisting on certificates for management, and Person C mentions outdated free courses, but only Person B complains about employers breaking interview promises."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who believes avoiding financial borrowing was a major advantage of their training route?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Earning a modest wage while learning real skills on site made far more sense to me than accumulating years of student debt... zero loans to repay.",
+        "paraphrase_mapping": "avoiding financial borrowing -> than accumulating years of student debt / zero loans to repay",
+        "distractor_trap_notes": "Person B mentions paying out of pocket for courses and Person C mentions investing in an accredited programme, but only Person A highlights avoiding loans/debt as a key benefit."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who thinks interpersonal abilities hold their value longer than technical knowledge?",
+        "correct_person": "D",
+        "answer_evidence_quote": "specific tools go out of fashion within a few years... genuine teamwork and problem-solving take years to develop and remain valuable in any industry.",
+        "paraphrase_mapping": "interpersonal abilities hold their value longer -> genuine teamwork and problem-solving remain valuable in any industry vs. tools go out of fashion",
+        "distractor_trap_notes": "Person B mentions learning from an experienced colleague, which involves people, but does not compare interpersonal skills' longevity against technical tools."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who managed to change career fields while still keeping up with family and work duties?",
+        "correct_person": "C",
+        "answer_evidence_quote": "After ten years in retail, I never imagined moving into data analysis without quitting my job... study late at night after putting my children to bed.",
+        "paraphrase_mapping": "change career fields while keeping up with family and work duties -> moving from retail into data analysis without quitting / after putting my children to bed",
+        "distractor_trap_notes": "Person D mentions working in both hospitality and logistics, but does not mention balancing retraining with family responsibilities or a current job."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who values regular feedback from a senior coworker over formal digital qualifications?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Having an experienced colleague review my work each week taught me more than any online certificate ever could.",
+        "paraphrase_mapping": "regular feedback from a senior coworker -> experienced colleague review my work each week; formal digital qualifications -> online certificate",
+        "distractor_trap_notes": "Person C talks extensively about online training and accredited programmes, acting as a keyword trap for 'digital qualifications', while Person B explicitly ranks mentoring above online certificates."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who warns that some no-cost learning materials fail to meet acceptable standards?",
+        "correct_person": "C",
+        "answer_evidence_quote": "several free videos I tried were outdated and poorly organised.",
+        "paraphrase_mapping": "no-cost learning materials fail to meet acceptable standards -> free videos were outdated and poorly organised",
+        "distractor_trap_notes": "Person B criticizes companies for not funding courses, but does not critique the quality of free online resources."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who notes that lacking an official diploma can limit progression into leadership positions?",
+        "correct_person": "A",
+        "answer_evidence_quote": "The only drawback is that some large firms still insist on a formal certificate before considering you for management roles.",
+        "paraphrase_mapping": "lacking an official diploma can limit progression into leadership -> insist on a formal certificate before considering you for management roles",
+        "distractor_trap_notes": "Person B mentions managers not offering guidance, acting as a keyword trap for 'management', but only Person A links lacking a formal certificate to restricted access to management."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "The history and future of coffee",
+    "article_title": "From Highland Beans to Uncertain Harvests: The Story of Coffee",
+    "instruction": "Read the article below. Match each numbered paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "Few agricultural products have shaped human social life as profoundly as coffee. Every day, more than two billion cups are brewed across offices, kitchens, and pavement cafés worldwide. Yet behind this familiar morning ritual lies a complex history of trade, cultural transformation, and scientific innovation. As climate patterns shift and consumer tastes evolve, the global coffee industry now stands at a decisive turning point that will determine how future generations experience their favourite drink.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although popular legends credit an Ethiopian goat herder with discovering coffee's stimulating berries in the ninth century, verifiable historical records begin several centuries later across the Red Sea in Yemen. By the fifteenth century, Sufi monasteries were roasting and brewing beans to sustain concentration during late-night prayers. From Yemeni ports such as Mocha, merchants carried dried beans along caravan routes into Cairo, Damascus, and Istanbul. Strict controls initially attempted to prevent fertile seeds from leaving Arabia, yet pilgrims and traders eventually smuggled living plants to India and beyond, launching coffee's transformation from a regional curiosity into a global commodity.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Traces the documented origins of coffee drinking in Yemen and its early trade spread beyond Arabia.",
+        "answer_evidence_quote": "verifiable historical records begin several centuries later across the Red Sea in Yemen... launching coffee's transformation from a regional curiosity into a global commodity.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about the Ethiopian goat-herder legend before focusing on documented Yemeni cultivation and early international diffusion."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "When coffee arrived in seventeenth-century Europe, it sparked far more than a shift in beverage preferences. Unlike taverns that served beer or wine, newly opened coffeehouses in London, Paris, and Vienna encouraged sober conversation and lively intellectual exchange. For the modest price of a single cup, merchants, scientists, and journalists could read newspapers, debate politics, and broker shipping insurance. Because these venues welcomed people from diverse social ranks, some monarchs viewed them with suspicion as breeding grounds for dissent. Nevertheless, coffeehouses rapidly became enduring engines of civic debate, financial innovation, and modern urban sociability.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Explains how European coffeehouses acted as hubs for public debate, business, and social exchange.",
+        "answer_evidence_quote": "coffeehouses rapidly became enduring engines of civic debate, financial innovation, and modern urban sociability.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions monarchs' suspicion and shipping insurance as supporting details, whereas the global main idea is the civic and intellectual role of coffeehouses."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Today's coffee market depends heavily on just two botanical species: Arabica, prized for its nuanced flavour, and Robusta, valued for its higher caffeine content and sturdier yield. Behind every supermarket bag, however, lies an imbalanced supply chain involving roughly twenty-five million smallholder farmers across Latin America, Africa, and Southeast Asia. While multinational roasters and retail chains capture the lion's share of profits, growers remain acutely exposed to volatile international commodity prices. When market rates tumble below production costs, rural families struggle to maintain their farms, prompting younger generations to abandon agriculture altogether for urban work.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Highlights the economic vulnerability of smallholder coffee farmers within an unequal global supply chain.",
+        "answer_evidence_quote": "While multinational roasters and retail chains capture the lion's share of profits, growers remain acutely exposed to volatile international commodity prices.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Paired closely with Heading 4 (environmental threats to coffee crops) and Heading 8 (unused distractor on consumer spending); focuses specifically on farmers' financial insecurity."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Even if market prices stabilised overnight, coffee cultivation would still face an unprecedented biological threat from rising global temperatures. Arabica trees thrive only within a narrow band of cool highland climates and predictable rainfall. As mountain regions warm, suitable growing zones are shrinking rapidly while destructive pests, such as the coffee berry borer and leaf rust fungus, climb to higher altitudes than ever before. Agronomists warn that without urgent intervention, nearly half of the land currently suitable for Arabica production could become unviable by 2050, squeezing global supply and driving up costs for everyone.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Examines how climate change and spreading pests threaten the land needed to grow Arabica coffee.",
+        "answer_evidence_quote": "coffee cultivation would still face an unprecedented biological threat from rising global temperatures... nearly half of the land currently suitable for Arabica production could become unviable by 2050.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession ('Even if market prices stabilised overnight') linking back to Paragraph 3 before pivoting to ecological and climatic threats."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "In response to these ecological pressures, plant scientists are searching wild forests and gene banks for forgotten coffee relatives that can survive heat and drought. One promising candidate is Coffea stenophylla, a rare West African species rediscovered in the wild that tolerates temperatures several degrees warmer than Arabica while still delivering a remarkably sweet, complex cup. Alongside reviving wild varieties, researchers are cross-breeding hardier hybrids and mapping plant genomes to accelerate disease resistance. Although scaling up new trees takes years of patient field trials, botanical diversity offers a vital lifeline for traditional farming communities.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Describes scientific efforts to rediscover wild species and breed climate-resilient coffee plants.",
+        "answer_evidence_quote": "plant scientists are searching wild forests and gene banks for forgotten coffee relatives that can survive heat and drought.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Forms a near-synonym pair with Heading 2 (laboratory-made beanless coffee); Paragraph 5 focuses on agricultural breeding of resilient living plants rather than synthetic substitutes."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "At the same time, a growing wave of speciality consumers is reshaping how coffee is sourced, roasted, and valued. Rather than treating beans as an anonymous bulk ingredient, independent roasters increasingly publish exact farm names, harvest elevations, and processing methods on every package. Direct-trade agreements allow buyers to negotiate transparently with cooperatives, rewarding meticulous harvesting and shade-grown practices with substantial price premiums. Critics point out that artisanal coffee remains a niche luxury for affluent urbanites, yet its emphasis on traceability has gradually pressured even mainstream supermarket brands to adopt stricter ethical standards.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Explores how speciality coffee culture and transparency demands are pushing fairer sourcing practices.",
+        "answer_evidence_quote": "a growing wave of speciality consumers is reshaping how coffee is sourced, roasted, and valued... emphasis on traceability has gradually pressured even mainstream supermarket brands.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'price premiums' and 'affluent urbanites', tempting readers toward unused Heading 8, but the central idea is traceability and ethical sourcing reshaping the market."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Meanwhile, food-technology startups are asking a far more radical question: does the coffee of tomorrow need coffee beans at all? Using precision fermentation and roasted botanical ingredients such as date seeds, chicory, and sunflower husks, several laboratories have formulated 'beanless' brews designed to replicate the aroma, acidity, and caffeine kick of conventional espresso. Proponents claim these alternatives slash water consumption and eliminate tropical deforestation entirely. While purists remain sceptical that synthetic blends will ever rival single-origin pour-overs, beanless coffee could soon find a foothold in mass-market iced drinks and ready-to-drink cans.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Introduces food-tech alternatives producing bean-free coffee to reduce environmental impact.",
+        "answer_evidence_quote": "several laboratories have formulated 'beanless' brews designed to replicate the aroma, acidity, and caffeine kick of conventional espresso.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts directly with Heading 6 (resilient living coffee varieties) by focusing on beanless laboratory substitutes."
+      }
+    ],
+    "headings_pool": [
+      { "heading_id": 1, "text": "Financial struggles facing small-scale growers" },
+      { "heading_id": 2, "text": "Developing coffee substitutes without traditional beans" },
+      { "heading_id": 3, "text": "Early documented origins and global spread" },
+      { "heading_id": 4, "text": "Growing environmental threats to coffee harvests" },
+      { "heading_id": 5, "text": "Rising demand for traceable and ethical sourcing" },
+      { "heading_id": 6, "text": "Breeding tougher varieties to withstand warming climates" },
+      { "heading_id": 7, "text": "How cafés transformed European public life" },
+      { "heading_id": 8, "text": "Health risks linked to excessive caffeine consumption" }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows plausible coffee vocabulary ('caffeine', 'consumption') mentioned briefly in Paragraphs 3 and 7, but no paragraph in the article discusses medical or health risks of drinking too much caffeine."
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "test_number": 7,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Starting a new part-time job",
+    "instruction": "Choose one word (A, B, or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Aunt Claire,\nI have some exciting (0) ___ to share with you! I started my new part-time job at the bookshop near the library last Saturday. The manager is very (1) ___ and showed me how to use the till on my first morning. Most of the customers are friendly, although the shop gets really (2) ___ on Sunday afternoons when families visit. I work ten hours a week, which still leaves enough (3) ___ for my college classes. Next month, I plan to (4) ___ half of my wages for a summer trip to Scotland. Come and (5) ___ me at the shop soon!\nLove,\nOliver",
+    "example_gap_0": {
+      "options": {
+        "A": "news",
+        "B": "snow",
+        "C": "salt"
+      },
+      "correct_option": "A",
+      "correct_word": "news"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "personality adjective describing supportive manager",
+        "options": {
+          "A": "empty",
+          "B": "kind",
+          "C": "round"
+        },
+        "correct_option": "B",
+        "answer_evidence": "The manager is very kind and showed me how to use the till on my first morning.",
+        "distractor_notes": "All three are adjectives; 'kind' fits a helpful person, whereas 'empty' and 'round' describe physical objects or spaces."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "adjective",
+        "test_focus": "contextual adjective describing a crowded shop",
+        "options": {
+          "A": "busy",
+          "B": "sweet",
+          "C": "soft"
+        },
+        "correct_option": "A",
+        "answer_evidence": "the shop gets really busy on Sunday afternoons when families visit.",
+        "distractor_notes": "All three are adjectives; 'busy' collocates with shops having many visitors, while 'sweet' and 'soft' do not."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "high-frequency collocation (enough time)",
+        "options": {
+          "A": "soup",
+          "B": "rain",
+          "C": "time"
+        },
+        "correct_option": "C",
+        "answer_evidence": "I work ten hours a week, which still leaves enough time for my college classes.",
+        "distractor_notes": "All three are uncountable nouns; 'leaves enough time' is a core A1-A2 collocation."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "verb",
+        "test_focus": "money collocation (save wages)",
+        "options": {
+          "A": "save",
+          "B": "wash",
+          "C": "jump"
+        },
+        "correct_option": "A",
+        "answer_evidence": "I plan to save half of my wages for a summer trip to Scotland.",
+        "distractor_notes": "All three are base verbs; 'save' collocates with 'wages' for a future trip."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb",
+        "test_focus": "social invitation verb (visit someone)",
+        "options": {
+          "A": "cook",
+          "B": "visit",
+          "C": "climb"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Come and visit me at the shop soon!",
+        "distractor_notes": "All three are transitive base verbs; 'visit me at the shop' fits an invitation to a relative."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "narrative_event_recount",
+      "topic": "A live music show at the town park",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Last Friday evening, the town council hosted a free outdoor music show in Central Park.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "When the main jazz band finally stepped onto the stage at eight, the audience clapped and danced along."
+        },
+        {
+          "label": "B",
+          "text": "Because the event required no tickets, hundreds of residents arrived early with folding chairs and picnic baskets."
+        },
+        {
+          "label": "C",
+          "text": "Despite that brief shower, the musicians kept playing under the covered roof and won warm cheers from the crowd."
+        },
+        {
+          "label": "D",
+          "text": "Halfway through their lively set, however, a sudden summer rainstorm forced listeners to open their umbrellas."
+        },
+        {
+          "label": "E",
+          "text": "Shortly before ten o'clock, the band played one final song as the clear night sky returned overhead."
+        }
+      ],
+      "correct_order": ["B", "A", "D", "C", "E"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Because the event required no tickets' in B directly refers back to 'a free outdoor music show' in Sentence 0."
+        },
+        {
+          "transition": "B -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'When the main jazz band finally stepped onto the stage at eight' in A moves from the audience arriving early in B to the start of the concert."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Halfway through their lively set, however,' in D refers back to 'the main jazz band' performing in A and introduces a weather disruption."
+        },
+        {
+          "transition": "D -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Despite that brief shower' in C directly links back to 'a sudden summer rainstorm' in D."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Shortly before ten o'clock, the band played one final song' in E concludes the performance after the band played through the rain in C."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "historical_progression",
+      "topic": "How public libraries modernized",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Over the past thirty years, public libraries have changed dramatically from quiet book warehouses into lively community hubs.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "As home internet became widespread in the 2000s, libraries expanded further by offering e-books and downloadable audiobooks."
+        },
+        {
+          "label": "B",
+          "text": "Today, visitors use these flexible spaces not only to borrow novels, but also to attend coding workshops and job clinics."
+        },
+        {
+          "label": "C",
+          "text": "In the early 1990s, most branches still relied on wooden card catalogues and strict rules demanding total silence."
+        },
+        {
+          "label": "D",
+          "text": "Because more readers could now access digital books from home, managers redesigned interior floors with meeting rooms and cafés."
+        },
+        {
+          "label": "E",
+          "text": "That traditional system first shifted when staff replaced paper index cards with public computers and electronic search terminals."
+        }
+      ],
+      "correct_order": ["C", "E", "A", "D", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'In the early 1990s' in C anchors the starting point of the thirty-year transformation introduced in Sentence 0."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'That traditional system' and 'paper index cards' in E refer directly back to the wooden card catalogues in C."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'As home internet became widespread in the 2000s, libraries expanded further' in A advances from the 1990s computerization in E."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Because more readers could now access digital books from home' in D explicitly links cause-and-effect to the e-books and audiobooks introduced in A."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Today, visitors use these flexible spaces' in B refers directly back to the redesigned meeting rooms and cafés in D and brings the timeline to the present."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Plans for a new public transport station",
+    "instruction": "Read the four people's opinions about plans for a new public transport station in their town. Then match each statement (1-7) to the correct person (A, B, C, or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Enthusiastically supports the station for cutting daily commute times and reducing road congestion.",
+        "text": "Building a modern rail interchange on the edge of town is long overdue. Every weekday morning, I spend nearly an hour crawling along the ring road in bumper-to-bumper traffic just to travel ten kilometres to my office. A fast train service will cut that journey to fifteen minutes and encourage hundreds of drivers to leave their cars behind. Even if construction causes a few noisy months, the long-term reduction in exhaust fumes and wasted mornings will benefit the entire town."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Opposes the chosen site because it threatens a cherished green meadow and fears disruption to nearby homes.",
+        "text": "Nobody disputes that our town needs better connections, yet placing a massive concrete terminal right beside Willow Meadow is a terrible mistake. Dog walkers, joggers, and local schoolchildren rely on that open field every single day, and no amount of newly planted shrubs will replace mature wildlife habitats. Worse still, hundreds of commuters parking along our narrow residential streets will make it impossible for elderly neighbours to pull out of their own driveways safely."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Owns a local shop and sees economic upside, but doubts the council's budget and timetable are realistic.",
+        "text": "As a café owner on the high street, I can certainly see how extra foot traffic from rail passengers could boost small independent businesses. However, having watched the council manage road projects over the past decade, I am deeply sceptical about their claim that the station will finish on time and within budget. They have barely explained how they will pay for connecting feeder buses, and I fear local shopkeepers will end up facing higher business taxes to cover the shortfall."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Supports the project conditionally, insisting on step-free accessibility, clear signage, and affordable fares for all.",
+        "text": "A brand-new station only counts as progress if everyone in the community can actually use it. My father uses a wheelchair, and at the old bus depot broken lifts and narrow kerbs frequently turn simple trips into stressful ordeals. Planners must include spacious lifts, sheltered waiting areas, and clear audio announcements from day one—not as costly afterthoughts. Just as importantly, ticket prices need to stay reasonable, or low-income residents will still be locked out of the service."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who worries that construction costs could eventually lead to heavier charges for local traders?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I am deeply sceptical about their claim that the station will finish on time and within budget... local shopkeepers will end up facing higher business taxes to cover the shortfall.",
+        "paraphrase_mapping": "heavier charges for local traders -> local shopkeepers facing higher business taxes to cover the shortfall",
+        "distractor_trap_notes": "Person D mentions ticket prices and low-income residents, acting as a financial keyword trap, but only Person C worries about local business taxes."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who argues that temporary inconvenience during building work is worth enduring for cleaner air?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Even if construction causes a few noisy months, the long-term reduction in exhaust fumes and wasted mornings will benefit the entire town.",
+        "paraphrase_mapping": "temporary inconvenience during building work -> a few noisy months of construction; cleaner air -> reduction in exhaust fumes",
+        "distractor_trap_notes": "Person B mentions nature and wildlife habitats, acting as an environmental keyword trap, but opposes the station rather than accepting construction noise for cleaner air."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who insists that design features for passengers with mobility needs must be built in from the start?",
+        "correct_person": "D",
+        "answer_evidence_quote": "My father uses a wheelchair... Planners must include spacious lifts, sheltered waiting areas, and clear audio announcements from day one—not as costly afterthoughts.",
+        "paraphrase_mapping": "features for passengers with mobility needs built in from the start -> wheelchair / spacious lifts from day one, not afterthoughts",
+        "distractor_trap_notes": "Person B mentions elderly neighbours struggling with driveways, acting as an older-adult trap, but does not discuss station accessibility features."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who fears that extra vehicles left by rail users will create hazards on nearby residential roads?",
+        "correct_person": "B",
+        "answer_evidence_quote": "hundreds of commuters parking along our narrow residential streets will make it impossible for elderly neighbours to pull out of their own driveways safely.",
+        "paraphrase_mapping": "extra vehicles left by rail users create hazards -> commuters parking along narrow residential streets making it impossible to pull out safely",
+        "distractor_trap_notes": "Person A mentions drivers leaving their cars behind and bumper-to-bumper traffic, acting as a car/traffic trap, but views the station as reducing car problems."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who welcomes the prospect of more visitors bringing extra trade to town-centre shops?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I can certainly see how extra foot traffic from rail passengers could boost small independent businesses.",
+        "paraphrase_mapping": "more visitors bringing extra trade to town-centre shops -> extra foot traffic from rail passengers could boost small independent businesses",
+        "distractor_trap_notes": "Person A says the station will benefit the entire town, but focuses on commuting and air quality rather than retail sales."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who doubts that landscaping efforts can compensate for losing an established natural area?",
+        "correct_person": "B",
+        "answer_evidence_quote": "no amount of newly planted shrubs will replace mature wildlife habitats.",
+        "paraphrase_mapping": "landscaping efforts cannot compensate for losing an established natural area -> newly planted shrubs will not replace mature wildlife habitats",
+        "distractor_trap_notes": "No other person discusses planting or wildlife habitats; clearly uniquely matched to Person B."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who warns that high fares could prevent poorer families from benefiting from the new service?",
+        "correct_person": "D",
+        "answer_evidence_quote": "ticket prices need to stay reasonable, or low-income residents will still be locked out of the service.",
+        "paraphrase_mapping": "high fares could prevent poorer families from benefiting -> ticket prices need to stay reasonable or low-income residents will be locked out",
+        "distractor_trap_notes": "Person C discusses council budgets and shortfalls, acting as a cost trap, while Person D specifically raises passenger fare affordability."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Modern food culture and food waste",
+    "article_title": "Full Plates, Empty Bins: Confronting Modern Food Waste",
+    "instruction": "Read the article below. Match each numbered paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "Never in human history has food been more abundant, visually celebrated, or instantly available to urban consumers than it is today. Yet alongside our obsession with gourmet ingredients and culinary trends sits an uncomfortable paradox: roughly one-third of all food produced globally is lost or discarded before anyone eats it. Understanding why so much nourishment ends up in landfills—and how society can reverse this habit—has become one of the defining environmental challenges of the century.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although household bins often attract the sharpest public criticism, enormous quantities of edible produce vanish long before reaching a single kitchen. Across major agricultural regions, supermarket contracts routinely enforce strict cosmetic specifications governing the size, curve, and colour of fruit and vegetables. A carrot with two tips or an apple carrying a harmless surface blemish is frequently rejected at the packing shed and ploughed straight back into the soil. Because growers fear losing lucrative retail accounts, tonnes of nutritious crops are sacrificed simply to preserve an illusion of uniform perfection on grocery displays.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Shows how supermarket beauty standards cause vast amounts of edible produce to be wasted on farms.",
+        "answer_evidence_quote": "supermarket contracts routinely enforce strict cosmetic specifications... tonnes of nutritious crops are sacrificed simply to preserve an illusion of uniform perfection.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about household bins before shifting to pre-retail cosmetic rejections on farms."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Once groceries do arrive in consumers' cupboards, confusion over printed date labels triggers another massive wave of avoidable waste. Shoppers frequently mistake 'best before' stamps—which indicate peak flavour or texture rather than safety—for strict 'use by' deadlines. Rather than smelling milk or inspecting dry pasta, millions of households automatically discard sealed items the moment a printed date passes. Food safety researchers estimate that clearer, standardised labelling alone could prevent hundreds of thousands of tonnes of perfectly safe groceries from being thrown away each year across Europe and North America.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Explains how misunderstanding food date labels leads households to throw away safe groceries.",
+        "answer_evidence_quote": "confusion over printed date labels triggers another massive wave of avoidable waste. Shoppers frequently mistake 'best before' stamps... for strict 'use by' deadlines.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Forms a near-synonym pair with Heading 7 (portion sizes and dining habits in restaurants); Paragraph 2 focuses specifically on domestic packaging label confusion."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Dining out has introduced its own distinct drivers of waste, fuelled by changing expectations of value and abundance. Over recent decades, restaurant portion sizes have expanded steadily, while all-you-can-eat buffets encourage diners to pile plates far higher than their appetites warrant. In many upscale kitchens, chefs also discard fibrous vegetable stems, herb stalks, and bread crusts in pursuit of refined presentation. Because hospitality venues must keep menus fully stocked until closing time to avoid disappointing late arrivals, significant volumes of prepared dishes are routinely binned at the end of every shift.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Examines how oversized portions, buffets, and kitchen practices generate waste in the hospitality sector.",
+        "answer_evidence_quote": "Dining out has introduced its own distinct drivers of waste... restaurant portion sizes have expanded steadily, while all-you-can-eat buffets encourage diners to pile plates.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 2 (household label confusion) by focusing on restaurant and buffet waste."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Treating discarded food merely as a moral or financial embarrassment overlooks its severe ecological footprint. Every thrown-away meal represents wasted irrigation water, synthetic fertiliser, diesel fuel for transport, and cleared forest land used during production. Worse still, when organic scraps decompose without oxygen inside sealed landfill sites, they release methane—a greenhouse gas dozens of times more potent at trapping heat than carbon dioxide over the short term. Measured collectively, global food loss and waste account for nearly eight percent of all human-caused greenhouse emissions, rivalling the climate impact of entire industrial nations.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Details the hidden resource drain and severe climate impact of decomposing food waste.",
+        "answer_evidence_quote": "global food loss and waste account for nearly eight percent of all human-caused greenhouse emissions, rivalling the climate impact of entire industrial nations.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens by acknowledging moral/financial embarrassment before pivoting to the core environmental and climate cost."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Fortunately, digital platforms are creating nimble new markets that connect surplus supplies with budget-conscious buyers before spoilage occurs. Smartphone applications now allow bakeries, cafés, and grocers to advertise discounted 'magic bags' of unsold evening items for quick collection by nearby residents. Behind the scenes, artificial-intelligence forecasting tools help supermarket chains track weather patterns and local holidays so managers order stock with far greater accuracy. While technology alone cannot fix cultural attitudes toward abundance, these practical tools turn potential landfill waste into affordable meals and measurable cost savings.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Explores how apps and smart forecasting technology rescue surplus food from being discarded.",
+        "answer_evidence_quote": "digital platforms are creating nimble new markets that connect surplus supplies with budget-conscious buyers before spoilage occurs.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Uses bakery 'magic bags' and AI weather forecasting as examples of the broader role of digital innovation in cutting waste."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Governments are also stepping in where voluntary pledges have proved too slow to change corporate behaviour. France made headlines by legally prohibiting large supermarkets from destroying unsold edible goods, requiring them instead to partner with food banks and charities. South Korea achieved an even more dramatic shift in domestic habits through a pay-as-you-throw system using smart bins that weigh household food scraps and charge families accordingly, recycling the collected matter into compost and animal feed. Together, these policies demonstrate that clear incentives and binding rules can rapidly reshape everyday behaviour.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Reviews national laws and financial incentives that successfully compel businesses and households to cut waste.",
+        "answer_evidence_quote": "Governments are also stepping in where voluntary pledges have proved too slow... clear incentives and binding rules can rapidly reshape everyday behaviour.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Cites France and South Korea as contrasting policy examples under the overarching idea of government regulation and incentives."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Ultimately, lasting progress may depend on reviving a quieter cultural shift: learning to respect ingredients from root to leaf. Across social media and community cookery classes, a new generation of cooks is championing 'zero-waste' recipes that turn stale bread into savoury puddings, broccoli stalks into vibrant soups, and citrus peels into syrups. Rather than viewing leftovers as a sign of thrift born of hardship, younger diners increasingly celebrate resourceful cooking as creative, economical, and stylish. Rebuilding this everyday respect for food may prove just as powerful as any app or law.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Highlights a cultural revival of resourceful, zero-waste cooking that values every part of an ingredient.",
+        "answer_evidence_quote": "a new generation of cooks is championing 'zero-waste' recipes... Rebuilding this everyday respect for food may prove just as powerful as any app or law.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'social media' and 'app or law', tempting readers toward Heading 6 or unused Heading 8, while the central idea is cultural change in cooking habits."
+      }
+    ],
+    "headings_pool": [
+      { "heading_id": 1, "text": "The hidden environmental and climate cost of waste" },
+      { "heading_id": 2, "text": "How packaging dates mislead shoppers into binning food" },
+      { "heading_id": 3, "text": "A cultural revival of creative, resourceful cooking" },
+      { "heading_id": 4, "text": "Public policies and laws forcing measurable change" },
+      { "heading_id": 5, "text": "Retail appearance standards that waste crops early" },
+      { "heading_id": 6, "text": "Digital tools helping businesses rescue surplus stock" },
+      { "heading_id": 7, "text": "Why eating out generates avoidable kitchen leftovers" },
+      { "heading_id": 8, "text": "Rising global demand for plant-based meat alternatives" }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Draws on modern food-culture vocabulary ('global demand', 'plant-based') relevant to the broader theme, but no paragraph discusses meat substitutes or vegan diets."
+  }
+}

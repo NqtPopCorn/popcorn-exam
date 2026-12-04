@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "test_number": 6,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "message",
+    "topic": "Inviting a friend over for homework & dinner",
+    "instruction": "Choose one word (A, B, or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Daniel,\nAre you (0) ___ after school on Thursday? Our science homework looks quite difficult this week, so it might be easier to (1) ___ it together at my house. My brother is away at football practice, which means the living room will be completely (2) ___ for studying. Please remember to bring your textbook and a spare (3) ___ in case we need to draw diagrams. Afterwards, you are welcome to stay for dinner because my mum is cooking a big pot of vegetable (4) ___. Let me know if you want me to (5) ___ you from the bus stop.\nSee you soon,\nLiam",
+    "example_gap_0": {
+      "options": {
+        "A": "free",
+        "B": "heavy",
+        "C": "clean"
+      },
+      "correct_option": "A",
+      "correct_word": "free"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "verb",
+        "test_focus": "verb-noun collocation (do homework)",
+        "options": {
+          "A": "do",
+          "B": "say",
+          "C": "buy"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Our science homework looks quite difficult this week, so it might be easier to do it together at my house.",
+        "distractor_notes": "All three are common base verbs; 'do' collocates naturally with 'homework' ('it'), whereas 'say' and 'buy' do not."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "adjective",
+        "test_focus": "contextual adjective for study environment",
+        "options": {
+          "A": "hungry",
+          "B": "slow",
+          "C": "quiet"
+        },
+        "correct_option": "C",
+        "answer_evidence": "the living room will be completely quiet for studying.",
+        "distractor_notes": "All three are adjectives; 'quiet' matches the absence of the brother and suitability for studying."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "stationery vocabulary for drawing",
+        "options": {
+          "A": "pillow",
+          "B": "pencil",
+          "C": "mirror"
+        },
+        "correct_option": "B",
+        "answer_evidence": "bring your textbook and a spare pencil in case we need to draw diagrams.",
+        "distractor_notes": "All three are singular countable nouns; only 'pencil' fits the purpose 'to draw diagrams'."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "noun",
+        "test_focus": "food collocation (a pot of soup)",
+        "options": {
+          "A": "soup",
+          "B": "bread",
+          "C": "cheese"
+        },
+        "correct_option": "A",
+        "answer_evidence": "my mum is cooking a big pot of vegetable soup.",
+        "distractor_notes": "All three are uncountable food nouns; only 'soup' is cooked in 'a big pot' with 'vegetable'."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb",
+        "test_focus": "everyday social verb (meet someone)",
+        "options": {
+          "A": "lend",
+          "B": "wear",
+          "C": "meet"
+        },
+        "correct_option": "C",
+        "answer_evidence": "Let me know if you want me to meet you from the bus stop.",
+        "distractor_notes": "All three are transitive base verbs; 'meet you from the bus stop' is idiomatic British English, while 'lend' and 'wear' make no sense."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "narrative_event_recount",
+      "topic": "Family sports day at the park",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Last Saturday, our neighbourhood association organised its first annual family sports day in Riverside Park.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Following those lively morning races, everyone gathered under the oak trees for a shared picnic lunch."
+        },
+        {
+          "label": "B",
+          "text": "Before the competitions began at ten o'clock, volunteers marked the grass tracks and set up colourful registration tents."
+        },
+        {
+          "label": "C",
+          "text": "By late afternoon, tired but smiling families packed up their blankets and promised to return next summer."
+        },
+        {
+          "label": "D",
+          "text": "Once the starting whistle blew, parents and children cheered loudly through sack races, relays, and a tug-of-war."
+        },
+        {
+          "label": "E",
+          "text": "Refreshed by the food and rest, teams then returned to the main field for a friendly mixed-age football match."
+        }
+      ],
+      "correct_order": ["B", "D", "A", "E", "C"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before the competitions began at ten o'clock' in B sets up the pre-event preparation for the sports day introduced in Sentence 0."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Once the starting whistle blew' in D immediately follows the pre-10:00 setup in B and launches the races."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Following those lively morning races' in A refers directly back to the sack races, relays, and tug-of-war in D."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Refreshed by the food and rest' in E links directly back to the shared picnic lunch under the trees in A."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'By late afternoon, tired but smiling families packed up' in C closes the day after the afternoon football match in E."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_explanation",
+      "topic": "How a cultural festival is planned",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Planning a town cultural festival takes nearly a full year of coordination between local officials and community groups.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Using that approved budget, coordinators invite regional musicians, craft sellers, and street-food stalls to apply for spaces."
+        },
+        {
+          "label": "B",
+          "text": "On the morning of the festival itself, staff inspect electrical cables and welcome the first visitors at the gates."
+        },
+        {
+          "label": "C",
+          "text": "In the initial stage, a small committee selects the festival dates and applies to the council for funding."
+        },
+        {
+          "label": "D",
+          "text": "With the final line-up confirmed, the publicity team prints posters and shares the full timetable online."
+        },
+        {
+          "label": "E",
+          "text": "After reviewing all those applications, they choose a balanced programme that reflects the town's diverse traditions."
+        }
+      ],
+      "correct_order": ["C", "A", "E", "D", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'In the initial stage' in C begins the year-long planning timeline introduced in Sentence 0."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Using that approved budget' in A refers back to applying to the council for funding in C."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'After reviewing all those applications' in E refers directly to the performers and stalls invited to apply in A."
+        },
+        {
+          "transition": "E -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'With the final line-up confirmed' in D builds directly on choosing the balanced programme in E."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'On the morning of the festival itself' in B moves from pre-event publicity in D to the live opening day."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Living in a big city vs. countryside",
+    "instruction": "Read the four people's opinions about living in a big city versus the countryside. Then match each statement (1-7) to the correct person (A, B, C, or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Loves the cultural variety and convenience of city living without a car, despite high rent.",
+        "text": "People constantly ask how I tolerate the noise and sky-high rent in the capital, yet I would never trade this energy for rural quiet. Within a ten-minute walk of my tiny flat, I have late-night cinemas, international food markets, and three metro lines, so I have never even needed to learn to drive. Sure, my monthly housing bill eats up half my pay, but having galleries, concerts, and career opportunities right outside my door makes every penny worthwhile."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Moved to a village for cleaner air and space for children, though dislikes relying on a car for basic errands.",
+        "text": "Relocating to a farming village five years ago transformed our family life. Our children now cycle safely along quiet lanes, and waking up to birdsong instead of sirens has done wonders for my stress levels. Even so, rural life is not quite the effortless dream shown on television. Because the local bus runs only twice a day, we spend far too much time driving to supermarkets, clinics, and after-school clubs in the nearest market town."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Feels isolated in the countryside during winter and prefers mid-sized regional towns as a practical compromise.",
+        "text": "I spent two years renting a cottage in the hills and found the winter months surprisingly lonely. Neighbours were polite, yet everyone kept to themselves once darkness fell at four o'clock, and unreliable internet made working from home a daily headache. Moving to a medium-sized university town gave me the best balance: I can reach woodland trails in fifteen minutes while still enjoying reliable broadband, lively cafés, and a genuine sense of community."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Worries that wealthy city newcomers are pushing up rural house prices and eroding traditional village life.",
+        "text": "Having grown up in the countryside, I used to welcome the idea of more people appreciating rural areas. Lately, though, seeing remote workers from the city buy up local cottages as weekend homes has left me deeply uneasy. Property prices have climbed so fast that young people born in this village can no longer afford to stay near their families, and half the houses sit empty from Monday to Friday, starving our little shop of regular customers."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels that urban conveniences justify the steep cost of accommodation?",
+        "correct_person": "A",
+        "answer_evidence_quote": "my monthly housing bill eats up half my pay, but having galleries, concerts, and career opportunities right outside my door makes every penny worthwhile.",
+        "paraphrase_mapping": "urban conveniences justify the steep cost of accommodation -> galleries, concerts, and career opportunities make every penny of housing bill worthwhile",
+        "distractor_trap_notes": "Person D also mentions high property prices, but in the countryside and as a social problem rather than a worthwhile trade-off."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who is concerned that outsiders are making it hard for local youth to remain in their hometown?",
+        "correct_person": "D",
+        "answer_evidence_quote": "seeing remote workers from the city buy up local cottages... young people born in this village can no longer afford to stay near their families",
+        "paraphrase_mapping": "outsiders making it hard for local youth to remain -> remote workers from the city buying cottages so young people born here cannot afford to stay",
+        "distractor_trap_notes": "Person B mentions children thriving in a village, acting as a keyword trap for youth, but expresses no concern about housing affordability."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who experienced practical difficulties with technology while living in a rural area?",
+        "correct_person": "C",
+        "answer_evidence_quote": "unreliable internet made working from home a daily headache.",
+        "paraphrase_mapping": "practical difficulties with technology -> unreliable internet made working from home a daily headache",
+        "distractor_trap_notes": "Person D mentions remote workers, which implies internet use, but never mentions technical or connectivity problems."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who appreciates being able to manage daily travel without owning a private vehicle?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Within a ten-minute walk of my tiny flat, I have... three metro lines, so I have never even needed to learn to drive.",
+        "paraphrase_mapping": "manage daily travel without owning a private vehicle -> walk and three metro lines, never needed to learn to drive",
+        "distractor_trap_notes": "Person B mentions driving frequently and infrequent buses, providing a direct contrast trap."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who feels that media portrayals of country living hide its everyday transport drawbacks?",
+        "correct_person": "B",
+        "answer_evidence_quote": "rural life is not quite the effortless dream shown on television. Because the local bus runs only twice a day, we spend far too much time driving",
+        "paraphrase_mapping": "media portrayals hide everyday transport drawbacks -> not the effortless dream shown on television / bus runs twice a day, too much time driving",
+        "distractor_trap_notes": "Person A mentions cinemas, and Person C mentions rural loneliness, but only Person B contrasts TV portrayals with rural transport inconvenience."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who found that a smaller urban settlement offered a better middle ground than extreme options?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Moving to a medium-sized university town gave me the best balance: I can reach woodland trails in fifteen minutes while still enjoying reliable broadband, lively cafés",
+        "paraphrase_mapping": "smaller urban settlement offered a better middle ground -> medium-sized university town gave me the best balance",
+        "distractor_trap_notes": "Person B mentions driving to a nearby market town for errands, but does not live there or advocate it as a compromise."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who noticed a clear improvement in personal wellbeing after leaving urban noise behind?",
+        "correct_person": "B",
+        "answer_evidence_quote": "waking up to birdsong instead of sirens has done wonders for my stress levels.",
+        "paraphrase_mapping": "improvement in personal wellbeing after leaving urban noise -> waking up to birdsong instead of sirens did wonders for stress levels",
+        "distractor_trap_notes": "Person A mentions urban noise ('tolerate the noise') as a keyword trap, but chooses to stay in the city rather than leaving it."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Smartphones and digital dependence",
+    "article_title": "Always Connected: Living in the Age of the Smartphone",
+    "instruction": "Read the article below. Match each numbered paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "In less than two decades, the smartphone has evolved from a luxury gadget for business executives into an indispensable personal companion. Billions of people now wake to phone alarms, navigate unfamiliar streets with satellite maps, and pay for groceries with a tap of glass. Yet as these pocket computers absorb ever more aspects of daily existence, psychologists, educators, and technologists are asking whether constant connectivity is quietly reshaping human attention, relationships, and independence.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "At first glance, blaming individual willpower for excessive screen time seems straightforward. In reality, modern mobile applications are deliberately engineered by teams of behavioural psychologists and data scientists to maximise user retention. Features such as infinite scrolling, unpredictable notification badges, and algorithmically curated feeds exploit the brain's reward circuitry in much the same way as slot machines. Every brief check delivers a tiny burst of novelty that keeps people reaching for their pockets dozens of times an hour. Understanding these persuasive design mechanisms helps explain why even highly disciplined adults frequently struggle to put their devices down.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Explains how deliberate psychological design features keep users hooked on mobile apps.",
+        "answer_evidence_quote": "modern mobile applications are deliberately engineered by teams of behavioural psychologists and data scientists to maximise user retention.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about individual willpower before pivoting to deliberate persuasive design by tech teams."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "The cognitive cost of this constant interruption reaches far beyond the moments actually spent staring at a screen. Laboratory experiments have shown that merely having a silenced smartphone visible on a desk reduces available working memory, because part of the brain expends effort resisting the urge to check it. In classrooms and offices alike, frequent micro-distractions fragment deep reading and slow complex problem-solving. Even after a brief alert is dismissed, it can take several minutes for a person to regain full concentration, leaving many workers feeling perpetually busy yet oddly dissatisfied with what they have accomplished.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Details how smartphone presence and interruptions impair focus and deep cognitive work.",
+        "answer_evidence_quote": "merely having a silenced smartphone visible on a desk reduces available working memory... frequent micro-distractions fragment deep reading.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Forms a near-synonym pair with Heading 6 (effects on face-to-face social relationships); Paragraph 2 focuses strictly on individual attention and mental performance."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Smartphones have also subtly altered the texture of face-to-face social life. Sociologists use the term 'phubbing'—snubbing someone in favour of a phone—to describe the now-familiar sight of friends or family members glancing at messages mid-conversation. Survey research indicates that when a phone sits on a café table between two people, both participants report lower feelings of empathy and conversational depth, even if neither touches the device. Paradoxically, tools created to keep distant loved ones close can create an invisible barrier between people sharing the exact same room, eroding trust over time.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Examines how phone habits weaken empathy and connection during in-person conversations.",
+        "answer_evidence_quote": "when a phone sits on a café table between two people, both participants report lower feelings of empathy and conversational depth.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Paired with Heading 1 (cognitive focus); here the impact is interpersonal rather than mental concentration."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "While much public debate focuses on mental distraction, heavy evening phone use also disrupts fundamental physical processes—most notably sleep. Bright short-wavelength blue light emitted by displays signals the brain that it is still daytime, delaying the release of melatonin, the hormone that prepares the body for rest. Equally damaging is the emotional stimulation of reading late-night work emails or heated social media debates just before switching off the lamp. Over months, chronic sleep deprivation impairs immune function, heightens irritability, and leaves teenagers and adults alike struggling to stay alert the following morning.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Describes how nighttime smartphone exposure harms sleep hormones and next-day physical health.",
+        "answer_evidence_quote": "heavy evening phone use also disrupts fundamental physical processes—most notably sleep.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession to mental distraction before shifting to biological sleep disruption and physical health."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Yet framing smartphones purely as harmful overlooks the remarkable practical autonomy they provide, particularly for underserved groups. For people with visual impairments, screen readers and real-time object-recognition apps make independent travel and shopping far easier than in the past. In rural regions with scarce banking branches, mobile money platforms enable small traders to save safely and receive payments without travelling hours to a town. Similarly, language-translation tools and instant emergency alerts have turned an everyday handset into a genuinely empowering safety net that millions would be reluctant to surrender.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Highlights the empowering everyday benefits of smartphones for accessibility and underserved communities.",
+        "answer_evidence_quote": "overlooks the remarkable practical autonomy they provide, particularly for underserved groups.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions mobile banking and translation apps as concrete examples supporting the broader theme of practical empowerment and inclusion."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Growing awareness of digital fatigue has sparked a lively pushback among consumers seeking healthier boundaries. Sales of stripped-down 'dumb phones' capable only of calls and basic texts have surged among young adults wanting calmer weekends. Others keep their smartphones but switch screens to greyscale, delete social apps, or adopt strict phone-free zones in bedrooms and dining rooms. Meanwhile, several European countries have restricted mobile phones during the school day, reporting noticeable drops in lunchtime isolation and higher student engagement, suggesting that simple environmental rules often outperform individual self-control.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Reviews practical personal and institutional strategies to curb excessive phone use.",
+        "answer_evidence_quote": "Growing awareness of digital fatigue has sparked a lively pushback among consumers seeking healthier boundaries.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'Sales of stripped-down dumb phones' as a detail, avoiding confusion with unused Heading 8 about manufacturing costs or e-waste."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Looking ahead, the central question is no longer whether society will abandon mobile devices, but how to design technology that respects human limits. Advocates of 'calm technology' argue that software should inform users quietly without hijacking their attention, while lawmakers in several jurisdictions are debating age-verification rules and limits on addictive algorithmic feeds for minors. Ultimately, achieving a sustainable digital culture will require a dual effort: smarter regulation of tech platforms alongside deliberate everyday habits that keep smartphones firmly in the role of helpful tools rather than constant masters.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Calls for combining calmer software design, regulation, and personal habits for a balanced digital future.",
+        "answer_evidence_quote": "achieving a sustainable digital culture will require a dual effort: smarter regulation of tech platforms alongside deliberate everyday habits.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions age-verification rules for minors as one example within the overarching forward-looking vision for balanced regulation and design."
+      }
+    ],
+    "headings_pool": [
+      { "heading_id": 1, "text": "Hidden costs to concentration and mental performance" },
+      { "heading_id": 2, "text": "How mobile tools expand independence and inclusion" },
+      { "heading_id": 3, "text": "Combining regulation and design for healthier tech" },
+      { "heading_id": 4, "text": "Psychological tricks engineered to capture user attention" },
+      { "heading_id": 5, "text": "Practical ways people and schools limit screen time" },
+      { "heading_id": 6, "text": "The quiet damage done to in-person relationships" },
+      { "heading_id": 7, "text": "Why late-night scrolling undermines physical rest" },
+      { "heading_id": 8, "text": "Environmental damage caused by discarded mobile devices" }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Uses familiar smartphone topic vocabulary ('mobile devices', 'environmental') that sounds plausible for a tech article, but no paragraph addresses electronic waste or manufacturing pollution."
+  }
+}

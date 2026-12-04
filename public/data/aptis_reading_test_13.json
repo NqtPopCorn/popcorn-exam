@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 13,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Visiting grandparents in the countryside",
+    "instruction": "Choose one word (A, B or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Maya,\n\nI am writing from my grandparents' village, where I arrived (0) yesterday afternoon. Their small stone house sits next to a quiet river, and the air here feels much (1) _____ than in the city. Every morning, my grandfather and I (2) _____ a long walk through the apple orchard before breakfast. In the afternoon, my grandmother teaches me how to (3) _____ fresh bread in her old kitchen. We usually eat dinner early and sit outside (4) _____ the stars appear. I am going to stay until Sunday, so I will bring you a jar of homemade jam when I get (5) _____.\n\nSee you soon,\nLiam",
+    "example_gap_0": {
+      "options": {
+        "A": "yesterday",
+        "B": "tomorrow",
+        "C": "soon"
+      },
+      "correct_option": "A",
+      "correct_word": "yesterday"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective (comparative)",
+        "test_focus": "Contextual comparative adjective",
+        "options": {
+          "A": "cleaner",
+          "B": "taller",
+          "C": "busier"
+        },
+        "correct_option": "A",
+        "answer_evidence": "the air here feels much cleaner than in the city",
+        "distractor_notes": "'taller' cannot describe air quality; 'busier' describes crowds or traffic, contradicting a quiet countryside village."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "verb (base form)",
+        "test_focus": "High-frequency verb-noun collocation (take a walk)",
+        "options": {
+          "A": "do",
+          "B": "take",
+          "C": "put"
+        },
+        "correct_option": "B",
+        "answer_evidence": "my grandfather and I take a long walk through the apple orchard",
+        "distractor_notes": "'do' and 'put' do not collocate with 'a long walk' in standard English."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb (base form)",
+        "test_focus": "Everyday cooking verb collocation",
+        "options": {
+          "A": "boil",
+          "B": "fry",
+          "C": "bake"
+        },
+        "correct_option": "C",
+        "answer_evidence": "teaches me how to bake fresh bread in her old kitchen",
+        "distractor_notes": "'boil' is for water or pasta and 'fry' is for oil in a pan; bread is cooked in an oven ('bake')."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "conjunction",
+        "test_focus": "Time conjunction",
+        "options": {
+          "A": "until",
+          "B": "because",
+          "C": "unless"
+        },
+        "correct_option": "A",
+        "answer_evidence": "sit outside until the stars appear",
+        "distractor_notes": "'because' expresses reason and 'unless' expresses negative condition; neither fits the duration of sitting outside up to nightfall."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "adverb",
+        "test_focus": "Phrasal verb / everyday expression (get back)",
+        "options": {
+          "A": "up",
+          "B": "back",
+          "C": "away"
+        },
+        "correct_option": "B",
+        "answer_evidence": "bring you a jar of homemade jam when I get back",
+        "distractor_notes": "'get up' means waking out of bed and 'get away' means escaping or going on holiday; 'get back' means returning home."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal_recount",
+      "topic": "A stormy ferry crossing",
+      "instruction": "The sentences below are from a story about a boat journey. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Last October, my sister and I boarded the evening ferry from the mainland to a small northern island.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Despite that delay, everyone cheered loudly when the harbour lights finally appeared through the mist."
+        },
+        {
+          "label": "B",
+          "text": "When we left the port, the sky looked calm and most passengers stayed outside on the upper deck."
+        },
+        {
+          "label": "C",
+          "text": "Because the ship was rolling heavily in those waves, the captain announced that we would arrive an hour late."
+        },
+        {
+          "label": "D",
+          "text": "Twenty minutes later, however, dark clouds gathered quickly and strong winds began to push tall waves against the hull."
+        },
+        {
+          "label": "E",
+          "text": "Crew members immediately asked everyone on deck to move indoors and keep their seats fastened."
+        }
+      ],
+      "correct_order": [
+        "B",
+        "D",
+        "E",
+        "C",
+        "A"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'When we left the port' immediately follows boarding the ferry in Sentence 0 and establishes the initial calm conditions."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Twenty minutes later, however' directly contrasts the calm sky in B with sudden dark clouds, strong winds, and tall waves."
+        },
+        {
+          "transition": "D -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "Following the sudden storm in D, 'immediately asked everyone on deck to move indoors' refers back to the passengers on the upper deck (B) reacting to the storm (D)."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'in those waves' links back to the tall waves in D while passengers are already seated indoors (E), explaining why the captain announced an hour's delay."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Despite that delay' directly refers to arriving an hour late in C and resolves the journey with the arrival at the harbour."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "historical_sequence",
+      "topic": "How paper money became widespread",
+      "instruction": "The sentences below are from a short history of paper money. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For thousands of years, merchants across Asia and Europe relied on heavy metal coins to pay for goods.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Centuries later, European banks adopted a similar practice after travellers described seeing paper bills in China."
+        },
+        {
+          "label": "B",
+          "text": "Instead of dragging those heavy coins along dangerous trade routes, traders began leaving them with trusted deposit shops."
+        },
+        {
+          "label": "C",
+          "text": "In return, each shop issued a written receipt promising to hand back the exact weight of metal on demand."
+        },
+        {
+          "label": "D",
+          "text": "Eventually, governments took over printing these notes themselves, turning paper currency into the everyday standard we use today."
+        },
+        {
+          "label": "E",
+          "text": "Over time, merchants realized they could simply pass these paper receipts directly to other sellers instead of collecting the metal."
+        }
+      ],
+      "correct_order": [
+        "B",
+        "C",
+        "E",
+        "A",
+        "D"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those heavy coins' directly refers back to 'heavy metal coins' introduced in Sentence 0."
+        },
+        {
+          "transition": "B -> C",
+          "cohesion_device": "logical_connector",
+          "explanation": "'In return, each shop' refers back to the 'trusted deposit shops' in B and explains what traders received for depositing coins."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'these paper receipts' refers directly to the 'written receipt' introduced in C."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Centuries later' advances the timeline from Chinese merchants passing receipts (E) to European banks adopting 'a similar practice'."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Eventually, governments took over printing these notes' concludes the historical progression from private banks (A) to modern national currency."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Childhood memories of summer holidays",
+    "instruction": "Read the four people's opinions about childhood summer holidays. Then match each statement (1-7) to the correct person (A, B, C or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Fond of unstructured boredom that sparked imagination; felt no need for expensive trips.",
+        "text": "People often imagine childhood summers as an endless string of trips, yet my parents rarely took time off work. My brothers and I spent July and August on our quiet suburban street with no fixed timetable. Honestly, having nothing arranged was the best gift we could have received. Whenever we ran out of ideas, we built cardboard forts or invented elaborate street games that lasted for days. Watching today's kids rush between organized camps makes me grateful for those empty afternoons."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Loved annual seaside trips with relatives, though long journeys and crowded rooms were tiring.",
+        "text": "Every August, three generations of my family squeezed into a rented cottage near the coast. The five-hour drive in an overheated car tested everyone's patience, and sharing a tiny bunk room with four cousins meant very little sleep. Still, those small discomforts fade beside the memory of evening barbecues and learning to swim in cold waves. Even now, the smell of sunscreen instantly brings back my uncle's terrible jokes. I would happily put up with the cramped space all over again."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Found long school breaks isolating and preferred returning to the routine of school.",
+        "text": "Unlike most of my friends, I never felt particularly excited when the school bell rang for the final time in June. Because we lived miles from the nearest town, seeing classmates during the holidays required a parent to drive me, which seldom happened. After the first couple of weeks, the silence around the house felt heavy rather than peaceful. I read piles of library books to pass the hours, and by late August I was quietly relieved to pack my schoolbag again."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Spent summers helping at a family market stall, which felt unfair then but proved valuable later.",
+        "text": "While other teenagers lounged at the local swimming pool, I spent my summers stacking crates of tomatoes at my parents' market stall from six in the morning. At the time, I resented losing my free mornings and envied friends who went camping abroad. Looking back, however, dealing with impatient customers and calculating change taught me confidence that no classroom ever offered. Those early shifts may have ruined my lie-ins, yet they prepared me remarkably well for adult working life."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who believes that having unscheduled free time encouraged creativity?",
+        "correct_person": "A",
+        "answer_evidence_quote": "having nothing arranged was the best gift we could have received. Whenever we ran out of ideas, we built cardboard forts or invented elaborate street games",
+        "paraphrase_mapping": "'unscheduled free time' -> 'no fixed timetable / having nothing arranged'; 'encouraged creativity' -> 'built cardboard forts or invented elaborate street games'.",
+        "distractor_trap_notes": "Person C also had lots of empty hours ('pass the hours'), but experienced them as heavy and isolating rather than creatively inspiring."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who feels that minor inconveniences during holiday trips were worth tolerating?",
+        "correct_person": "B",
+        "answer_evidence_quote": "those small discomforts fade beside the memory of evening barbecues... I would happily put up with the cramped space all over again.",
+        "paraphrase_mapping": "'minor inconveniences' -> 'small discomforts / cramped space'; 'worth tolerating' -> 'fade beside the memory / happily put up with... all over again'.",
+        "distractor_trap_notes": "Person D mentions unpleasant early shifts, but those were at work rather than on a holiday trip."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who looked forward to the end of the summer break?",
+        "correct_person": "C",
+        "answer_evidence_quote": "by late August I was quietly relieved to pack my schoolbag again.",
+        "paraphrase_mapping": "'looked forward to the end of the summer break' -> 'quietly relieved to pack my schoolbag again'.",
+        "distractor_trap_notes": "Person A mentions 'July and August' and Person B mentions 'Every August', creating calendar keyword traps without wanting school to resume."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who now appreciates an experience they disliked as a young person?",
+        "correct_person": "D",
+        "answer_evidence_quote": "At the time, I resented losing my free mornings... Looking back, however, dealing with impatient customers and calculating change taught me confidence",
+        "paraphrase_mapping": "'disliked as a young person' -> 'At the time, I resented'; 'now appreciates' -> 'Looking back, however... prepared me remarkably well'.",
+        "distractor_trap_notes": "Person B mentions 'tested everyone's patience', but loved the trips even at the time rather than resenting them."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who mentions a specific scent that triggers memories of a relative?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Even now, the smell of sunscreen instantly brings back my uncle's terrible jokes.",
+        "paraphrase_mapping": "'a specific scent' -> 'the smell of sunscreen'; 'triggers memories of a relative' -> 'instantly brings back my uncle's terrible jokes'.",
+        "distractor_trap_notes": "Person A and D mention family members ('parents', 'brothers'), but neither connects them to a sensory smell trigger."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who contrasts their own childhood summers with the packed schedules of modern children?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Watching today's kids rush between organized camps makes me grateful for those empty afternoons.",
+        "paraphrase_mapping": "'packed schedules of modern children' -> 'today's kids rush between organized camps'; 'contrasts' -> 'makes me grateful for those empty afternoons'.",
+        "distractor_trap_notes": "Person D mentions 'friends who went camping abroad', which is a surface trap for 'camps', referring to peers at the time rather than modern children."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who says their summer duties gave them practical skills for later employment?",
+        "correct_person": "D",
+        "answer_evidence_quote": "dealing with impatient customers and calculating change taught me confidence... prepared me remarkably well for adult working life.",
+        "paraphrase_mapping": "'summer duties' -> 'stacking crates... early shifts'; 'practical skills for later employment' -> 'prepared me remarkably well for adult working life'.",
+        "distractor_trap_notes": "Person A mentions 'parents rarely took time off work', a surface trap for 'work' that does not refer to the speaker's own employment skills."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Cashless societies and digital payments",
+    "article_title": "Beyond Coins and Notes: Navigating the Cashless Transition",
+    "instruction": "Read the article about cashless societies. Match each paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "In cities from Stockholm to Seoul, handing over a folded banknote for a morning coffee has become an increasingly rare sight. Contactless cards, smartphone wallets, and instant QR transfers have transformed routine purchases into effortless taps. Yet as physical currency retreats from everyday commerce, economists, privacy advocates, and community leaders are questioning what a fully digital payment landscape gains—and what it risks leaving behind.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although consumers often credit smartphone makers for popularizing digital wallets, the decisive push toward cashlessness frequently begins with national policy. Governments that struggle with undeclared income view electronic payments as a powerful audit trail, because every transaction leaves a timestamped record. In several Nordic and Asian economies, tax incentives for merchants who accept cards have accelerated adoption far faster than private marketing campaigns ever could. When state agencies also disburse pensions and welfare benefits exclusively into bank accounts, even reluctant citizens quickly discover that physical cash is no longer the default medium of exchange.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Government policies, tax incentives, and state benefit systems are the primary drivers accelerating the shift away from cash.",
+        "answer_evidence_quote": "the decisive push toward cashlessness frequently begins with national policy... tax incentives for merchants... disburse pensions and welfare benefits exclusively into bank accounts",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession mentioning smartphone makers (surface bait for technology), before pivoting to state policy as the true driver."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "For independent retailers and cafés, abandoning the cash register brings measurable operational relief. Counting coins at closing time, ordering armoured collection vans, and absorbing losses from counterfeit bills or petty theft all consume staff hours and narrow profit margins. Digital point-of-sale terminals automatically reconcile daily takings with accounting software, freeing owners to focus on customers and stock management. Faster checkout queues during peak lunch rushes also lift overall turnover. Even after paying card-processing percentages, many small business owners report that eliminating cash handling lowers their hidden administrative costs.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Removing physical cash streamlines operations, reduces security risks, and cuts administrative overhead for small businesses.",
+        "answer_evidence_quote": "abandoning the cash register brings measurable operational relief... eliminating cash handling lowers their hidden administrative costs",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Near-synonym pair with Heading 6 (consumer spending psychology): Heading 5 focuses specifically on merchant efficiency and business operations."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Yet convenience at the counter carries a subtler effect on household budgets. Behavioural economists have repeatedly observed what they call the 'pain of paying': handing over crisp notes creates a tangible sense of loss that encourages shoppers to pause before buying. Tapping a watch or scanning a screen removes that psychological friction almost completely. Studies comparing card and cash shoppers show that digital spenders not only purchase more impulse items but also struggle to recall how much they spent at the end of the week. Frictionless checkout, it turns out, quietly weakens personal spending discipline.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Frictionless digital payments reduce the psychological awareness of spending, leading consumers to buy more impulsively.",
+        "answer_evidence_quote": "Tapping a watch or scanning a screen removes that psychological friction almost completely... Frictionless checkout, it turns out, quietly weakens personal spending discipline.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Paired closely with Heading 5; while both deal with retail transactions, Paragraph 3 centers strictly on consumer psychology and budgeting habits."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "While enthusiastic futurists picture an effortlessly connected economy, millions of residents remain poorly served by card-only shops. Older adults who never grew comfortable with mobile banking apps, low-income workers without formal credit histories, and recent migrants waiting for identity documents often rely entirely on coins and notes. When local buses, parking meters, or pharmacies refuse legal tender, these groups face sudden exclusion from essential daily services. Critics argue that treating payment access as a private commercial privilege rather than a public utility deepens existing social inequalities.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "A strict cashless environment marginalizes vulnerable groups who lack digital skills, bank accounts, or formal documentation.",
+        "answer_evidence_quote": "millions of residents remain poorly served by card-only shops... these groups face sudden exclusion from essential daily services",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Concession opening ('While enthusiastic futurists...') sets up contrast before focusing on social exclusion of unbanked and older groups."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Every digital purchase also generates a detailed biographical trail that follows the buyer over time. Payment networks, app developers, and commercial data brokers can piece together where a person eats, which medical clinics they visit, and which political causes they support. Unlike a cash transaction, which vanishes the moment change is pocketed, electronic records can be stored indefinitely, aggregated into behavioural profiles, or exposed during corporate data breaches. Civil liberties campaigners warn that once anonymous cash disappears, ordinary citizens lose a basic shield against both commercial surveillance and intrusive state monitoring.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Electronic transactions erode personal anonymity by creating permanent, traceable data records vulnerable to surveillance and breaches.",
+        "answer_evidence_quote": "Every digital purchase also generates a detailed biographical trail... ordinary citizens lose a basic shield against both commercial surveillance and intrusive state monitoring.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'corporate data breaches', which could tempt readers toward infrastructure outage (Heading 4), but the global theme is privacy and loss of anonymity."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Beyond individual privacy, a society dependent solely on electronic networks becomes unexpectedly fragile during crises. Severe storms that knock out power grids, severed fibre-optic cables, or coordinated cyberattacks on banking servers can halt commerce across an entire region within minutes. During a major telecom outage in Canada in 2022, supermarkets and petrol stations were forced to turn away card-holding customers while queues formed outside the few remaining cash machines. Emergency planners now advise households to keep a modest reserve of banknotes precisely because paper currency requires neither electricity nor Wi-Fi.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Total reliance on electronic payment networks creates systemic vulnerability during power failures, outages, and cyberattacks.",
+        "answer_evidence_quote": "a society dependent solely on electronic networks becomes unexpectedly fragile during crises... paper currency requires neither electricity nor Wi-Fi",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'Canada in 2022' and 'cash machines', testing whether readers capture systemic resilience rather than an isolated news anecdote."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Recognizing these trade-offs, several countries that once sprinted toward a cashless future are now slowing down to protect payment choice. Lawmakers in Sweden, the United Kingdom, and parts of the United States have introduced regulations requiring essential businesses to continue accepting physical notes and obliging banks to maintain accessible cash-withdrawal hubs. Meanwhile, central banks are exploring offline-capable digital currencies designed to preserve privacy while functioning without an internet signal. Rather than eliminating paper money altogether, the emerging consensus favours a resilient hybrid system where digital speed and physical reliability coexist.",
+        "correct_heading_id": 8,
+        "main_idea_summary": "Policymakers and central banks are shifting toward legal protections and hybrid systems that preserve both digital and cash options.",
+        "answer_evidence_quote": "slowing down to protect payment choice... the emerging consensus favours a resilient hybrid system where digital speed and physical reliability coexist",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'regulations' and 'central banks', tempting readers toward Heading 2 (state push toward cashlessness), whereas Paragraph 7 is about balancing and preserving cash alongside digital systems."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "The risk of leaving vulnerable citizens behind"
+      },
+      {
+        "heading_id": 2,
+        "text": "How state policies accelerate digital payment adoption"
+      },
+      {
+        "heading_id": 3,
+        "text": "Why traditional banks are closing international branches"
+      },
+      {
+        "heading_id": 4,
+        "text": "Systemic fragility when electronic networks fail"
+      },
+      {
+        "heading_id": 5,
+        "text": "Operational advantages for merchants who drop cash"
+      },
+      {
+        "heading_id": 6,
+        "text": "Psychological effects of effortless spending on shoppers"
+      },
+      {
+        "heading_id": 7,
+        "text": "The erosion of anonymity in financial records"
+      },
+      {
+        "heading_id": 8,
+        "text": "Moving toward a balanced dual-payment future"
+      }
+    ],
+    "unused_distractor_heading_id": 3,
+    "unused_distractor_rationale": "Heading 3 ('Why traditional banks are closing international branches') borrows plausible banking vocabulary from the article, but no paragraph discusses international bank branch closures."
+  }
+}

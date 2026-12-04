@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "test_number": 14,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "message",
+    "topic": "Organizing a flatmate's farewell dinner",
+    "instruction": "Choose one word (A, B or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi everyone,\n\nAs you know, Clara is moving (0) to Madrid next Friday, so we want to host a small farewell dinner for her this Saturday evening. I have already booked a large (1) _____ at the Italian restaurant near the park for seven o'clock. Could someone please (2) _____ a chocolate cake from the bakery on Main Street before it closes? We are also collecting money to buy her a nice travel bag as a (3) _____. Please keep this plan a (4) _____ because we want to surprise her when she walks in. Let me know if you can (5) _____ by Thursday night.\n\nThanks,\nSam",
+    "example_gap_0": {
+      "options": {
+        "A": "to",
+        "B": "at",
+        "C": "on"
+      },
+      "correct_option": "A",
+      "correct_word": "to"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "Restaurant booking collocation",
+        "options": {
+          "A": "desk",
+          "B": "table",
+          "C": "chair"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I have already booked a large table at the Italian restaurant",
+        "distractor_notes": "'desk' is for an office or study; 'chair' is not booked for a group dinner at a restaurant."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "verb (base form)",
+        "test_focus": "Everyday errand verb",
+        "options": {
+          "A": "pick",
+          "B": "bring",
+          "C": "collect"
+        },
+        "correct_option": "C",
+        "answer_evidence": "Could someone please collect a chocolate cake from the bakery",
+        "distractor_notes": "'pick' requires 'up' ('pick up'); 'bring' does not naturally pair with 'from the bakery before it closes' as cleanly as 'collect'."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "Contextual everyday noun",
+        "options": {
+          "A": "gift",
+          "B": "bill",
+          "C": "ticket"
+        },
+        "correct_option": "A",
+        "answer_evidence": "buy her a nice travel bag as a gift",
+        "distractor_notes": "'bill' is a request for payment and 'ticket' is for travel or entry; neither fits buying a farewell bag for a friend."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "noun",
+        "test_focus": "Fixed collocation (keep a secret)",
+        "options": {
+          "A": "story",
+          "B": "secret",
+          "C": "promise"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Please keep this plan a secret because we want to surprise her",
+        "distractor_notes": "'keep a promise' does not fit 'keep this plan a ___'; 'story' does not match surprising someone."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb (base form)",
+        "test_focus": "High-frequency invitation verb",
+        "options": {
+          "A": "come",
+          "B": "visit",
+          "C": "stay"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Let me know if you can come by Thursday night.",
+        "distractor_notes": "'visit' usually requires an object or place, and 'stay' implies remaining overnight rather than attending a restaurant dinner."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "narrative",
+      "topic": "A retired teacher's book club",
+      "instruction": "The sentences below are from a short text about a local book club. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "After thirty years of teaching literature, Mrs. Patel found her newly retired mornings unexpectedly quiet.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Today, more than twenty neighbours gather there every month to debate everything from detective fiction to history."
+        },
+        {
+          "label": "B",
+          "text": "Although only four people turned up to that first gathering, their conversation lasted for nearly three hours."
+        },
+        {
+          "label": "C",
+          "text": "Hoping to share her love of reading again, she pinned a handwritten notice on the local bakery window."
+        },
+        {
+          "label": "D",
+          "text": "Because the group grew so quickly over the winter, she eventually moved the meetings from her kitchen to the town hall."
+        },
+        {
+          "label": "E",
+          "text": "The poster invited anyone interested in classic novels to meet at her house on the first Tuesday of October."
+        }
+      ],
+      "correct_order": ["C", "E", "B", "D", "A"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Hoping to share her love of reading again' connects directly to Mrs. Patel's thirty years of teaching literature in Sentence 0."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'The poster' refers directly back to 'a handwritten notice' pinned on the bakery window in C."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that first gathering' refers back to the meeting scheduled for the first Tuesday of October in E."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Because the group grew so quickly' contrasts with the initial four people in B and explains why she moved from her house/kitchen to the town hall."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today' brings the story to the present and 'gather there' refers directly back to 'the town hall' in D."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_instructions",
+      "topic": "Planning a neighborhood street market",
+      "instruction": "The sentences below are from a guide to organizing a neighbourhood street market. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Organizing a successful neighbourhood street market starts several months before the actual weekend.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once that council permit is approved, you can invite local bakers, crafters, and musicians to reserve stalls."
+        },
+        {
+          "label": "B",
+          "text": "Finally, on the morning of the event, volunteers should arrive early to guide each trader to their marked space."
+        },
+        {
+          "label": "C",
+          "text": "First, your committee must apply to the city council for permission to close the road to traffic."
+        },
+        {
+          "label": "D",
+          "text": "With those details confirmed, distribute flyers and post the stall map online so nearby residents know what to expect."
+        },
+        {
+          "label": "E",
+          "text": "As applications arrive, draw up a clear layout that keeps food stalls near power points and leaves wide walkways."
+        }
+      ],
+      "correct_order": ["C", "A", "E", "D", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'First, your committee must apply...' initiates the multi-month planning sequence introduced in Sentence 0."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Once that council permit is approved' refers directly to the city council permission applied for in C."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'As applications arrive' links directly to inviting local bakers, crafters, and musicians to reserve stalls in A."
+        },
+        {
+          "transition": "E -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'With those details confirmed' and 'the stall map' refer directly back to the clear layout drawn up in E."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Finally, on the morning of the event' concludes the planning guide after pre-event promotion in D."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Online shopping vs. high-street stores",
+    "instruction": "Read the four people's opinions about online shopping and high-street stores. Then match each statement (1-7) to the correct person (A, B, C or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Strongly prefers physical shops for sensory inspection and avoiding the hassle of returns.",
+        "text": "I know my friends think I am old-fashioned, yet I still buy nearly all my clothes on the high street. Photographs on a website never reveal whether a jumper feels itchy or whether the stitching will fall apart after one wash. Ordering three sizes online only to queue at the post office with cardboard parcels feels like a waste of my weekend. Stepping into a real shop lets me inspect the fabric properly and walk home with something that actually fits."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Relies on online shopping for price comparison, convenience, and avoiding crowded town centres.",
+        "text": "Working long hospital shifts leaves me with almost no energy to wander around noisy shopping centres on my days off. Online retail has transformed how I manage my budget because I can compare five suppliers in two minutes instead of paying whatever the nearest store charges. Even when delivery takes a few days, having household supplies dropped right at my doorstep saves hours every month. Honestly, I rarely miss the stress of searching for town-centre parking."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Supports local high-street stores for community vitality and personal advice despite higher prices.",
+        "text": "Whenever another independent bookshop or hardware store shuts its doors, the whole town feels a little emptier. Yes, items on the high street occasionally cost a few pounds more than on massive warehouse websites, and opening hours can be less flexible. Still, I am happy to pay that difference when a knowledgeable shopkeeper recommends a repair part I did not even know existed. Keeping money circulating locally matters far more to me than saving pennies on next-day shipping."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Uses both channels strategically: researches online, tests big items in person, and worries about delivery waste.",
+        "text": "For me, it is not a battle between two sides; each option does something well. Before buying electronics or running shoes, I read dozens of customer reviews online so I walk into a store well informed. At the same time, I try not to order tiny everyday items on the internet because watching vans make separate journeys for a single tube of glue feels environmentally irresponsible. Combining online research with occasional local trips gives me the best of both worlds."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who dislikes the effort involved in sending unsuitable purchases back?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Ordering three sizes online only to queue at the post office with cardboard parcels feels like a waste of my weekend.",
+        "paraphrase_mapping": "'sending unsuitable purchases back' -> 'Ordering three sizes online only to queue at the post office with cardboard parcels'; 'dislikes the effort' -> 'feels like a waste of my weekend'.",
+        "distractor_trap_notes": "Person B mentions 'delivery takes a few days', which is about receiving parcels rather than returning unsuitable ones."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who values being able to check multiple sellers quickly to save money?",
+        "correct_person": "B",
+        "answer_evidence_quote": "compare five suppliers in two minutes instead of paying whatever the nearest store charges",
+        "paraphrase_mapping": "'check multiple sellers quickly' -> 'compare five suppliers in two minutes'; 'save money' -> 'manage my budget... instead of paying whatever the nearest store charges'.",
+        "distractor_trap_notes": "Person C mentions 'cost a few pounds more' and 'saving pennies', but explicitly states they do NOT prioritize saving money over local support."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who accepts paying slightly extra in order to receive expert guidance and support local businesses?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I am happy to pay that difference when a knowledgeable shopkeeper recommends a repair part... Keeping money circulating locally matters far more",
+        "paraphrase_mapping": "'accepts paying slightly extra' -> 'happy to pay that difference'; 'expert guidance' -> 'knowledgeable shopkeeper recommends'.",
+        "distractor_trap_notes": "Person D reads 'dozens of customer reviews online' for guidance, not from a local shopkeeper for a higher price."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who avoids placing small internet orders because of concerns about environmental impact?",
+        "correct_person": "D",
+        "answer_evidence_quote": "try not to order tiny everyday items on the internet because watching vans make separate journeys for a single tube of glue feels environmentally irresponsible.",
+        "paraphrase_mapping": "'small internet orders' -> 'tiny everyday items on the internet'; 'environmental impact' -> 'environmentally irresponsible'.",
+        "distractor_trap_notes": "Person A mentions 'cardboard parcels', a surface packaging trap, but complains about wasted time rather than the environment."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who believes that examining a product's quality in person cannot be replaced by screen images?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Photographs on a website never reveal whether a jumper feels itchy or whether the stitching will fall apart... lets me inspect the fabric properly",
+        "paraphrase_mapping": "'examining a product's quality in person' -> 'inspect the fabric properly'; 'screen images' -> 'Photographs on a website'.",
+        "distractor_trap_notes": "Person D goes into stores for electronics or running shoes, but does not criticize website photographs."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who says their demanding job makes visiting physical shops unappealing?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Working long hospital shifts leaves me with almost no energy to wander around noisy shopping centres on my days off.",
+        "paraphrase_mapping": "'demanding job' -> 'Working long hospital shifts'; 'makes visiting physical shops unappealing' -> 'leaves me with almost no energy to wander around noisy shopping centres'.",
+        "distractor_trap_notes": "Person C mentions 'opening hours can be less flexible', but still chooses to visit physical shops."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who gathers opinions from other buyers online before making an in-store purchase?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Before buying electronics or running shoes, I read dozens of customer reviews online so I walk into a store well informed.",
+        "paraphrase_mapping": "'gathers opinions from other buyers online' -> 'read dozens of customer reviews online'; 'before making an in-store purchase' -> 'so I walk into a store well informed'.",
+        "distractor_trap_notes": "Person B compares 'five suppliers' online, which is checking prices to buy online rather than reading buyer reviews before visiting a store."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Fast fashion and circular textiles",
+    "article_title": "Unravelling Fast Fashion: Can Textiles Become Truly Circular?",
+    "instruction": "Read the article about fast fashion and circular textiles. Match each paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "Over the past two decades, global clothing production has roughly doubled while the average number of times a garment is worn before being discarded has fallen sharply. Ultra-rapid supply chains now turn runway concepts into low-cost high-street stock within weeks. Facing mounting landfills and rising carbon emissions, designers, regulators, and recyclers are testing whether the fashion industry can replace its linear 'take-make-dispose' model with a genuinely circular system.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although shoppers often assume that inexpensive clothing is primarily a triumph of automated factory efficiency, its true engine is a deliberate shift in retail strategy. Traditional fashion houses once released two or four seasonal collections a year, forcing brands to forecast demand months ahead. Modern fast-fashion chains instead drop hundreds of micro-trends weekly in small initial batches, using real-time sales data to restock only the fastest sellers. By creating constant novelty and artificial scarcity, retailers persuade consumers to treat garments as disposable entertainment rather than durable investments meant to last several winters.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Fast fashion's business model relies on rapid micro-trend cycles and engineered scarcity to drive frequent, disposable purchasing.",
+        "answer_evidence_quote": "its true engine is a deliberate shift in retail strategy... drop hundreds of micro-trends weekly... treat garments as disposable entertainment",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Concession opening mentions 'automated factory efficiency' as bait, then pivots to the retail business model of micro-trends."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "The ecological toll of this accelerated turnover begins long before an unwanted shirt reaches a rubbish bin. Producing a single pair of cotton jeans requires thousands of litres of water, often drawn from drought-prone agricultural basins, alongside chemical dyes that can contaminate local rivers when wastewater treatment is weak. Meanwhile, synthetic fibres such as polyester—now present in more than half of all garments—are derived from fossil fuels and shed microscopic plastic filaments with every domestic wash. Together, textile manufacturing and distribution account for a substantial share of global greenhouse gas emissions.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Clothing production inflicts heavy environmental damage through water depletion, chemical pollution, fossil-fuel synthetics, and carbon emissions.",
+        "answer_evidence_quote": "The ecological toll of this accelerated turnover begins long before an unwanted shirt reaches a rubbish bin... account for a substantial share of global greenhouse gas emissions.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'cotton jeans' and 'polyester', but the global idea is the broad environmental footprint of garment production."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "In response to public criticism, many major chains have placed collection bins inside their stores, encouraging customers to donate old clothes in exchange for discount vouchers. Yet turning discarded garments back into new yarn remains surprisingly difficult. Less than one percent of global textile waste is currently recycled into fresh clothing of comparable quality. Most everyday garments blend cotton with elastane or polyester for stretch and durability, and mechanical shredding cannot easily separate those tangled fibres. As a result, donated textiles are usually downcycled into mattress stuffing, industrial cleaning rags, or car insulation.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Mixed-fibre fabrics create severe technical barriers that prevent most discarded clothing from being recycled into new garments.",
+        "answer_evidence_quote": "turning discarded garments back into new yarn remains surprisingly difficult... Most everyday garments blend cotton with elastane or polyester... cannot easily separate those tangled fibres",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Near-synonym pair with Heading 2 (emerging chemical recycling breakthroughs): Paragraph 3 focuses on why current recycling fails due to blended fibres."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Laboratory breakthroughs in chemical recycling are beginning to challenge that technical ceiling. Unlike mechanical shredders that chop fibres shorter and weaker, solvent-based and enzymatic processes dissolve mixed fabrics at the molecular level, cleanly isolating cellulose from polyester. Several pilot plants in northern Europe now produce regenerated pulp strong enough to be spun into premium new thread without losing softness. However, scaling these facilities to process millions of tonnes of discarded apparel demands vast capital investment, steady supplies of sorted waste, and affordable renewable electricity to keep the process genuinely low-carbon.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Chemical and enzymatic recycling offer a promising way to separate blended fabrics, though scaling them commercially remains costly.",
+        "answer_evidence_quote": "Laboratory breakthroughs in chemical recycling are beginning to challenge that technical ceiling... scaling these facilities... demands vast capital investment",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Paired with Heading 7; Paragraph 4 specifically covers next-generation chemical solutions and their scaling hurdles."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "While recycling technologies mature, circularity advocates emphasize that designing clothes to last longer delivers faster environmental gains. A growing number of brands now engineer mono-material garments—made entirely from pure wool or unblended organic cotton—so they can be repaired easily and recycled cleanly at end of life. Modular details such as removable metal zips and reinforced seams further extend a coat's usable lifespan. Alongside better construction, resale platforms and subscription rental services are helping normalize second-hand wardrobes, proving that extending a garment's active use by just nine months can noticeably reduce its carbon footprint.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Designing durable, repairable mono-material garments and expanding resale and rental models keep clothing in active use longer.",
+        "answer_evidence_quote": "designing clothes to last longer delivers faster environmental gains... resale platforms and subscription rental services are helping normalize second-hand wardrobes",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'While recycling technologies mature' (linking back to Para 4) before focusing on durability, repairable design, and reuse."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Voluntary corporate pledges alone, however, rarely reshape an industry built on low margins and fierce price competition. Consequently, policymakers are stepping in with binding rules. Under new European Union proposals, fashion companies will face 'extended producer responsibility' fees that require them to fund the collection and sorting of discarded textiles. Bans on destroying unsold inventory, stricter rules against vague 'eco-friendly' marketing claims, and mandatory digital product passports listing fibre origins are also taking shape. Analysts believe such legislation will finally make wasteful overproduction financially unattractive.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Governments are introducing binding regulations, producer fees, and transparency rules to compel fashion brands to curb waste.",
+        "answer_evidence_quote": "policymakers are stepping in with binding rules... such legislation will finally make wasteful overproduction financially unattractive",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'vague eco-friendly marketing claims', tempting readers toward consumer awareness, but the central focus is binding government legislation."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Even with smarter factories and stricter laws, a circular textile economy cannot succeed without a cultural shift among buyers. Surveys consistently reveal an awkward gap: many shoppers express concern about climate change yet continue clicking on flash sales out of habit or social-media pressure. Changing that pattern requires redefining style around care, mending, and personal curation rather than constant novelty. When consumers value a well-tailored jacket worn for a decade more than a weekly parcel of bargain trends, circular fashion will move from niche ideal to everyday reality.",
+        "correct_heading_id": 8,
+        "main_idea_summary": "Achieving circular fashion ultimately depends on shifting consumer habits away from impulse bargains toward long-term garment care.",
+        "answer_evidence_quote": "a circular textile economy cannot succeed without a cultural shift among buyers... redefining style around care, mending, and personal curation",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Opens with 'smarter factories and stricter laws' (recalling earlier paragraphs) before anchoring the paragraph's main idea in consumer behaviour."
+      }
+    ],
+    "headings_pool": [
+      { "heading_id": 1, "text": "The hidden environmental costs of garment manufacturing" },
+      { "heading_id": 2, "text": "Promising molecular recycling methods and scaling hurdles" },
+      { "heading_id": 3, "text": "Why garment workers are leaving urban factories" },
+      { "heading_id": 4, "text": "How rapid trend cycles reshaped clothing retail" },
+      { "heading_id": 5, "text": "Using legislation to hold fashion brands accountable" },
+      { "heading_id": 6, "text": "Extending clothing lifespans through design and reuse" },
+      { "heading_id": 7, "text": "Technical obstacles to recycling blended fabrics today" },
+      { "heading_id": 8, "text": "The vital role of changing shopper habits" }
+    ],
+    "unused_distractor_heading_id": 3,
+    "unused_distractor_rationale": "Heading 3 ('Why garment workers are leaving urban factories') uses plausible fashion-industry terminology ('garment workers', 'factories'), but no paragraph examines labour migration or factory staffing."
+  }
+}

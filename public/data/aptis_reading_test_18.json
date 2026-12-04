@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "test_number": 18,
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "message",
+    "topic": "Lost keys and staying at a neighbor's",
+    "instruction": "Choose one word from the list for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Mum,\n\nI just wanted to tell you that I am safe, even though I had a silly evening. I (0) left my house keys on my desk at work today. When I arrived home at eight o'clock, the front door was (1) _____ and my roommate was away. I did not want to (2) _____ outside in the cold rain all night. Luckily, our (3) _____ neighbour Mrs Patel invited me inside for warm soup. She even let me sleep in her (4) _____ bedroom upstairs. I will pick up my keys from the office (5) _____ morning.\n\nLove,\nSam",
+    "example_gap_0": {
+      "options": {
+        "A": "left",
+        "B": "built",
+        "C": "sent"
+      },
+      "correct_option": "A",
+      "correct_word": "left"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "everyday home state adjective",
+        "options": {
+          "A": "locked",
+          "B": "painted",
+          "C": "noisy"
+        },
+        "correct_option": "A",
+        "answer_evidence": "the front door was locked and my roommate was away",
+        "distractor_notes": "'painted' and 'noisy' do not explain why the writer could not enter the house without keys."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "verb",
+        "test_focus": "high-frequency action verb",
+        "options": {
+          "A": "draw",
+          "B": "jump",
+          "C": "wait"
+        },
+        "correct_option": "C",
+        "answer_evidence": "I did not want to wait outside in the cold rain all night",
+        "distractor_notes": "'draw' and 'jump' are grammatically possible after 'to' but make no sense in the context of being locked out."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "adjective",
+        "test_focus": "personality adjective",
+        "options": {
+          "A": "narrow",
+          "B": "kind",
+          "C": "cheap"
+        },
+        "correct_option": "B",
+        "answer_evidence": "our kind neighbour Mrs Patel invited me inside for warm soup",
+        "distractor_notes": "'narrow' describes physical width and 'cheap' describes price, not a helpful neighbour."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "adjective",
+        "test_focus": "collocation (spare bedroom)",
+        "options": {
+          "A": "spare",
+          "B": "heavy",
+          "C": "angry"
+        },
+        "correct_option": "A",
+        "answer_evidence": "let me sleep in her spare bedroom upstairs",
+        "distractor_notes": "'heavy' and 'angry' do not collocate with 'bedroom'."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "adverb",
+        "test_focus": "future time reference",
+        "options": {
+          "A": "yesterday",
+          "B": "already",
+          "C": "tomorrow"
+        },
+        "correct_option": "C",
+        "answer_evidence": "I will pick up my keys from the office tomorrow morning",
+        "distractor_notes": "'yesterday' and 'already' clash with the future verb 'will pick up'."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "event_recount",
+      "topic": "A village bakery's anniversary",
+      "instruction": "The sentences below are from a story. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Fifty years ago, Marta's grandparents opened a tiny bread shop on the corner of Oak Street.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Inspired by those old photographs, she decided to bake the original 1976 honey loaf for a street celebration."
+        },
+        {
+          "label": "B",
+          "text": "Over the decades, it grew from a single wood-fired oven into the busiest meeting place in the village."
+        },
+        {
+          "label": "C",
+          "text": "By noon on anniversary day, dozens of neighbours had queued outside to taste the classic recipe."
+        },
+        {
+          "label": "D",
+          "text": "While preparing for the shop's fiftieth birthday last month, Marta discovered a dusty box of opening-day pictures."
+        },
+        {
+          "label": "E",
+          "text": "When her grandparents retired ten years ago, Marta took over the business and kept every traditional method."
+        }
+      ],
+      "correct_order": [
+        "B",
+        "E",
+        "D",
+        "A",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'it' refers back to 'a tiny bread shop' in Sentence 0, and 'Over the decades' follows 'Fifty years ago'."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'When her grandparents retired ten years ago' moves the timeline forward from the shop's multi-decade growth in B to Marta taking over."
+        },
+        {
+          "transition": "E -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'last month' advances the chronology from ten years ago (E) to preparations for the fiftieth anniversary."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those old photographs' refers directly to 'a dusty box of opening-day pictures' discovered in D."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'anniversary day' and 'the classic recipe' directly fulfill Marta's decision in A to bake the 1976 honey loaf for a street celebration."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_description",
+      "topic": "Designing a wildlife photography exhibit",
+      "instruction": "The sentences below describe how to organise an exhibition. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Creating an engaging wildlife photography exhibition requires several months of careful planning.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "With those selections finalised, a printing specialist produces large matte copies that prevent glare under gallery lights."
+        },
+        {
+          "label": "B",
+          "text": "First, the curator chooses a unifying theme, such as nocturnal forest animals or migrating coastal birds."
+        },
+        {
+          "label": "C",
+          "text": "Finally, lighting technicians adjust each spotlight so visitors can appreciate the finest textures of fur and feathers."
+        },
+        {
+          "label": "D",
+          "text": "Next, the installation crew hangs the framed prints at eye level and places short habitat notes beside them."
+        },
+        {
+          "label": "E",
+          "text": "Once that theme is agreed, photographers submit hundreds of images for a panel to narrow down to thirty."
+        }
+      ],
+      "correct_order": [
+        "B",
+        "E",
+        "A",
+        "D",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'First, the curator chooses a unifying theme' initiates the multi-step planning process introduced in Sentence 0."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Once that theme is agreed' refers directly back to 'a unifying theme' chosen in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'With those selections finalised' refers directly to the thirty images chosen by the panel in E."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'the framed prints' in D follows the production of 'large matte copies' by the printing specialist in A."
+        },
+        {
+          "transition": "D -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Finally, lighting technicians adjust each spotlight' completes the exhibition setup after the prints are hung in D."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Travelling solo vs. group tours",
+    "instruction": "Four people give their opinions on travelling alone compared with joining organised group tours. Read the texts and decide which person (A, B, C, or D) each statement refers to.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Loves solo travel for complete itinerary freedom and easier conversations with local residents.",
+        "text": "Whenever I take a holiday on my own, I feel completely in charge of my days. If a quiet museum catches my interest, I can linger there for three hours without worrying that anyone else is getting bored. I have also noticed that travelling without companions makes strangers far more likely to strike up a friendly chat in cafes or on trains. Some friends warn me that eating alone feels awkward, yet I actually enjoy observing local street life undisturbed."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Prefers organised group tours for peace of mind and stress-free transport logistics.",
+        "text": "After spending all year managing tight deadlines at work, the last thing I want on holiday is researching bus timetables or negotiating taxi fares in an unfamiliar language. Signing up for an escorted tour removes every bit of logistical pressure from the moment I land at the airport. Knowing that a professional guide handles hotel check-ins and safety advice lets me genuinely switch off, even if it means waking up earlier than I normally would."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Chooses format by destination: independent for cities, but guided groups for remote nature where expert insight matters.",
+        "text": "I never treat solo travel and group tours as rivals because each suits a different kind of destination. Exploring European capitals by myself is straightforward, since public transport is reliable and museums offer clear audio guides. However, when I visited Patagonia last year, joining a small hiking group was essential. Our local naturalist spotted rare wildlife I would have walked straight past and explained geological formations that no guidebook had mentioned."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Favours group tours on budget grounds and for enjoying lively evening company.",
+        "text": "People often assume independent trips are cheaper, but travelling solo can drain your savings surprisingly fast. Hotels regularly charge almost the same rate for one guest as for two, and splitting a rental car is impossible when you are on your own. On group tours, shared accommodation and bulk transport discounts keep my expenses predictable. Besides, swapping stories over dinner with fellow travellers from different countries always makes the evenings far more memorable."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who appreciates being able to change their sightseeing plans without consulting others?",
+        "correct_person": "A",
+        "answer_evidence_quote": "If a quiet museum catches my interest, I can linger there for three hours without worrying that anyone else is getting bored.",
+        "paraphrase_mapping": "'change their sightseeing plans without consulting others' -> 'in charge of my days ... linger there for three hours without worrying that anyone else is getting bored'.",
+        "distractor_trap_notes": "Person C also mentions visiting 'museums' independently, but focuses on ease of transport and audio guides rather than spontaneous schedule freedom."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who chooses guided trips mainly to avoid the stress of arranging travel details?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Signing up for an escorted tour removes every bit of logistical pressure from the moment I land at the airport.",
+        "paraphrase_mapping": "'avoid the stress of arranging travel details' -> 'removes every bit of logistical pressure' instead of 'researching bus timetables or negotiating taxi fares'.",
+        "distractor_trap_notes": "Person D mentions transport on group tours, but focuses on 'bulk transport discounts' (cost) rather than reducing planning stress."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who points out that travelling alone can end up costing more than expected?",
+        "correct_person": "D",
+        "answer_evidence_quote": "People often assume independent trips are cheaper, but travelling solo can drain your savings surprisingly fast.",
+        "paraphrase_mapping": "'costing more than expected' -> 'assume independent trips are cheaper, but travelling solo can drain your savings surprisingly fast'.",
+        "distractor_trap_notes": "Person B mentions 'negotiating taxi fares', which is about language hassle rather than overall solo travel expense."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who believes going alone encourages more genuine interaction with people who live there?",
+        "correct_person": "A",
+        "answer_evidence_quote": "travelling without companions makes strangers far more likely to strike up a friendly chat in cafes or on trains.",
+        "paraphrase_mapping": "'encourages more genuine interaction with people who live there' -> 'makes strangers far more likely to strike up a friendly chat' and 'observing local street life'.",
+        "distractor_trap_notes": "Person D enjoys 'swapping stories over dinner', but with 'fellow travellers' on the tour rather than local residents."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who decides whether to travel independently depending on the type of place they visit?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I never treat solo travel and group tours as rivals because each suits a different kind of destination.",
+        "paraphrase_mapping": "'depending on the type of place they visit' -> 'each suits a different kind of destination' (European capitals vs. Patagonia).",
+        "distractor_trap_notes": "Person B mentions 'an unfamiliar language', but consistently prefers escorted tours rather than switching styles by destination."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who values specialist knowledge provided by leaders in wild environments?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Our local naturalist spotted rare wildlife I would have walked straight past and explained geological formations that no guidebook had mentioned.",
+        "paraphrase_mapping": "'specialist knowledge provided by leaders in wild environments' -> 'local naturalist spotted rare wildlife ... explained geological formations'.",
+        "distractor_trap_notes": "Person B mentions a 'professional guide', creating a keyword trap, but B values the guide for hotel check-ins and logistics, not nature expertise."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who enjoys the social atmosphere of sharing meals with other tourists?",
+        "correct_person": "D",
+        "answer_evidence_quote": "swapping stories over dinner with fellow travellers from different countries always makes the evenings far more memorable.",
+        "paraphrase_mapping": "'social atmosphere of sharing meals with other tourists' -> 'swapping stories over dinner with fellow travellers'.",
+        "distractor_trap_notes": "Person A mentions 'eating alone', which is a direct surface keyword trap with the opposite preference."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "The science of memory and lifelong learning",
+    "article_title": "Rewiring the Mind: What Memory Science Reveals About Lifelong Learning",
+    "instruction": "Read the article below. Match the headings (1-8) to paragraphs 1-7. There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "For much of the twentieth century, educators widely assumed that human learning peaked in early adulthood and declined steadily thereafter. Modern neuroscience has decisively overturned that bleak picture. Using high-resolution brain imaging and longitudinal memory studies, researchers now show that the adult brain remains remarkably adaptable throughout life—provided learners understand how memories are actually formed, stabilized, and retrieved in daily practice.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "When we encounter a new skill or unfamiliar concept, the brain does not file it away like a paper document inside a static cabinet. Instead, incoming sensory details trigger rapid electrical signals across networks of neurons, temporarily activating a seahorse-shaped region called the hippocampus. To turn these fragile traces into durable knowledge, the learner must actively connect incoming information with meaningful patterns already stored in long-term memory. Without rich association—such as linking a foreign verb to a vivid personal scene—neural connections fade within hours, leaving little more than a vague sense of familiarity.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains the neurological mechanism by which new information is initially encoded and linked to existing knowledge.",
+        "answer_evidence_quote": "sensory details trigger electrical signals across networks of neurons ... connect incoming information with patterns already stored in long-term memory.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions a 'foreign verb' as a brief illustration, but the global idea is how the brain encodes new experiences."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Even the most focused and disciplined study session remains biologically incomplete until the learner actually rests. During deep slow-wave sleep, the brain quietly replays the day's neural firing patterns, transferring fresh memories from temporary storage in the hippocampus into more stable cortical networks across the outer brain. Controlled experiments consistently show that participants who sleep after practising a musical sequence or vocabulary set outperform equally diligent peers who stay awake for the same interval. Far from being wasted downtime, regular sleep acts as the biological editor that strengthens essential connections and clears mental clutter.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Demonstrates how sleep consolidates and stabilizes newly acquired skills and memories.",
+        "answer_evidence_quote": "During deep slow-wave sleep, the brain quietly replays the day's neural firing patterns, transferring fresh memories ... into more stable cortical networks.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'practising a musical sequence' as an example; the paragraph's controlling idea is sleep's role in consolidation."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "At first glance, forgetting feels like an embarrassing malfunction of the human mind. Cognitive psychologists, however, view strategic forgetting as a vital engine of stronger learning. When a learner allows a slight gap of days to pass before reviewing material, the brain must work noticeably harder to reconstruct the answer from partial cues. That extra retrieval effort sends a powerful biological signal that the memory is genuinely worth preserving. By contrast, repeating facts effortlessly five minutes after reading them creates an illusion of mastery while producing far weaker long-term retention.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Explains why partial forgetting and spaced difficulty actually strengthen long-term memory.",
+        "answer_evidence_quote": "Cognitive psychologists, however, view strategic forgetting as a vital engine of stronger learning.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with the common assumption that forgetting is a 'malfunction' before pivoting via 'however' to its counterintuitive benefit."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "This principle also exposes why many popular study habits disappoint learners in practice. Highlighting paragraphs in bright colours or passively rereading textbook chapters feels smooth and reassuring, yet it engages only shallow visual recognition rather than genuine recall. Research into adult education consistently demonstrates that testing oneself—by closing the book and summarizing key concepts from memory, or teaching an unfamiliar idea aloud to a colleague—produces dramatically higher comprehension weeks later. Productive learning is rarely comfortable; mild mental struggle is usually a reliable sign that durable neural pathways are forming.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Contrasts ineffective passive review habits with the superior results of active self-testing and recall.",
+        "answer_evidence_quote": "testing oneself—by closing the book and summarizing key concepts from memory ... produces dramatically higher comprehension weeks later.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 3 (spaced forgetting); here the focus is specifically comparing active retrieval methods against passive rereading."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Memory is not governed by cold logic alone; emotional context plays a decisive part in determining what endures over time. When an experience sparks genuine curiosity, surprise, or personal relevance, the brain releases neuromodulators such as dopamine that tag the moment as high priority. That chemical signal encourages surrounding synapses to strengthen much faster than they ever would during dull, mechanical repetition. For lifelong learners, framing a technical topic around a real-world question they genuinely care about—rather than memorising isolated rules—can transform dry information into vivid, lasting knowledge.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Shows how curiosity and emotional engagement chemically accelerate memory retention.",
+        "answer_evidence_quote": "emotional context plays a decisive part in determining what endures ... releases neuromodulators such as dopamine that tag the moment as high priority.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'dopamine' and 'technical topic' as specifics, while the global idea is how emotional engagement strengthens lasting impressions."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While processing speed does slow modestly after middle age, older adults retain a surprising capacity to build new cognitive reserves. Longitudinal studies of retirees who take up demanding unfamiliar pursuits—such as digital photography, basic coding, or conversational Mandarin—reveal measurable improvements in working memory compared with peers who stick exclusively to comfortable routines like crossword puzzles. The decisive factor is sustained novelty: challenging the brain with unfamiliar skills stimulates fresh synaptic growth, proving that mental sharpness depends far more on active stimulation than on calendar age.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Argues that older adults preserve and expand cognitive agility by taking on genuinely novel challenges.",
+        "answer_evidence_quote": "challenging the brain with unfamiliar skills stimulates fresh synaptic growth, proving that mental sharpness depends far more on active stimulation than on calendar age.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Concedes slower processing speed in the opening clause ('While processing speed does slow...') before pivoting to cognitive resilience in later adulthood."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Translating these discoveries into everyday professional life requires rethinking how organisations support employee development. Traditional corporate training often compresses complex software tutorials or leadership workshops into a single exhausting afternoon, virtually guaranteeing that most details vanish before Monday morning arrives. Forward-looking employers are replacing marathon seminars with brief weekly practice modules, structured peer mentoring, and scheduled reflection time. When workplaces align training with how human memory genuinely operates, staff not only absorb new capabilities faster but also report greater confidence adapting to rapid technological change.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Explains how workplaces can redesign training schedules to match memory science and support ongoing skill development.",
+        "answer_evidence_quote": "Forward-looking employers are replacing marathon seminars with brief weekly practice modules, peer mentoring, and scheduled reflection time.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'Monday morning' and 'software workshops' as concrete details, while the main idea is structuring workplaces for continuous skill growth."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "How the brain encodes new experiences"
+      },
+      {
+        "heading_id": 2,
+        "text": "The role of sleep in memory consolidation"
+      },
+      {
+        "heading_id": 3,
+        "text": "Why partial forgetting strengthens long-term recall"
+      },
+      {
+        "heading_id": 4,
+        "text": "Active retrieval versus passive study habits"
+      },
+      {
+        "heading_id": 5,
+        "text": "How emotional engagement deepens lasting memory"
+      },
+      {
+        "heading_id": 6,
+        "text": "Preserving mental agility in later adulthood"
+      },
+      {
+        "heading_id": 7,
+        "text": "Redesigning workplace training for continuous learning"
+      },
+      {
+        "heading_id": 8,
+        "text": "Genetic barriers to adult skill acquisition"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Heading 8 combines core article themes (adult learning and biological factors), but the article never discusses genetic barriers; instead, it emphasizes neuroplasticity, habits, sleep, and novel stimulation."
+  }
+}

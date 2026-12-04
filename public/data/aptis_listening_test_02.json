@@ -1,0 +1,596 @@
+{
+  "metadata": {
+    "test_id": "APTIS_ESOL_GENERAL_LISTENING_TEST_02",
+    "title": "APTIS ESOL General Listening – Practice Test 02",
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Listening",
+    "year": 2026,
+    "total_tasks": 17,
+    "total_recordings": 20,
+    "time_limit_minutes": 40,
+    "max_replays": 2,
+    "target_speaking_rate_wpm": "140-155",
+    "topics_summary": {
+      "part_1": "13 everyday transactional & personal scenarios",
+      "part_2": "Protect the environment",
+      "part_3": "Information and Technology",
+      "part_4_q16": "Managing financial spending",
+      "part_4_q17": "Criticism of the new novel"
+    }
+  },
+  "part_1": [
+    {
+      "task_id": 1,
+      "cefr_level": "A1",
+      "context_prompt": "A woman is leaving a voicemail about booking train tickets.",
+      "speakers": [
+        {
+          "role": "Caller (Hannah)",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-A"
+        }
+      ],
+      "transcript": "Hi Tom, it's Hannah. I've just booked our train tickets to Bristol for Saturday. I wanted the nine-fifteen express, and I even checked the ten-thirty service, but both were sold out. So I grabbed two seats on the eleven-forty-five train instead. Let's meet at the station café beforehand.",
+      "question": "What time does their train leave?",
+      "options": [
+        "A. 9:15",
+        "B. 10:30",
+        "C. 11:45"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "So I grabbed two seats on the eleven-forty-five train instead.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "Both 9:15 (A) and 10:30 (B) are mentioned first, then explicitly ruled out as sold out before the final choice 11:45 (C) is confirmed with 'instead'."
+    },
+    {
+      "task_id": 2,
+      "cefr_level": "A1",
+      "context_prompt": "A man is talking to a shop assistant about buying a jacket.",
+      "speakers": [
+        {
+          "role": "Customer (Mark)",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-B"
+        }
+      ],
+      "transcript": "Excuse me, I'm looking at this winter jacket. The tag says eighty-five pounds, which is a bit steep. Oh, wait—there's a twenty-pound weekend discount on it, right? Brilliant! Actually, I've got a five-pound loyalty voucher too, so I'll just pay sixty pounds in the end.",
+      "question": "How much will the man pay for the jacket?",
+      "options": [
+        "A. £60",
+        "B. £65",
+        "C. £85"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "so I'll just pay sixty pounds in the end.",
+      "distractor_trap_type": "Price-Calculation",
+      "distractor_notes": "£85 (C) is the original tag price, and £65 (B) is the intermediate price after the £20 discount; applying the extra £5 loyalty voucher yields £60 (A)."
+    },
+    {
+      "task_id": 3,
+      "cefr_level": "A1",
+      "context_prompt": "A university receptionist is giving directions to a student.",
+      "speakers": [
+        {
+          "role": "Receptionist",
+          "gender": "Female",
+          "accent": "en-AU",
+          "voice_profile_code": "en-AU-Neural2-C"
+        }
+      ],
+      "transcript": "To reach the language lab, walk past the main library and turn left at the fountain. People usually head straight into the science block, but that entrance is locked today. Keep going past the bookshop, and you'll find the lab right above the student cafeteria.",
+      "question": "Where is the language lab located?",
+      "options": [
+        "A. Inside the science block",
+        "B. Above the student cafeteria",
+        "C. Next to the main library"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "you'll find the lab right above the student cafeteria.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "Main library (C) is only a landmark to walk past, and science block (A) is rejected because its entrance is locked; the true location is above the cafeteria (B)."
+    },
+    {
+      "task_id": 4,
+      "cefr_level": "A1",
+      "context_prompt": "A course coordinator is leaving a message about a class schedule change.",
+      "speakers": [
+        {
+          "role": "Coordinator (David)",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-D"
+        }
+      ],
+      "transcript": "Hello everyone, quick update about our beginner Spanish class. We normally meet on Tuesdays, and I originally suggested moving this week's session to Wednesday evening. However, the classroom is booked for exams then, so we'll hold the lesson on Thursday afternoon instead. Sorry for the short notice.",
+      "question": "Which day will the Spanish class take place this week?",
+      "options": [
+        "A. Tuesday",
+        "B. Wednesday",
+        "C. Thursday"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "so we'll hold the lesson on Thursday afternoon instead.",
+      "distractor_trap_type": "Temporal-Confusion",
+      "distractor_notes": "Tuesday (A) is the usual day and Wednesday (B) was the initial proposal, but exam bookings force a switch to Thursday (C)."
+    },
+    {
+      "task_id": 5,
+      "cefr_level": "A1",
+      "context_prompt": "A woman is ordering a birthday cake over the phone.",
+      "speakers": [
+        {
+          "role": "Customer (Claire)",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-C"
+        }
+      ],
+      "transcript": "Hi, I'd like to confirm my order for Saturday. I initially asked for a chocolate sponge, and my sister really wanted strawberry cream. Then I remembered Dad isn't keen on either of those! Could we switch it to a lemon drizzle cake instead? That's his absolute favourite.",
+      "question": "What flavour cake does the woman order?",
+      "options": [
+        "A. Lemon",
+        "B. Chocolate",
+        "C. Strawberry"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "Could we switch it to a lemon drizzle cake instead?",
+      "distractor_trap_type": "Self-Correction",
+      "distractor_notes": "Chocolate (B) was the original request and strawberry (C) was her sister's idea, both discarded when she switches to lemon (A)."
+    },
+    {
+      "task_id": 6,
+      "cefr_level": "A2",
+      "context_prompt": "A museum guide is making an announcement to a tour group.",
+      "speakers": [
+        {
+          "role": "Tour Guide",
+          "gender": "Male",
+          "accent": "en-IE",
+          "voice_profile_code": "en-GB-Neural2-B"
+        }
+      ],
+      "transcript": "Welcome to the City Museum, folks. Your ticket usually covers the ancient pottery wing and the royal portraits gallery. Unfortunately, the pottery wing is closed for repainting this morning, and the portraits don't open until noon. So we'll kick off our tour in the maritime history hall.",
+      "question": "Which section will the group visit first?",
+      "options": [
+        "A. The pottery wing",
+        "B. The maritime history hall",
+        "C. The royal portraits gallery"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "So we'll kick off our tour in the maritime history hall.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "Pottery wing (A) is closed for repainting and royal portraits (C) only opens at noon, leaving the maritime history hall (B) as the starting point."
+    },
+    {
+      "task_id": 7,
+      "cefr_level": "A2",
+      "context_prompt": "A man is calling his friend about returning a borrowed item.",
+      "speakers": [
+        {
+          "role": "Friend (Raj)",
+          "gender": "Male",
+          "accent": "en-IN",
+          "voice_profile_code": "en-IN-Neural2-B"
+        }
+      ],
+      "transcript": "Hey Sam, I'm heading past your flat in ten minutes to drop off your camping tent. I was going to bring your portable stove back too, and I thought I still had your lantern, though you actually took that last Sunday. Anyway, I'll leave the tent with your neighbour.",
+      "question": "What is the man returning today?",
+      "options": [
+        "A. A camping tent",
+        "B. A portable stove",
+        "C. A lantern"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "Anyway, I'll leave the tent with your neighbour.",
+      "distractor_trap_type": "Self-Correction",
+      "distractor_notes": "The portable stove (B) is only mentioned as something he 'was going to bring' and the lantern (C) was already taken back last Sunday; only the camping tent (A) is being returned."
+    },
+    {
+      "task_id": 8,
+      "cefr_level": "A2",
+      "context_prompt": "A woman is leaving a message for a colleague about a hotel booking.",
+      "speakers": [
+        {
+          "role": "Colleague (Emma)",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-F"
+        }
+      ],
+      "transcript": "Hi Ben, I've sorted out your conference stay in Manchester. You asked for four nights, from Monday to Friday, because of the closing dinner. Since the final workshop got cancelled, though, I've only booked three nights—you'll fly home Thursday evening. I'll email the confirmation number shortly.",
+      "question": "How many nights will Ben stay at the hotel?",
+      "options": [
+        "A. Two nights",
+        "B. Three nights",
+        "C. Four nights"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "I've only booked three nights—you'll fly home Thursday evening.",
+      "distractor_trap_type": "Temporal-Confusion",
+      "distractor_notes": "Four nights (C) was Ben's original request before the final workshop was cancelled, reducing the actual booking to three nights (B)."
+    },
+    {
+      "task_id": 9,
+      "cefr_level": "A2",
+      "context_prompt": "A customer is talking to a librarian about renewing books.",
+      "speakers": [
+        {
+          "role": "Librarian",
+          "gender": "Female",
+          "accent": "en-US",
+          "voice_profile_code": "en-US-Neural2-F"
+        }
+      ],
+      "transcript": "Sure, I can check your account. You can normally renew books online through our app, or just call our automated phone line. However, because this history textbook has a short-loan tag, you'll need to bring your library card to the front desk in person to extend it.",
+      "question": "How must the customer renew the history textbook?",
+      "options": [
+        "A. Through the library app",
+        "B. By calling the phone line",
+        "C. At the front desk"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "you'll need to bring your library card to the front desk in person to extend it.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "The app (A) and phone line (B) apply to normal books, but the short-loan tag overrides them and requires renewing at the front desk (C)."
+    },
+    {
+      "task_id": 10,
+      "cefr_level": "A2",
+      "context_prompt": "A man is telling his friend where to park near a concert venue.",
+      "speakers": [
+        {
+          "role": "Friend (Liam)",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-D"
+        }
+      ],
+      "transcript": "If you're driving to the concert tonight, don't bother with the street spaces outside the hall—they fill up by six. The multi-storey car park charges a fortune too. Honestly, your best bet is the supermarket lot behind the railway bridge; it's free after seven and only five minutes away.",
+      "question": "Where does the man recommend parking?",
+      "options": [
+        "A. Outside the concert hall",
+        "B. In the supermarket car park",
+        "C. In the multi-storey car park"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "your best bet is the supermarket lot behind the railway bridge",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "Spaces outside the hall (A) fill up early and the multi-storey car park (C) is too expensive, so he recommends the supermarket lot (B)."
+    },
+    {
+      "task_id": 11,
+      "cefr_level": "A2",
+      "context_prompt": "A woman is explaining to a friend why she turned down a job offer.",
+      "speakers": [
+        {
+          "role": "Friend (Sophie)",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-A"
+        }
+      ],
+      "transcript": "I know everyone thought I'd jump at that marketing job in Leeds, and honestly, the salary was way better than what I earn now. The team seemed super friendly during the interview too. What put me off, though, was the commute—spending nearly three hours on packed trains every single day would've left me completely drained. I'd rather wait for something closer to home, even if it pays a bit less.",
+      "question": "Why did the woman decline the job offer?",
+      "options": [
+        "A. The salary was lower than expected",
+        "B. She did not get along with the team",
+        "C. The daily travel time was too long"
+      ],
+      "correct_option": "C",
+      "answer_evidence_quote": "What put me off, though, was the commute—spending nearly three hours on packed trains every single day would've left me completely drained.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "Salary (A) was actually better and the team (B) was friendly; the true reason is the exhausting three-hour daily commute (C)."
+    },
+    {
+      "task_id": 12,
+      "cefr_level": "A2",
+      "context_prompt": "A man is talking about a cooking class he recently joined.",
+      "speakers": [
+        {
+          "role": "Participant (Oliver)",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-B"
+        }
+      ],
+      "transcript": "I signed up for that weekend pasta-making course mostly hoping to meet new people, since I just moved to town. To be fair, everyone in the kitchen was really welcoming, and the ingredients they provided were top-notch. The only snag was that the chef raced through every step so fast that half of us fell behind. I came home with decent ravioli, sure, yet I still feel I didn't really grasp the technique.",
+      "question": "What disappointed the man about the cooking class?",
+      "options": [
+        "A. The instructor moved too quickly",
+        "B. The ingredients were poor quality",
+        "C. The other students were unfriendly"
+      ],
+      "correct_option": "A",
+      "answer_evidence_quote": "The only snag was that the chef raced through every step so fast that half of us fell behind.",
+      "distractor_trap_type": "Alternative-Rejected",
+      "distractor_notes": "Both ingredients (B) and fellow students (C) are praised positively; the disappointment is the chef rushing through the steps (A)."
+    },
+    {
+      "task_id": 13,
+      "cefr_level": "A2",
+      "context_prompt": "A woman is leaving a voicemail for her brother about a family dinner.",
+      "speakers": [
+        {
+          "role": "Sister (Lucy)",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-Neural2-C"
+        }
+      ],
+      "transcript": "Hey Jack, it's Lucy. Just ringing about Mum's anniversary dinner this Sunday. I know you were worried the Italian bistro might be too noisy for Grandad, and I was half-expecting them to be fully booked anyway. Good news—they've actually given us a quiet corner booth away from the kitchen! The only catch is we have to be seated by six-thirty sharp, otherwise they'll give the table away. Text me if you're running late.",
+      "question": "How does the woman feel about the restaurant arrangement?",
+      "options": [
+        "A. Frustrated that the bistro is fully booked",
+        "B. Relieved they secured a suitable table",
+        "C. Annoyed that her brother is always late"
+      ],
+      "correct_option": "B",
+      "answer_evidence_quote": "Good news—they've actually given us a quiet corner booth away from the kitchen!",
+      "distractor_trap_type": "Self-Correction",
+      "distractor_notes": "Being fully booked (A) was only an expectation that didn't happen, and she isn't annoyed at Jack for being habitually late (C); she is relieved ('Good news') about getting a quiet booth (B)."
+    }
+  ],
+  "part_2": {
+    "task_id": 14,
+    "cefr_level": "A2-B1",
+    "topic": "Protect the environment",
+    "instruction": "Four people are talking about protecting the environment. Complete the sentences below. Use each option only once. There are two options you do not need.",
+    "options_pool": [
+      {
+        "option_id": 1,
+        "text": "focuses on cutting down household waste by repairing broken items"
+      },
+      {
+        "option_id": 2,
+        "text": "believes strict government laws matter more than personal habits"
+      },
+      {
+        "option_id": 3,
+        "text": "changed their daily commute to lower carbon emissions"
+      },
+      {
+        "option_id": 4,
+        "text": "organises local clean-up events with neighbours at weekends"
+      },
+      {
+        "option_id": 5,
+        "text": "thinks eco-friendly products are still too expensive for most families"
+      },
+      {
+        "option_id": 6,
+        "text": "encourages younger generations to appreciate nature through hands-on projects"
+      }
+    ],
+    "unused_distractor_notes": "Option 2 ('government laws') is a trap borrowing surface cues from Speaker B's mention of council rules/taxes, while Speaker B actually emphasizes individual commuting choices. Option 5 ('eco-friendly products too expensive') is a trap borrowing surface cues from Speaker A's mention of buying new appliances, whereas Speaker A focuses on fixing things instead of discarding them.",
+    "speakers": [
+      {
+        "speaker_label": "Speaker A",
+        "gender": "Male",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-B",
+        "transcript": "People often assume going green means buying pricey eco-labelled gadgets, which isn't really my thing. Honestly, the biggest difference I've made is refusing to chuck stuff in the bin the moment it stops working. Last month my kettle gave up, and instead of ordering a replacement online, I took it to a community workshop and learnt how to solder the loose wire myself. Keeping things out of landfills feels far more practical.",
+        "correct_option_id": 1,
+        "answer_evidence_quote": "refusing to chuck stuff in the bin the moment it stops working... took it to a community workshop and learnt how to solder the loose wire myself.",
+        "paraphrase_explanation": "'cutting down household waste' is paraphrased as 'refusing to chuck stuff in the bin / keeping things out of landfills', and 'repairing broken items' is paraphrased via fixing a broken kettle wire.",
+        "distractor_notes": "Mentions 'pricey eco-labelled gadgets' to bait Option 5, but immediately dismisses it ('isn't really my thing') rather than arguing they are unaffordable for families."
+      },
+      {
+        "speaker_label": "Speaker B",
+        "gender": "Female",
+        "accent": "en-AU",
+        "voice_profile_code": "en-AU-Neural2-A",
+        "transcript": "I used to moan about politicians not passing tougher green taxes, until I realised my own morning routine wasn't exactly spotless. I was driving twenty minutes to the office completely solo every single day. Six months ago I sold my second car and started cycling along the canal path—or hopping on the tram when it pours. My petrol bills vanished, and knowing I'm not pumping fumes into the air makes the early start worthwhile.",
+        "correct_option_id": 3,
+        "answer_evidence_quote": "sold my second car and started cycling along the canal path—or hopping on the tram when it pours... not pumping fumes into the air",
+        "paraphrase_explanation": "'changed their daily commute' is paraphrased as giving up solo driving for cycling/tram; 'lower carbon emissions' is paraphrased as 'not pumping fumes into the air'.",
+        "distractor_notes": "Mentions 'politicians not passing tougher green taxes' in the past ('I used to moan') to bait Option 2, before pivoting to personal transport changes."
+      },
+      {
+        "speaker_label": "Speaker C",
+        "gender": "Male",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-D",
+        "transcript": "Reading scary climate headlines on my phone just left me feeling helpless, so I figured I'd tackle what's right on my doorstep. Every other Saturday morning, I post in our street's group chat and get a dozen residents together with heavy-duty gloves and black sacks. We spend a couple of hours clearing plastic bottles and wrappers from the riverbank. It's amazing how quickly the whole area starts looking cared for again.",
+        "correct_option_id": 4,
+        "answer_evidence_quote": "Every other Saturday morning, I post in our street's group chat and get a dozen residents together... clearing plastic bottles and wrappers from the riverbank.",
+        "paraphrase_explanation": "'organises local clean-up events with neighbours at weekends' is paraphrased as gathering street residents every other Saturday to clear litter from the riverbank.",
+        "distractor_notes": "Does not mention government policy (Option 2) or product costs (Option 5); clearly matches community weekend litter-picking (Option 4)."
+      },
+      {
+        "speaker_label": "Speaker D",
+        "gender": "Female",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-C",
+        "transcript": "As a primary school teacher, I've noticed kids tune out pretty fast if you just lecture them about melting glaciers. What actually sparks their curiosity is getting their hands muddy. This term, we turned an unused patch behind the playground into a wildlife corner—planting native wildflowers, building bug hotels, and tracking which bees show up. Once children feel genuinely connected to living things, protecting the planet becomes second nature to them.",
+        "correct_option_id": 6,
+        "answer_evidence_quote": "What actually sparks their curiosity is getting their hands muddy... turned an unused patch behind the playground into a wildlife corner",
+        "paraphrase_explanation": "'encourages younger generations' = primary school kids; 'appreciate nature' = 'feel genuinely connected to living things'; 'hands-on projects' = 'getting their hands muddy' building bug hotels and planting wildflowers.",
+        "distractor_notes": "Distinct from Option 4 (weekend neighbour clean-ups) because this takes place at school with children through gardening/wildlife projects."
+      }
+    ]
+  },
+  "part_3": {
+    "task_id": 15,
+    "cefr_level": "B1-B2",
+    "topic": "Information and Technology",
+    "instruction": "Listen to a man and a woman discussing information and technology in modern life. Read the opinions below and decide who expresses which opinion: the Man, the Woman, or Both.",
+    "participants": {
+      "man": {
+        "name": "Daniel",
+        "gender": "Male",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-B"
+      },
+      "woman": {
+        "name": "Priya",
+        "gender": "Female",
+        "accent": "en-GB",
+        "voice_profile_code": "en-GB-Neural2-F"
+      }
+    },
+    "dialogue_turns": [
+      {
+        "speaker": "Woman",
+        "text": "Daniel, have you noticed how everyone at work panics the second the office Wi-Fi drops for five minutes? It's like we've completely forgotten how to function offline."
+      },
+      {
+        "speaker": "Man",
+        "text": "Tell me about it! Though to be fair, modern digital tools have rescued us from so much mind-numbing admin. Things that used to eat up half a week now take ten minutes."
+      },
+      {
+        "speaker": "Woman",
+        "text": "I won't deny they speed up routine tasks, sure. Still, I'm not convinced that makes our working days any lighter—people just pile twice as many expectations onto the time we've supposedly saved."
+      },
+      {
+        "speaker": "Man",
+        "text": "Hmm, fair point, though in my department it's genuinely freed us up for creative planning. What worries me much more is how effortlessly fake news spreads on social platforms."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Oh, couldn't agree more. Half the articles people share haven't even been fact-checked, and the algorithms deliberately push whatever makes us angry."
+      },
+      {
+        "speaker": "Man",
+        "text": "Exactly—it's exhausting trying to separate solid journalism from clickbait. That's why I think schools need to teach digital literacy from a really young age, right alongside maths and reading."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Spot on. Kids know how to swipe a tablet before they can tie their shoelaces, yet nobody shows them how to question a source or guard their personal data."
+      },
+      {
+        "speaker": "Man",
+        "text": "Speaking of data, do you ever feel uneasy about how much tech giants track our browsing? Honestly, I'm thinking of deleting half my apps."
+      },
+      {
+        "speaker": "Woman",
+        "text": "I take your point about privacy, Daniel, but I'm not sure quitting apps altogether is realistic anymore. Everything from banking to doctor's appointments runs through them now."
+      },
+      {
+        "speaker": "Man",
+        "text": "Maybe not deleting everything, yeah, yet I still believe we should push for tighter regulations on how companies sell user profiles. Self-regulation clearly hasn't worked."
+      },
+      {
+        "speaker": "Woman",
+        "text": "Well, strict rules sound nice in theory, though legislation always lags years behind innovation. By the time a law passes, the industry has already moved on to the next thing."
+      },
+      {
+        "speaker": "Man",
+        "text": "True, it's a constant race—still, doing nothing feels even riskier."
+      }
+    ],
+    "statements": [
+      {
+        "statement_id": 1,
+        "statement_text": "Time-saving technology rarely reduces overall workload.",
+        "correct_answer": "Woman",
+        "answer_evidence_quote": "Still, I'm not convinced that makes our working days any lighter—people just pile twice as many expectations onto the time we've supposedly saved.",
+        "reasoning": "The Woman argues that saved time simply gets filled with extra expectations, whereas the Man pushes back by saying it genuinely freed his department up for creative planning.",
+        "distractor_notes": "The Man concedes 'fair point' briefly, which could tempt listeners into choosing Both, but he immediately qualifies and disagrees based on his own department's experience."
+      },
+      {
+        "statement_id": 2,
+        "statement_text": "Online platforms make it dangerously easy for unreliable information to circulate.",
+        "correct_answer": "Both",
+        "answer_evidence_quote": "Man: What worries me much more is how effortlessly fake news spreads on social platforms. Woman: Oh, couldn't agree more.",
+        "reasoning": "The Man raises concern about fake news spreading effortlessly, and the Woman expresses complete agreement ('couldn't agree more') and elaborates on algorithms pushing unverified content.",
+        "distractor_notes": "Clear mutual consensus with explicit agreement marker 'couldn't agree more'."
+      },
+      {
+        "statement_id": 3,
+        "statement_text": "Evaluating online content should be a core part of early education.",
+        "correct_answer": "Both",
+        "answer_evidence_quote": "Man: schools need to teach digital literacy from a really young age, right alongside maths and reading. Woman: Spot on... nobody shows them how to question a source",
+        "reasoning": "The Man proposes teaching digital literacy alongside core subjects from a young age, and the Woman strongly endorses it with 'Spot on' and adds questioning sources and protecting data.",
+        "distractor_notes": "Explicit agreement marker 'Spot on' confirms Both; paraphrased as 'evaluating online content' and 'early education'."
+      },
+      {
+        "statement_id": 4,
+        "statement_text": "Stronger government rules are necessary to curb corporate misuse of personal data.",
+        "correct_answer": "Man",
+        "answer_evidence_quote": "I still believe we should push for tighter regulations on how companies sell user profiles. Self-regulation clearly hasn't worked.",
+        "reasoning": "The Man advocates for tighter regulations because self-regulation failed, while the Woman is sceptical, arguing that legislation always lags behind rapid tech innovation.",
+        "distractor_notes": "The Woman's polite opener 'strict rules sound nice in theory' is a classic concession-pushback distractor; she does not actually share the Man's view."
+      }
+    ]
+  },
+  "part_4": [
+    {
+      "task_id": 16,
+      "cefr_level": "B2-C1",
+      "topic": "Managing financial spending",
+      "speaker_role": "Personal finance journalist on a radio segment",
+      "gender": "Male",
+      "accent": "en-GB",
+      "voice_profile_code": "en-GB-Neural2-D",
+      "transcript": "Every January, millions of people download slick budgeting apps, colour-code their spreadsheets, and swear they'll never buy another takeaway coffee. Yet by mid-February, most of those plans quietly gather dust. After interviewing dozens of households for my latest column, I've come to think the problem isn't a lack of willpower—it's that conventional budgeting treats money like a crash diet. When you slash every small pleasure overnight, you end up feeling deprived, and one stressful Tuesday is all it takes to trigger an impulse spree that wipes out a month's savings. What actually separates people who stay financially steady isn't obsessive tracking of every penny; it's building friction into the habits that quietly drain their accounts. For instance, several interviewees simply unsubscribed from retail newsletters, removed saved card details from shopping sites, and set up an automatic transfer into a separate savings pot the morning their salary lands. That way, they never have to rely on daily self-control at the end of an exhausting shift. Of course, keeping an eye on big fixed costs like rent, energy tariffs, and unused subscriptions matters enormously. Still, if you want a system that survives past spring, stop punishing yourself over an occasional treat and focus instead on designing an environment where sensible choices happen by default.",
+      "questions": [
+        {
+          "sub_question_id": "16.1",
+          "question_text": "What is the speaker's main criticism of traditional budgeting approaches?",
+          "options": [
+            "A. They rely on overly complicated digital apps.",
+            "B. They are too restrictive to sustain over time.",
+            "C. They ignore major household bills like rent."
+          ],
+          "correct_option": "B",
+          "inference_type": "Main Evaluation",
+          "answer_evidence_quote": "conventional budgeting treats money like a crash diet. When you slash every small pleasure overnight, you end up feeling deprived",
+          "distractor_notes": "Budgeting apps (A) are mentioned as 'slick' rather than overly complicated, and fixed costs like rent (C) are noted later as important rather than a criticism of traditional budgets; the core critique is excessive restriction causing burnout (B)."
+        },
+        {
+          "sub_question_id": "16.2",
+          "question_text": "What practical strategy does the speaker recommend for long-term financial control?",
+          "options": [
+            "A. Setting up automated habits that make overspending harder",
+            "B. Recording every single daily purchase in a spreadsheet",
+            "C. Eliminating all non-essential treats for a full year"
+          ],
+          "correct_option": "A",
+          "inference_type": "Practical Advice",
+          "answer_evidence_quote": "building friction into the habits that quietly drain their accounts... designing an environment where sensible choices happen by default.",
+          "distractor_notes": "Tracking every penny in spreadsheets (B) and cutting all treats (C) are explicitly rejected by the speaker; he advocates automating savings and adding friction to impulsive spending (A)."
+        }
+      ]
+    },
+    {
+      "task_id": 17,
+      "cefr_level": "B2-C1",
+      "topic": "Criticism of the new novel",
+      "speaker_role": "Literary critic on an arts podcast",
+      "gender": "Female",
+      "accent": "en-US",
+      "voice_profile_code": "en-US-Neural2-C",
+      "transcript": "When Clara Vance's fourth novel, The Glass Harbour, hit bookshops last month, the marketing hype was almost deafening. Early blurbs promised a gripping psychological thriller set on a storm-battered Scottish island, and frankly, the opening hundred pages deliver in spades. Vance has an extraordinary ear for dialogue, and her descriptions of the claustrophobic coastal town are so vivid you can practically taste the salt air. That's precisely why the second half feels like such a letdown. Once the central mystery starts to unravel, the plot abruptly abandons its subtle tension in favour of a string of far-fetched coincidences that belong in a daytime soap opera. Worse still, two wonderfully complex side characters—the retired ferryman and the local doctor—simply vanish from the narrative without any explanation, as if the author ran out of time before her publisher's deadline. Online readers have been fiercely divided: devoted fans insist the brisk finale keeps the pages turning, while seasoned reviewers accuse Vance of rushing an ambitious premise. I wouldn't go so far as to call the book a failure—her prose alone elevates it above average holiday fiction. Even so, anyone picking it up expecting the tightly woven brilliance of her earlier work is likely to close the final chapter feeling mildly short-changed.",
+      "questions": [
+        {
+          "sub_question_id": "17.1",
+          "question_text": "What is the speaker's overall attitude towards The Glass Harbour?",
+          "options": [
+            "A. Impressed by the writing style despite a flawed ending",
+            "B. Completely dismissive of the author's storytelling ability",
+            "C. Surprised that the opening chapters were so slow-paced"
+          ],
+          "correct_option": "A",
+          "inference_type": "Speaker Attitude",
+          "answer_evidence_quote": "I wouldn't go so far as to call the book a failure—her prose alone elevates it above average holiday fiction. Even so... the second half feels like such a letdown.",
+          "distractor_notes": "She explicitly refuses to call it a failure (contradicting B) and praises the opening hundred pages as delivering 'in spades' (contradicting C); her balanced verdict praises the prose while faulting the rushed second half (A)."
+        },
+        {
+          "sub_question_id": "17.2",
+          "question_text": "What does the speaker imply about readers who already know Clara Vance's previous books?",
+          "options": [
+            "A. They will appreciate the faster pace of the conclusion.",
+            "B. They are unlikely to finish the opening section.",
+            "C. They may feel the plot falls below her usual standard."
+          ],
+          "correct_option": "C",
+          "inference_type": "Future Implication",
+          "answer_evidence_quote": "anyone picking it up expecting the tightly woven brilliance of her earlier work is likely to close the final chapter feeling mildly short-changed.",
+          "distractor_notes": "Appreciating the brisk finale (A) refers specifically to devoted online fans rather than the speaker's implication about readers expecting her earlier craftsmanship, and (B) contradicts her praise of the opening; 'feeling mildly short-changed' paraphrases falling below her usual standard (C)."
+        }
+      ]
+    }
+  ]
+}

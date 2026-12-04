@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "test_number": 8,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "note",
+    "topic": "Planning a birthday picnic",
+    "instruction": "Choose one word (A, B, or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Sophie,\nWe are planning a surprise picnic in Hilltop Park to (0) ___ Tom's birthday this Sunday. I ordered a chocolate cake from the bakery near the (1) ___, and Mark is bringing cold drinks and cups. Could you make cheese sandwiches and bring a large (2) ___ for everyone to sit on? We will meet beside the duck pond at one o'clock to find a (3) ___ spot under the trees. Please do not (4) ___ Tom about the party because we want him to be surprised. Call me (5) ___ Saturday morning if it looks like rain.\nCheers,\nEmma",
+    "example_gap_0": {
+      "options": {
+        "A": "celebrate",
+        "B": "borrow",
+        "C": "finish"
+      },
+      "correct_option": "A",
+      "correct_word": "celebrate"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "town landmark noun (near the station)",
+        "options": {
+          "A": "pocket",
+          "B": "station",
+          "C": "weather"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I have already ordered a chocolate cake from the bakery near the station.",
+        "distractor_notes": "All three are nouns; only 'station' is a physical location a bakery can be near."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "noun",
+        "test_focus": "picnic vocabulary (blanket to sit on)",
+        "options": {
+          "A": "blanket",
+          "B": "kitchen",
+          "C": "message"
+        },
+        "correct_option": "A",
+        "answer_evidence": "bring a large blanket for everyone to sit on.",
+        "distractor_notes": "All three are singular countable nouns; only 'blanket' can be brought to a park to sit on."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "adjective",
+        "test_focus": "contextual adjective (shady spot under trees)",
+        "options": {
+          "A": "noisy",
+          "B": "heavy",
+          "C": "shady"
+        },
+        "correct_option": "C",
+        "answer_evidence": "so we can find a shady spot under the trees.",
+        "distractor_notes": "All three are adjectives; 'shady' collocates directly with 'spot under the trees'."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "verb",
+        "test_focus": "communication verb (tell someone about)",
+        "options": {
+          "A": "tell",
+          "B": "wear",
+          "C": "wash"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Please do not tell Tom about the party because we want him to be genuinely surprised.",
+        "distractor_notes": "All three are transitive base verbs; only 'tell' takes a person + 'about' for revealing a secret."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "preposition",
+        "test_focus": "preposition of day/date (on Saturday morning)",
+        "options": {
+          "A": "at",
+          "B": "on",
+          "C": "in"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Call me on Saturday morning if it looks like rain.",
+        "distractor_notes": "All three are core time prepositions; 'on' is grammatically required before a named day + part of day ('on Saturday morning')."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "mini_biography",
+      "topic": "The maths girl who won a scholarship",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "From a very young age, Nadia loved solving number puzzles with her grandfather after dinner.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Impressed by her top score in that regional contest, a university professor invited her to apply for a full scholarship."
+        },
+        {
+          "label": "B",
+          "text": "When she started secondary school, her maths teacher quickly noticed this unusual talent and offered extra problem sets."
+        },
+        {
+          "label": "C",
+          "text": "Today, Nadia studies applied mathematics at university and tutors younger girls from her old neighbourhood every weekend."
+        },
+        {
+          "label": "D",
+          "text": "After months of practising those challenging exercises, she entered a regional mathematics competition at age sixteen."
+        },
+        {
+          "label": "E",
+          "text": "Following two nerve-racking interviews, she received the welcome letter confirming that her tuition fees would be covered."
+        }
+      ],
+      "correct_order": ["B", "D", "A", "E", "C"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'this unusual talent' in B refers directly back to Nadia's love of solving number puzzles from a young age in Sentence 0."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'practising those challenging exercises' in D refers directly back to the 'extra problem sets' offered by her teacher in B."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that regional contest' in A refers directly back to 'a regional mathematics competition' entered in D."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Following two nerve-racking interviews, she received the welcome letter confirming that her tuition fees would be covered' in E completes the scholarship application invited in A."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today, Nadia studies applied mathematics at university' in C advances from winning the scholarship in E to her present life."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_instructions",
+      "topic": "Setting up a community recycling scheme",
+      "instruction": "Order the sentences (A-E) to make a complete, logical text. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Launching a successful neighbourhood recycling scheme starts with clear planning and active local involvement.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once the council approves that plan, order colour-coded bins for paper, glass, and clean plastic."
+        },
+        {
+          "label": "B",
+          "text": "After the first month of collections, share the total weight of recycled waste online to keep neighbours motivated."
+        },
+        {
+          "label": "C",
+          "text": "Next, ask a small team of volunteers to visit nearby streets and explain what items belong in each container."
+        },
+        {
+          "label": "D",
+          "text": "First, survey local residents to learn which recyclable materials they struggle to sort and where collection points should stand."
+        },
+        {
+          "label": "E",
+          "text": "When those labelled bins are finally placed on street corners, arrange a reliable weekly pickup with a local contractor."
+        }
+      ],
+      "correct_order": ["D", "A", "E", "C", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'First, survey local residents' in D initiates the step-by-step setup process introduced in Sentence 0."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Once the council approves that plan' in A refers to the collection-point plan based on the resident survey in D."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'When those labelled bins are finally placed on street corners' in E refers directly back to ordering colour-coded bins in A."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Next, ask a small team of volunteers... explain what items belong in each container' in C teaches residents how to use the newly placed bins and weekly pickup in E."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'After the first month of collections' in B follows the launch and resident education in C to measure early results."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Remote work vs. office work",
+    "instruction": "Read the four people's opinions about remote work versus office work. Then match each statement (1-7) to the correct person (A, B, C, or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Strongly prefers remote work for eliminating commuting fatigue and boosting deep concentration, though misses casual laughs.",
+        "text": "Working from my spare bedroom has given me back ten hours every single week that I used to lose on crowded trains. Without colleagues dropping by my desk for unplanned chats, I finish complex reports in half the time and still have energy to cook properly in the evening. Honestly, the only thing I occasionally miss is grabbing a spontaneous coffee with teammates, yet a quick video call is a small price to pay for calm, uninterrupted focus."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Prefers being in the office, especially for junior staff who need informal coaching and clear boundaries between work and home.",
+        "text": "When I joined my architecture firm two years ago, full-time remote work nearly drove me to quit. Sitting alone in a tiny flat, I felt awkward scheduling a formal meeting just to ask a two-minute question, so small mistakes snowballed. Being back in the studio lets me overhear how senior designers solve problems in real time. Better still, shutting my office laptop at six o'clock draws a clean mental line between my job and my personal evening."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Advocates a structured hybrid schedule, warning that poorly coordinated hybrid rules create the worst of both worlds.",
+        "text": "Two days in the office and three at home sounds ideal on paper, yet it only succeeds when teams coordinate properly. Last year, our department let everyone pick random office days, so I commuted forty minutes only to spend the entire afternoon on video calls with people sitting at home—utterly pointless! Once our manager designated Tuesdays and Thursdays as shared team days for brainstorming, the office finally felt purposeful again while preserving quiet days at home."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Points out hidden household costs and unequal access to quiet workspace among remote workers.",
+        "text": "Enthusiasts who praise home working often assume everyone owns a spacious house with a dedicated study. In reality, many younger employees share cramped flats where working from a kitchen table causes constant backache and tension with flatmates. On top of that, employers happily save fortunes on office rent while staff absorb higher winter heating and electricity bills at home. Unless companies offer fair home-office allowances, remote policies quietly shift expenses onto the people who can least afford them."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels that working from home unfairly transfers everyday utility expenses onto employees?",
+        "correct_person": "D",
+        "answer_evidence_quote": "employers happily save fortunes on office rent while staff absorb higher winter heating and electricity bills at home... quietly shift expenses onto the people who can least afford them.",
+        "paraphrase_mapping": "unfairly transfers everyday utility expenses onto employees -> staff absorb higher winter heating and electricity bills / shift expenses",
+        "distractor_trap_notes": "Person A mentions 'a small price to pay' metaphorically, acting as a cost keyword trap, while only Person D addresses real household utility expenses."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who found that uncoordinated hybrid arrangements made travelling into the workplace feel pointless?",
+        "correct_person": "C",
+        "answer_evidence_quote": "our department let everyone pick random office days, so I commuted forty minutes only to spend the entire afternoon on video calls with people sitting at home—utterly pointless!",
+        "paraphrase_mapping": "uncoordinated hybrid arrangements made travelling feel pointless -> pick random office days, commuted forty minutes only to spend afternoon on video calls—utterly pointless",
+        "distractor_trap_notes": "Person A also mentions video calls and commuting on trains, acting as a keyword trap, but does not work a hybrid schedule."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who believes working alongside experienced colleagues helps newcomers learn much faster?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Being back in the studio lets me overhear how senior designers solve problems in real time.",
+        "paraphrase_mapping": "working alongside experienced colleagues helps newcomers learn -> overhear how senior designers solve problems in real time (after joining two years ago)",
+        "distractor_trap_notes": "Person D mentions younger employees in cramped flats, acting as a junior-staff trap, but does not discuss workplace learning or mentorship."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who says avoiding office interruptions lets them complete demanding tasks far more quickly?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Without colleagues dropping by my desk for unplanned chats, I finish complex reports in half the time",
+        "paraphrase_mapping": "avoiding office interruptions lets them complete demanding tasks more quickly -> without unplanned chats, finish complex reports in half the time",
+        "distractor_trap_notes": "Person C mentions preserving quiet days at home, but does not explicitly report finishing complex tasks faster."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who appreciates that physically leaving a workplace helps them switch off mentally after hours?",
+        "correct_person": "B",
+        "answer_evidence_quote": "shutting my office laptop at six o'clock draws a clean mental line between my job and my personal evening.",
+        "paraphrase_mapping": "physically leaving a workplace helps switch off mentally -> shutting office laptop at six draws a clean mental line between job and personal evening",
+        "distractor_trap_notes": "Person A mentions having energy to cook in the evening, acting as an evening-routine trap, but credits saved commuting time rather than psychological separation."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who highlights physical discomfort experienced by workers who lack a proper room for remote work?",
+        "correct_person": "D",
+        "answer_evidence_quote": "many younger employees share cramped flats where working from a kitchen table causes constant backache and tension with flatmates.",
+        "paraphrase_mapping": "physical discomfort from lacking a proper room -> cramped flats / working from a kitchen table causes constant backache",
+        "distractor_trap_notes": "Person B mentions sitting alone in a tiny flat, acting as a small-flat keyword trap, but describes social awkwardness rather than physical backache."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who reports that agreeing on fixed shared days made office attendance genuinely worthwhile again?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Once our manager designated Tuesdays and Thursdays as shared team days for brainstorming, the office finally felt purposeful again",
+        "paraphrase_mapping": "agreeing on fixed shared days made office attendance worthwhile -> designated Tuesdays and Thursdays as shared team days, office felt purposeful again",
+        "distractor_trap_notes": "Person A mentions missing teammates occasionally, but does not advocate fixed shared office days."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Urban green spaces and sustainable cities",
+    "article_title": "Rooted in Concrete: Why Cities Need Living Green Spaces",
+    "instruction": "Read the article below. Match each numbered paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "More than half of the world's population now lives in cities, and urban planners project that proportion will approach seventy percent by 2050. As skylines climb higher and paved roads stretch wider, parks, tree-lined avenues, and community gardens are no longer viewed as decorative luxuries. Instead, architects, doctors, and municipal engineers increasingly recognise living greenery as essential urban infrastructure—vital for cooling overheated streets, safeguarding mental wellbeing, and building resilient neighbourhoods.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although parks are often praised first for their visual charm, their most urgent function in a warming world is temperature control. Dark asphalt roads and concrete facades absorb solar radiation all afternoon and release it slowly after sunset, creating 'urban heat islands' that can stay up to five degrees warmer than surrounding farmland. Mature street trees counter this effect dramatically by casting dense shade and releasing moisture through their leaves via evapotranspiration. During severe summer heatwaves, leafy residential districts consistently record lower energy demand for air conditioning and fewer heat-related hospital admissions than treeless neighbourhoods nearby.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Explains how urban trees and greenery cool overheated cities and counter the urban heat island effect.",
+        "answer_evidence_quote": "their most urgent function in a warming world is temperature control... Mature street trees counter this effect dramatically by casting dense shade and releasing moisture.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about visual charm before pivoting to the thermal cooling role of urban greenery."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Beyond moderating summer heat, thoughtfully planted urban landscapes act as giant natural sponges during intense storms. Conventional cities rely on impermeable pavements and underground pipes that are quickly overwhelmed when extreme rainfall strikes, sending polluted runoff flooding into basements and rivers. By contrast, 'sponge city' designs—pioneered across China and adopted in European capitals—replace solid concrete with rain gardens, sunken wetlands, and permeable grass verges. These vegetated basins slow down storm water, filter out heavy metals and oil residues, and allow rainwater to seep gradually back into depleted underground aquifers.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Describes how vegetated 'sponge city' features absorb storm runoff and prevent urban flooding.",
+        "answer_evidence_quote": "thoughtfully planted urban landscapes act as giant natural sponges during intense storms... slow down storm water, filter out heavy metals.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Forms a near-synonym pair with Heading 6 (cooling cities in heatwaves); Paragraph 2 focuses specifically on stormwater management and flood prevention."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Green spaces also deliver measurable benefits for human psychology that no indoor gym can fully replicate. Epidemiological studies spanning dozens of cities show that residents living within a ten-minute walk of a park report lower rates of anxiety, lower blood pressure, and stronger feelings of neighbourhood trust. Psychologists attribute much of this restoration to 'soft fascination': watching swaying branches or listening to birdsong gently engages the mind without demanding exhausting concentration. Public parks also serve as rare democratic meeting grounds where older retirees, young parents, and teenagers share open space without having to spend money.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Examines the documented mental health and social cohesion benefits of nearby urban parks.",
+        "answer_evidence_quote": "residents living within a ten-minute walk of a park report lower rates of anxiety... Public parks also serve as rare democratic meeting grounds.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'soft fascination' and blood pressure as supporting evidence for the broader psychological and social value of parks."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "In densely packed metropolises where vacant land is virtually non-existent, designers are finding ingenious ways to weave nature into vertical and forgotten spaces. From Milan's tree-covered apartment towers to Singapore's sky-bridges and Paris's planted railway viaducts, cities are turning rooftops, blank walls, and abandoned industrial corridors into thriving ecological ribbons. Even tiny 'pocket parks' occupying the footprint of two parking spaces can host native wildflowers that sustain urban bees and butterflies. Such creative repurposing proves that greening a city does not require demolishing existing housing or sacrificing urban density.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Showcases innovative vertical gardens, rooftops, and pocket parks that add greenery to crowded cities.",
+        "answer_evidence_quote": "designers are finding ingenious ways to weave nature into vertical and forgotten spaces... turning rooftops, blank walls, and abandoned industrial corridors into thriving ecological ribbons.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions bees and butterflies as a single detail; the paragraph's global main idea is fitting greenery into tight, unconventional urban spaces."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "While adding parks sounds universally beneficial, urban sociologists caution that green upgrades can unintentionally deepen social inequality. When municipalities transform neglected industrial zones into gleaming riverside promenades, nearby landlords often raise rents sharply—a phenomenon known as 'green gentrification'. Long-standing low-income tenants, who arguably stood to gain the most from cleaner air and safe play areas, are frequently priced out of their own neighbourhoods. To prevent sustainability projects from becoming exclusive amenities for the wealthy, planners increasingly pair new parks with rent protections and affordable housing guarantees.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Warns that new green projects can drive up rents and displace lower-income residents unless paired with housing safeguards.",
+        "answer_evidence_quote": "green upgrades can unintentionally deepen social inequality... Long-standing low-income tenants... are frequently priced out of their own neighbourhoods.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession ('While adding parks sounds universally beneficial') before pivoting to green gentrification and displacement."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Planting thousands of saplings is only half the battle; keeping urban greenery healthy over decades poses stubborn practical and financial hurdles. City trees must endure compacted soil, winter road salt, underground utility trenches, and prolonged summer droughts, causing a high proportion of poorly chosen saplings to die within five years. Meanwhile, cash-strapped local councils frequently find funding for ribbon-cutting ceremonies far easier to secure than steady annual budgets for pruning, watering, and pest control. Without long-term stewardship and drought-tolerant native species, ambitious tree-planting pledges quickly wither into expensive disappointment.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Highlights the ongoing maintenance costs and harsh urban conditions that threaten newly planted greenery.",
+        "answer_evidence_quote": "keeping urban greenery healthy over decades poses stubborn practical and financial hurdles... steady annual budgets for pruning, watering, and pest control.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'cash-strapped local councils' and 'funding', avoiding confusion with unused Heading 8 about private car taxes."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "To overcome shrinking municipal budgets, a growing number of cities are inviting residents to co-design and care for local green spaces directly. Neighbourhood tree-watering networks, community orchards, and school pollinator plots turn passive park visitors into invested stewards who spot damage early and advocate for lasting protection. When residents help choose bench placements, shade trees, and play zones, parks are far better used and suffer noticeably less vandalism. Ultimately, the most resilient sustainable cities will be those where public investment and everyday civic care grow side by side.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Explains how resident participation in designing and maintaining local parks strengthens urban greenery.",
+        "answer_evidence_quote": "a growing number of cities are inviting residents to co-design and care for local green spaces directly.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 5 (municipal maintenance hurdles) by focusing on community co-design and citizen stewardship as a solution."
+      }
+    ],
+    "headings_pool": [
+      { "heading_id": 1, "text": "Creative ways to fit nature into crowded cities" },
+      { "heading_id": 2, "text": "Using planted landscapes to absorb heavy storm water" },
+      { "heading_id": 3, "text": "Empowering local residents to shape and maintain parks" },
+      { "heading_id": 4, "text": "Mental wellbeing and community ties fostered by greenery" },
+      { "heading_id": 5, "text": "The overlooked challenge of keeping urban plants alive" },
+      { "heading_id": 6, "text": "How street trees cool overheated metropolitan neighbourhoods" },
+      { "heading_id": 7, "text": "When environmental upgrades price out lower-income residents" },
+      { "heading_id": 8, "text": "Debates over banning private cars from city centres" }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Uses familiar sustainable-city vocabulary ('private cars', 'city centres') that feels thematically adjacent, yet no paragraph discusses traffic bans or car-free policies."
+  }
+}

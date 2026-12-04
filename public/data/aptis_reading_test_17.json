@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "test_number": 17,
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Cooking a traditional dish for friends",
+    "instruction": "Choose one word from the list for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Elena,\n\nI am so excited about our dinner party on Saturday night. I want to (0) make a traditional beef stew from my hometown for everyone. My grandmother sent me her old (1) _____ yesterday so I do not forget any spices. Tomorrow morning, I will walk to the street market to buy (2) _____ herbs and carrots. The dish (3) _____ almost three hours to cook slowly on the stove. Could you arrive a little (4) _____ at six o'clock to help set the table? Please do not (5) _____ any drinks because I already bought apple juice.\n\nSee you soon,\nLukas",
+    "example_gap_0": {
+      "options": {
+        "A": "make",
+        "B": "do",
+        "C": "build"
+      },
+      "correct_option": "A",
+      "correct_word": "make"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "contextual cooking vocabulary",
+        "options": {
+          "A": "menu",
+          "B": "recipe",
+          "C": "ticket"
+        },
+        "correct_option": "B",
+        "answer_evidence": "sent me her old recipe yesterday so I do not forget any spices",
+        "distractor_notes": "'menu' lists restaurant dishes rather than cooking instructions; 'ticket' is unrelated to cooking."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "adjective",
+        "test_focus": "food collocation",
+        "options": {
+          "A": "fresh",
+          "B": "loud",
+          "C": "heavy"
+        },
+        "correct_option": "A",
+        "answer_evidence": "buy fresh herbs and carrots",
+        "distractor_notes": "'loud' and 'heavy' are adjectives that do not collocate with buying market herbs."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "duration collocation (take + time)",
+        "options": {
+          "A": "gives",
+          "B": "puts",
+          "C": "takes"
+        },
+        "correct_option": "C",
+        "answer_evidence": "The dish takes almost three hours to cook slowly",
+        "distractor_notes": "'gives' and 'puts' cannot express the amount of time required for an action."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "adverb",
+        "test_focus": "time adverb in polite request",
+        "options": {
+          "A": "early",
+          "B": "brightly",
+          "C": "safely"
+        },
+        "correct_option": "A",
+        "answer_evidence": "arrive a little early at six o'clock to help set the table",
+        "distractor_notes": "'brightly' and 'safely' are manner adverbs that do not fit 'a little ___ at six o'clock'."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb",
+        "test_focus": "social invitation verb",
+        "options": {
+          "A": "wear",
+          "B": "bring",
+          "C": "drive"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Please do not bring any drinks because I already bought apple juice",
+        "distractor_notes": "'wear' applies to clothing and 'drive' applies to vehicles, not drinks for a dinner."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal_narrative",
+      "topic": "A marathon runner's comeback",
+      "instruction": "The sentences below are from a story. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Three years ago, Daniel suffered a serious knee injury during a spring road race.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Despite this discouraging news, he began a slow recovery programme at a local sports clinic."
+        },
+        {
+          "label": "B",
+          "text": "Once his leg felt stronger, a coach helped him gradually return to running on soft forest trails."
+        },
+        {
+          "label": "C",
+          "text": "Doctors examined the joint and warned him that he might never run long distances again."
+        },
+        {
+          "label": "D",
+          "text": "Last Sunday, he finally crossed the finish line of his first full marathon since the accident."
+        },
+        {
+          "label": "E",
+          "text": "For the first six months, his daily routine consisted only of gentle stretching and short swims."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "A",
+        "E",
+        "B",
+        "D"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'the joint' refers directly back to 'a serious knee injury' and 'him' refers to 'Daniel' in Sentence 0."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Despite this discouraging news' contrasts directly with the doctors' warning in C that he might never run long distances again."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'For the first six months, his daily routine' details the opening phase of 'a slow recovery programme' introduced in A."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Once his leg felt stronger' marks progression beyond the six-month stretching and swimming phase in E into actual running."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Last Sunday, he finally crossed the finish line' brings the gradual return to running in B to its triumphant conclusion."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "historical_sequence",
+      "topic": "How public postal services began",
+      "instruction": "The sentences below are from a short history text. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For centuries, only rulers and wealthy merchants could afford to send written messages across long distances.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "This simple invention made sending letters affordable for ordinary workers and families across the country."
+        },
+        {
+          "label": "B",
+          "text": "Because most citizens were excluded by these high costs, governments sought a fairer system in the nineteenth century."
+        },
+        {
+          "label": "C",
+          "text": "Soon afterwards, other nations adopted the British model and linked their national postal networks together."
+        },
+        {
+          "label": "D",
+          "text": "They depended on private messengers on horseback who charged heavy fees for every sealed envelope."
+        },
+        {
+          "label": "E",
+          "text": "In 1840, Britain introduced the first adhesive postage stamp, which charged one low price regardless of distance."
+        }
+      ],
+      "correct_order": [
+        "D",
+        "B",
+        "E",
+        "A",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'They' refers back to 'rulers and wealthy merchants' in Sentence 0 and explains how they sent written messages."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Because most citizens were excluded by these high costs' refers directly to the 'heavy fees' charged in D."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'In 1840, Britain introduced...' provides the concrete nineteenth-century solution to the 'fairer system' sought in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'This simple invention' points directly back to 'the first adhesive postage stamp' introduced in E."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Soon afterwards, other nations adopted the British model' expands the domestic success in Britain described in A to an international scale."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Studying online vs. in-person university",
+    "instruction": "Four people share their views on studying at university online versus in person. Read the texts and decide which person (A, B, C, or D) each statement refers to.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Strongly favors online study for balancing paid work and avoiding wasted commuting time.",
+        "text": "Switching to an online degree completely transformed my weekly routine. I work thirty hours a week at a design studio, so logging into lectures after my shifts lets me pay my own bills without falling behind academically. Some classmates complain about missing the campus library, yet I honestly think spending ninety minutes on crowded buses every morning is a poor use of energy. As long as tutors reply promptly to emails, I rarely feel the need to sit in a physical lecture hall."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Strongly prefers in-person university for structured discipline and immediate practical feedback.",
+        "text": "I tried taking two remote modules last autumn and quickly realised that studying alone in my bedroom destroys my concentration. Whenever lectures were pre-recorded, I kept pausing them to check my phone and ended up cramming before deadlines. Being physically present on campus keeps me accountable to a fixed timetable. More importantly, during engineering workshops, nothing replaces having a lecturer stand beside your workbench and spot a technical mistake the second you make it."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Prefers a blended approach: values rewatching complex theory online but insists group projects work better face to face.",
+        "text": "For me, the ideal university experience combines both formats rather than choosing one extreme. When a statistics professor introduces a difficult formula, watching the video again at half speed helps me grasp every step without slowing down the whole room. On the other hand, whenever we are assigned team presentations, coordinating solely through chat apps turns simple decisions into endless confusion. Sitting around a single table lets everyone sketch ideas quickly and divide tasks fairly."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Appreciates online degrees for removing relocation costs for rural students, though notes exam-day internet stress.",
+        "text": "Growing up in a coastal village four hours from the nearest university meant higher education always looked financially out of reach. Enrolling in a virtual programme saved me from renting an expensive city flat, which made earning my qualification realistic for the first time. My only genuine frustration comes during timed online exams, when a brief drop in our rural broadband connection can trigger panic even if you know the subject thoroughly."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who believes attending classes on site helps them stay disciplined with their study schedule?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Being physically present on campus keeps me accountable to a fixed timetable.",
+        "paraphrase_mapping": "'attending classes on site' -> 'Being physically present on campus'; 'stay disciplined with their study schedule' -> 'keeps me accountable to a fixed timetable'.",
+        "distractor_trap_notes": "Person A mentions transforming their 'weekly routine', which might tempt readers, but A achieves that through online study rather than on-site attendance."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who finds it helpful to revisit challenging explanations at their own pace?",
+        "correct_person": "C",
+        "answer_evidence_quote": "When a statistics professor introduces a difficult formula, watching the video again at half speed helps me grasp every step",
+        "paraphrase_mapping": "'revisit challenging explanations at their own pace' -> 'watching the video again at half speed' for 'a difficult formula'.",
+        "distractor_trap_notes": "Person B mentions 'pre-recorded' lectures, creating a keyword trap, but B admits pausing them due to distraction rather than benefiting from rewatching."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who values virtual courses because they make it easier to combine university with a job?",
+        "correct_person": "A",
+        "answer_evidence_quote": "I work thirty hours a week at a design studio, so logging into lectures after my shifts lets me pay my own bills without falling behind academically.",
+        "paraphrase_mapping": "'combine university with a job' -> 'work thirty hours a week ... logging into lectures after my shifts'.",
+        "distractor_trap_notes": "Person D mentions finances and affordability, but refers to saving on rent rather than balancing employment."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who argues that collaborative coursework is much smoother when students meet in person?",
+        "correct_person": "C",
+        "answer_evidence_quote": "whenever we are assigned team presentations, coordinating solely through chat apps turns simple decisions into endless confusion. Sitting around a single table lets everyone sketch ideas quickly and divide tasks fairly.",
+        "paraphrase_mapping": "'collaborative coursework' -> 'team presentations'; 'much smoother when students meet in person' -> 'Sitting around a single table lets everyone sketch ideas quickly and divide tasks fairly'.",
+        "distractor_trap_notes": "Person B praises in-person workshops, but focuses on instructor feedback rather than peer teamwork."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who thinks travelling to university buildings wastes valuable time?",
+        "correct_person": "A",
+        "answer_evidence_quote": "I honestly think spending ninety minutes on crowded buses every morning is a poor use of energy.",
+        "paraphrase_mapping": "'travelling to university buildings wastes valuable time' -> 'spending ninety minutes on crowded buses every morning is a poor use of energy'.",
+        "distractor_trap_notes": "Person D mentions living 'four hours from the nearest university', but focuses on avoiding city rent rather than daily commuting fatigue."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who highlights the value of instant, hands-on guidance from teachers?",
+        "correct_person": "B",
+        "answer_evidence_quote": "during engineering workshops, nothing replaces having a lecturer stand beside your workbench and spot a technical mistake the second you make it.",
+        "paraphrase_mapping": "'instant, hands-on guidance from teachers' -> 'having a lecturer stand beside your workbench and spot a technical mistake the second you make it'.",
+        "distractor_trap_notes": "Person A mentions tutors replying 'promptly to emails', which is written remote support rather than hands-on practical guidance."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who chose remote education primarily to avoid the cost of moving to a university city?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Enrolling in a virtual programme saved me from renting an expensive city flat, which made earning my qualification realistic for the first time.",
+        "paraphrase_mapping": "'avoid the cost of moving to a university city' -> 'saved me from renting an expensive city flat'.",
+        "distractor_trap_notes": "Person A mentions paying their own bills, which relates to keeping a job rather than avoiding relocation housing expenses."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Microplastics and ocean conservation",
+    "article_title": "Invisible Tide: Confronting Microplastics in the World's Oceans",
+    "instruction": "Read the article below. Match the headings (1-8) to paragraphs 1-7. There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "For decades, public concern about marine pollution focused on dramatic images of floating plastic bottles, washed-up containers, and tangled fishing nets. Today, oceanographers warn that an even more pervasive threat lies largely beneath the threshold of human sight. Microplastics—synthetic fragments measuring less than five millimetres across—have now been detected from sunlit coral reefs to the deepest ocean trenches, forcing scientists, industries, and governments to rethink how marine conservation actually works.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although beaches littered with discarded packaging attract the most media attention, the majority of marine microplastics begin their journey far inland. Every time synthetic garments are washed, thousands of microscopic polyester fibres slip through domestic filters and enter municipal wastewater. Meanwhile, car tyres shed fine rubber dust onto city roads, where rainwater washes the particles into storm drains and rivers. Even agricultural soils treated with plastic mulch gradually release worn fragments into local streams. By the time these microscopic pieces reach the sea, tracing them back to a single polluter is virtually impossible.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains the diverse inland origins and drainage routes through which microplastics travel into oceans.",
+        "answer_evidence_quote": "the majority of marine microplastics begin their journey far inland ... rainwater washes the particles into storm drains and rivers.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about 'beaches littered with discarded packaging' to bait Heading 7 (coastal monitoring), before pivoting to inland pathways."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Once suspended in seawater, microplastics quickly enter the base of marine ecosystems. Microscopic zooplankton and filter-feeding mussels cannot distinguish synthetic particles from nutritious algae, causing indigestible plastic to accumulate inside their stomachs. As smaller organisms are eaten by anchovies, seabirds, and larger predatory fish, the fragments move steadily upward through marine food webs. Worse still, plastic surfaces absorb industrial chemicals already dissolved in the ocean, turning each tiny speck into a carrier of toxins that can impair growth, reproduction, and survival across multiple marine species.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Details how microplastics are ingested by marine life, climb the food web, and deliver toxic chemicals to sea creatures.",
+        "answer_evidence_quote": "the fragments move steadily upward through marine food webs ... impair growth, reproduction, and survival across multiple marine species.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 3 (human seafood risks); candidates must notice this paragraph stays strictly within marine ecosystems rather than human health."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Inevitably, the presence of microplastics inside commercial fish and shellfish has raised urgent questions about human health. Laboratory studies confirm that people who regularly eat whole bivalves such as oysters or clams ingest measurable quantities of synthetic fibres each year. Yet epidemiologists caution against jumping to alarmist conclusions. Most particles consumed in seafood appear to pass through the digestive tract, and long-term clinical evidence linking dietary microplastics to specific human illnesses remains incomplete. Researchers therefore call for standardized testing methods before issuing sweeping dietary warnings.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Examines what is currently known and still unproven about health risks to people who eat seafood.",
+        "answer_evidence_quote": "long-term clinical evidence linking dietary microplastics to specific human illnesses remains incomplete.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 2 by shifting agency and focus specifically to human consumption and unresolved clinical risk."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "At first glance, deploying giant floating barriers and autonomous skimmer boats to sweep plastic from ocean gyres sounds like an inspiring engineering triumph. In practice, however, marine biologists point out severe physical limitations to open-sea extraction. By the time plastics drift into mid-ocean currents, ultraviolet sunlight has already shattered them into trillions of fragments distributed across vast depths. Nets fine enough to capture microscopic fibres would inevitably trap vital plankton and larval fish alongside the debris, meaning offshore cleanup vessels can only remove a tiny fraction of larger surface waste.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Explains why mechanical cleanup ships in the open ocean cannot effectively solve microplastic pollution.",
+        "answer_evidence_quote": "marine biologists point out severe physical limitations to open-sea extraction ... can only remove a tiny fraction of larger surface waste.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens positively with 'inspiring engineering triumph' before pivoting via 'In practice, however' to fundamental ecological and technical limits."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Because recovering microscopic debris from deep water is so impractical, environmental engineers increasingly concentrate on redesigning products before particles ever form. Appliance manufacturers in several countries are now fitting washing machines with built-in microfibre traps that capture loose threads during every spin cycle before rinse water leaves the home. In the textile sector, researchers are experimenting with tightly woven natural yarns and biodegradable coatings that shed far less during routine laundering. Parallel efforts in packaging replace brittle single-use films with seaweed-based wraps that dissolve harmlessly if they escape waste collection.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Describes upstream engineering and material innovations designed to stop microplastics at their consumer source.",
+        "answer_evidence_quote": "environmental engineers increasingly concentrate on redesigning products before particles ever form.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions washing machines and seaweed wraps as examples, but the global idea is upstream product and material redesign."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While voluntary corporate pledges generate favourable publicity, conservation lawyers argue that binding international rules are essential to curb ocean plastic on a global scale. Negotiators working through the United Nations have spent recent years drafting a legally enforceable treaty to cap virgin plastic production and ban hazardous chemical additives. Even so, turning diplomatic text into real-world compliance proves extraordinarily difficult. Nations with major petrochemical industries often resist strict production limits, and developing coastal states frequently lack the funding required to inspect ports and upgrade recycling infrastructure.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Discusses efforts to create binding global treaties on plastic alongside the economic and enforcement barriers they face.",
+        "answer_evidence_quote": "turning diplomatic text into real-world compliance proves extraordinarily difficult.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'While voluntary corporate pledges...', tempting readers toward industry solutions, before centering on global treaties and enforcement obstacles."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Alongside international diplomacy, grassroots coastal networks are providing scientists with vital data that professional research ships could never collect alone. Every weekend, trained volunteers from fishing towns and university clubs walk measured stretches of shoreline, sifting dry sand through fine metal sieves and logging particle counts into open-access databases. These citizen records help local councils identify nearby drainage pipes and industrial yards that leak plastic pellets after heavy storms. Just as importantly, handling the tiny fragments firsthand turns abstract environmental statistics into tangible local motivation for cleaner everyday habits.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Highlights how local volunteer groups gather shoreline microplastic data that supports municipal action and public engagement.",
+        "answer_evidence_quote": "trained volunteers ... walk measured stretches of shoreline, sifting sand ... and logging particle counts into open-access databases.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'international diplomacy' in the opening transition as surface bait for Heading 6, while the paragraph itself is entirely about community coastal monitoring."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Hidden pathways from land to sea"
+      },
+      {
+        "heading_id": 2,
+        "text": "Biological harm across marine food webs"
+      },
+      {
+        "heading_id": 3,
+        "text": "Uncertain risks within human seafood chains"
+      },
+      {
+        "heading_id": 4,
+        "text": "The limits of open-ocean cleanup vessels"
+      },
+      {
+        "heading_id": 5,
+        "text": "Preventing microplastic shedding through product redesign"
+      },
+      {
+        "heading_id": 6,
+        "text": "Global treaty ambitions and enforcement obstacles"
+      },
+      {
+        "heading_id": 7,
+        "text": "Community science along local shorelines"
+      },
+      {
+        "heading_id": 8,
+        "text": "Achieving a plastic-free global economy soon"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Heading 8 borrows the article's core theme of reducing plastic pollution and global action, but no paragraph claims that a completely plastic-free global economy is achievable in the near future; in fact, Paragraphs 5 and 6 emphasize gradual redesigns and serious political barriers."
+  }
+}
