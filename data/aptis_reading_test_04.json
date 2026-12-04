@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "test_number": 4,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Shopping for a cousin's wedding",
+    "instruction": "Choose the word that fits in the gap. The first one (0) is done for you.",
+    "text_with_gaps": "Hi Clara,\n\nAre you free this Saturday afternoon? My cousin is getting (0) married next month, and I still have nothing to wear to the ceremony. I want to go to the shopping (1) _____ in town to look for a smart blue dress and some comfortable shoes. I would really love your (2) _____ because you always choose great clothes! We can meet at the bus (3) _____ outside the library at two o'clock. After we finish shopping, we can (4) _____ for a coffee and cake at that little café you like. Please (5) _____ me back tonight!\n\nLove,\nNadia",
+    "example_gap_0": {
+      "options": {
+        "A": "married",
+        "B": "hungry",
+        "C": "sleepy"
+      },
+      "correct_option": "A",
+      "correct_word": "married"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "Compound noun collocation (shopping centre)",
+        "options": {
+          "A": "centre",
+          "B": "ticket",
+          "C": "garden"
+        },
+        "correct_option": "A",
+        "answer_evidence": "go to the shopping centre in town",
+        "distractor_notes": "All three are singular nouns; only 'centre' forms the standard compound 'shopping centre'."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "noun",
+        "test_focus": "High-frequency uncountable noun (advice)",
+        "options": {
+          "A": "weather",
+          "B": "advice",
+          "C": "luggage"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I would really love your advice because you always choose great clothes",
+        "distractor_notes": "All three are uncountable nouns; only 'advice' fits asking a friend for help choosing clothes."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "Compound noun collocation (bus stop)",
+        "options": {
+          "A": "wall",
+          "B": "desk",
+          "C": "stop"
+        },
+        "correct_option": "C",
+        "answer_evidence": "meet at the bus stop outside the library",
+        "distractor_notes": "All three are short concrete nouns; 'bus stop' is the exact collocation for a public bus pickup point."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "verb",
+        "test_focus": "Intransitive verb + for (stop for a coffee)",
+        "options": {
+          "A": "stop",
+          "B": "watch",
+          "C": "carry"
+        },
+        "correct_option": "A",
+        "answer_evidence": "we can stop for a coffee and cake",
+        "distractor_notes": "'watch' and 'carry' are transitive and do not pair with 'for a coffee' to mean taking a short break at a café."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb",
+        "test_focus": "Phrasal verb for replying (text me back)",
+        "options": {
+          "A": "cook",
+          "B": "swim",
+          "C": "text"
+        },
+        "correct_option": "C",
+        "answer_evidence": "Please text me back tonight",
+        "distractor_notes": "All three are base-form verbs; only 'text' forms the idiomatic phrasal verb 'text someone back'."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "biography",
+      "topic": "The first American woman in space",
+      "instruction": "The sentences below are from a short biography of an astronaut. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Sally Ride was a brilliant physicist who dreamed of exploring space long before women could join NASA.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "After returning safely to Earth, she left NASA to teach physics and inspire young girls to study science."
+        },
+        {
+          "label": "B",
+          "text": "Her big opportunity finally arrived in 1977, when she noticed a newspaper advert inviting female scientists to apply."
+        },
+        {
+          "label": "C",
+          "text": "During that historic six-day flight, she operated the shuttle's robotic arm to deploy two communications satellites."
+        },
+        {
+          "label": "D",
+          "text": "Out of more than eight thousand applicants, she was chosen to begin a tough training programme in Houston."
+        },
+        {
+          "label": "E",
+          "text": "Five years after starting that training, she launched aboard the space shuttle Challenger in June 1983."
+        }
+      ],
+      "correct_order": ["B", "D", "E", "C", "A"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Her big opportunity finally arrived in 1977, when ... inviting female scientists to apply' directly resolves 'long before women could join NASA' in Sentence 0."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Out of more than eight thousand applicants, she was chosen' follows directly from 'inviting female scientists to apply' in B and introduces 'a tough training programme'."
+        },
+        {
+          "transition": "D -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Five years after starting that training' refers directly back to 'a tough training programme' in D and introduces her June 1983 shuttle launch."
+        },
+        {
+          "transition": "E -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'During that historic six-day flight' refers directly back to launching 'aboard the space shuttle Challenger' in E."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'After returning safely to Earth' follows her tasks during the six-day flight in C and concludes her post-NASA career."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "event_planning",
+      "topic": "Organizing a college welcoming day",
+      "instruction": "The sentences below are from a student committee's plan for a campus event. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Every September, our student union organizes a welcoming day to help first-year students settle into college life.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once those stalls are booked, volunteers print colourful campus maps showing where each club will sit."
+        },
+        {
+          "label": "B",
+          "text": "To wrap up the afternoon, everyone gathers on the lawn for live acoustic music and free ice cream."
+        },
+        {
+          "label": "C",
+          "text": "On the morning of the event, helpers hand these maps to new arrivals right outside the main gates."
+        },
+        {
+          "label": "D",
+          "text": "Preparations begin in August, when committee members invite sports teams and hobby clubs to reserve information stalls."
+        },
+        {
+          "label": "E",
+          "text": "Following the maps, freshers spend two hours visiting booths, signing up for societies, and meeting older students."
+        }
+      ],
+      "correct_order": ["D", "A", "C", "E", "B"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Preparations begin in August' initiates the planning timeline ahead of the September event introduced in Sentence 0."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Once those stalls are booked' refers directly back to 'reserve information stalls' in D and introduces 'colourful campus maps'."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'hand these maps to new arrivals' refers directly back to 'print colourful campus maps' in A and shifts to 'the morning of the event'."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Following the maps, freshers spend two hours visiting booths' continues directly from handing maps to new arrivals in C."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'To wrap up the afternoon' closes the day's schedule after the two-hour booth session in E."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Volunteering (local vs. abroad)",
+    "instruction": "Four people share their opinions about volunteering locally and abroad. Read the texts and then decide who expresses each opinion below.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Prefers long-term local volunteering because consistent weekly support builds real trust and avoids wasted travel expenses.",
+        "text": "Two years ago, I started tutoring primary-school readers at my neighbourhood community centre every Tuesday evening. It may sound less glamorous than flying across the globe, yet showing up consistently week after week allows you to watch a shy child genuinely gain confidence. Besides, the airfare people spend on a two-week overseas placement could easily fund a local food bank for months. Real community change rarely happens during a brief holiday; it grows slowly through reliable local commitment."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Believes well-managed overseas volunteering builds invaluable cross-cultural understanding and personal independence.",
+        "text": "Spending six months assisting a marine conservation team in Costa Rica completely reshaped how I view the world. Living with a host family forced me to practise Spanish daily, adapt to unfamiliar routines, and listen carefully before offering suggestions. Of course, short tourist-style trips can be unhelpful if volunteers lack training. However, when international programmes partner genuinely with local scientists and last several months, the cultural exchange benefits both the host community and the visitor enormously."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Skeptical of commercial 'voluntourism' schemes that prioritize foreign visitors' photos over local jobs and real needs.",
+        "text": "I have grown very cynical about travel agencies charging students thousands of pounds to build classrooms abroad for ten days. In many cases, unqualified teenagers do clumsy construction work that local builders later have to pull down and redo at night—while taking paid jobs away from skilled residents. Most of those glossy brochures are really selling feel-good photographs for social media rather than sustainable aid. If you truly want to help overseas, donating directly to reputable local charities is far wiser."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Thinks remote and skill-based volunteering—whether local or international—is the most practical option for busy professionals.",
+        "text": "Between a full-time job and caring for elderly parents, I simply cannot take three months off to travel abroad or commit to fixed evening shifts. Fortunately, I discovered that charities everywhere desperately need specialist skills like website design, accounting, and legal translation. Now I donate four flexible hours a week online to a wildlife rescue group in another country. Volunteering does not have to mean digging ditches or boarding a plane; matching your professional expertise to a real need makes the biggest impact."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who argues that untrained foreign visitors can unintentionally reduce paid employment for residents?",
+        "correct_person": "C",
+        "answer_evidence_quote": "unqualified teenagers do clumsy construction work that local builders later have to pull down and redo at night—while taking paid jobs away from skilled residents.",
+        "paraphrase_mapping": "'untrained foreign visitors' = 'unqualified teenagers'; 'reduce paid employment for residents' = 'taking paid jobs away from skilled residents'.",
+        "distractor_trap_notes": "Person B mentions 'if volunteers lack training' (training keyword trap), but B does not mention taking paid jobs from residents."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who values regular, ongoing involvement in their own area because it allows lasting relationships to develop?",
+        "correct_person": "A",
+        "answer_evidence_quote": "showing up consistently week after week allows you to watch a shy child genuinely gain confidence... grows slowly through reliable local commitment.",
+        "paraphrase_mapping": "'regular, ongoing involvement' = 'showing up consistently week after week / reliable local commitment'; 'own area' = 'neighbourhood community centre'.",
+        "distractor_trap_notes": "Person D mentions 'four flexible hours a week' (weekly trap), but D volunteers online for an organization in another country rather than locally."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who suggests that contributing workplace talents remotely suits people with demanding daily schedules?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Between a full-time job and caring for elderly parents... donate four flexible hours a week online... matching your professional expertise to a real need",
+        "paraphrase_mapping": "'workplace talents remotely' = 'specialist skills ... online / professional expertise'; 'demanding daily schedules' = 'full-time job and caring for elderly parents'.",
+        "distractor_trap_notes": "Person A mentions 'every Tuesday evening' (schedule trap), but A works in person at a local centre rather than remotely."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who feels that money spent on international flights would do more good if used to support nearby causes?",
+        "correct_person": "A",
+        "answer_evidence_quote": "the airfare people spend on a two-week overseas placement could easily fund a local food bank for months.",
+        "paraphrase_mapping": "'money spent on international flights' = 'airfare people spend on a two-week overseas placement'; 'support nearby causes' = 'fund a local food bank'.",
+        "distractor_trap_notes": "Person C mentions 'charging students thousands of pounds' and 'donating directly to reputable local charities' (money trap), but C talks about donating to overseas charities rather than comparing airfare to a local food bank."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who believes extended placements abroad can be mutually rewarding when guided by local experts?",
+        "correct_person": "B",
+        "answer_evidence_quote": "when international programmes partner genuinely with local scientists and last several months, the cultural exchange benefits both the host community and the visitor enormously.",
+        "paraphrase_mapping": "'extended placements abroad' = 'international programmes ... last several months'; 'mutually rewarding' = 'benefits both the host community and the visitor'; 'guided by local experts' = 'partner genuinely with local scientists'.",
+        "distractor_trap_notes": "Person C mentions 'skilled residents' (local experts trap), but C is criticizing short commercial trips rather than praising extended partnerships."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who criticizes overseas packages for focusing more on attractive personal images than genuine long-term help?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Most of those glossy brochures are really selling feel-good photographs for social media rather than sustainable aid.",
+        "paraphrase_mapping": "'attractive personal images' = 'feel-good photographs for social media'; 'genuine long-term help' = 'sustainable aid'.",
+        "distractor_trap_notes": "Person A says local tutoring 'may sound less glamorous' (glamour trap), without mentioning social media photographs or commercial brochures."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who explains that staying with residents abroad helped them improve a foreign language and become more open-minded?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Living with a host family forced me to practise Spanish daily, adapt to unfamiliar routines, and listen carefully before offering suggestions.",
+        "paraphrase_mapping": "'staying with residents abroad' = 'Living with a host family'; 'improve a foreign language' = 'practise Spanish daily'; 'become more open-minded' = 'adapt to unfamiliar routines, and listen carefully'.",
+        "distractor_trap_notes": "Person D mentions 'legal translation' (language trap), but D works remotely from home rather than staying with a host family abroad."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Wellness trends and holistic health",
+    "article_title": "Beyond the Pill: Making Sense of the Modern Wellness Boom",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use. Paragraph 0 is an introduction and does not need a heading.",
+    "intro_paragraph_0": "From ice baths and mindfulness apps to wearable sleep rings and herbal tonics, the global wellness economy has grown into a multi-trillion-dollar force shaping daily habits. Millions of people now look beyond hospital clinics for ways to prevent illness, manage stress, and feel more energized. Yet as ancient traditions blend with Silicon Valley gadgets and influencer marketing, separating genuinely helpful holistic practices from expensive hype has never been more important.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "The idea of treating the whole person rather than isolated symptoms is far older than modern spa retreats. Traditional systems from Ayurveda in India to classical Chinese medicine long emphasized balance between diet, rest, emotional calm, and environment. In recent decades, dissatisfaction with rushed ten-minute medical appointments and rising rates of chronic stress have pushed Western consumers back toward these broader frameworks. People increasingly want healthcare that does not wait until disease strikes, preferring proactive daily routines that nurture both physical vitality and mental resilience together.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Explains the historical roots of holistic health and why modern dissatisfaction with rushed clinical care fuelled its revival.",
+        "answer_evidence_quote": "The idea of treating the whole person rather than isolated symptoms is far older than modern spa retreats... dissatisfaction with rushed ten-minute medical appointments... pushed Western consumers back",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions Ayurveda and Chinese medicine as illustrations of the broader historical roots and modern appeal of holistic care."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "While critics once dismissed mindfulness and breathing exercises as vague New Age fads, rigorous clinical trials have steadily confirmed the value of several core holistic habits. Neuroimaging studies show that regular meditation can lower cortisol levels and modestly reduce chronic anxiety, while supervised yoga programmes consistently improve joint mobility and back pain. Similarly, sleep researchers have demonstrated that simple circadian habits—morning daylight exposure and consistent bedtimes—strengthen immune function as powerfully as many over-the-counter remedies. In these areas, mainstream medicine and holistic wellness now largely agree.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Shows how scientific studies have validated key holistic habits such as meditation, yoga, and regular sleep routines.",
+        "answer_evidence_quote": "rigorous clinical trials have steadily confirmed the value of several core holistic habits... mainstream medicine and holistic wellness now largely agree.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession ('While critics once dismissed mindfulness...') before highlighting scientific evidence supporting core practices; pairs with Heading 7 (unproven commercial products)."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Alongside evidence-backed habits, however, the booming wellness marketplace is flooded with glossy commercial products whose bold promises far outstrip reliable science. Social media feeds aggressively promote detox teas, crystal-infused water bottles, and high-dose supplement stacks using technical-sounding jargon like 'cellular reset' or 'hormone balancing' that rarely matches peer-reviewed clinical data. Because dietary supplements face far looser pre-market safety testing than prescription drugs in many countries, misleading marketing claims often circulate unchecked for years. In the worst cases, vulnerable patients delay proven medical treatment while spending small fortunes on ineffective cures.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Warns against poorly regulated wellness products and social media marketing claims that lack scientific backing.",
+        "answer_evidence_quote": "the wellness marketplace is flooded with glossy products whose promises outstrip reliable science... misleading claims often circulate unchecked",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Directly contrasts with Heading 2 (scientifically supported practices); Paragraph 3 focuses on unproven commercial hype and weak regulation."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Consumer technology has added an entirely new dimension to daily self-care by turning everyday physiology into a continuous stream of personal metrics. Smartwatches and bio-sensing rings now score users every single morning on heart-rate variability, deep-sleep percentages, and overall physical recovery readiness. For many motivated people, seeing concrete daily numbers encourages healthier choices such as cutting late-night caffeine or walking briskly after dinner. Yet sleep psychologists warn of a growing paradox they call 'orthosomnia': obsessing anxiously over imperfect sleep scores can trigger the very bedtime tension that ruins natural rest.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Weighs the motivational benefits of wearable health trackers against the anxiety caused by over-monitoring personal data.",
+        "answer_evidence_quote": "Technology has added an entirely new dimension to self-care... encourages healthier choices... Yet psychologists warn of a paradox they call 'orthosomnia'",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions sleep and anxiety (overlapping with Paragraph 2), but centers specifically on wearable tracking technology and its psychological paradox."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Although luxury wellness brands love to portray self-care as a universal lifestyle choice available to anyone with discipline, their steep price tags tell a very different story. Boutique cold-plunge studios, organic meal subscriptions, and weekend mindfulness retreats remain far out of reach for low-wage workers juggling multiple demanding shifts. Public health sociologists note that framing health purely as an individual consumer project conveniently ignores wider structural forces—such as clean air, safe neighbourhood parks, and affordable fresh groceries—that shape community longevity far more profoundly than expensive supplements ever could.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Critiques the high cost of commercial wellness and its tendency to overlook broader social and economic determinants of health.",
+        "answer_evidence_quote": "its luxury price tags tell a different story... framing health purely as an individual consumer project conveniently ignores wider structural forces",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about 'universal choice' before critiquing affordability and structural inequality."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Recognizing that both conventional hospital clinics and everyday lifestyle habits have blind spots, a growing number of major medical centres are adopting an 'integrative medicine' model. Rather than forcing patients to choose between prescription drugs and holistic care, integrative departments bring specialist physicians, physiotherapists, registered nutritionists, and mental-health counsellors together under one roof. A cancer patient undergoing standard chemotherapy, for example, might also receive evidence-based acupuncture for nausea alongside tailored dietary guidance. This collaborative clinical approach keeps rigorous medical safety at the centre while honouring patients' emotional and daily wellbeing.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Describes how modern hospitals are combining conventional medical treatment with evidence-based holistic support through integrative medicine.",
+        "answer_evidence_quote": "a growing number of hospitals are adopting an 'integrative medicine' model... bring physicians, physiotherapists, nutritionists, and mental-health counsellors under one roof.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Uses chemotherapy and acupuncture as a single example illustrating the broader trend of integrative hospital care."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Ultimately, navigating the modern wellness boom requires less spending and more critical curiosity. Most longevity experts emphasize that the highest-impact foundations of holistic health remain remarkably unglamorous and largely free: brisk daily walking, whole foods, restorative sleep, and supportive friendships. Before adopting any fashionable regimen or pricey gadget, consumers are advised to check whether independent clinical evidence supports the claim and whether the habit genuinely reduces stress rather than adding another chore. True wellness should simplify life, not turn self-improvement into an exhausting full-time job.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Offers practical guidance on focusing on simple, low-cost health foundations and evaluating wellness trends critically.",
+        "answer_evidence_quote": "navigating the modern wellness boom requires less spending and more critical curiosity... the highest-impact foundations of holistic health remain remarkably unglamorous and largely free",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'spending' and 'gadget' briefly, but the central message is practical advice for distinguishing simple essentials from exhausting trends."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Wearable health trackers and the over-monitoring paradox"
+      },
+      {
+        "heading_id": 2,
+        "text": "Holistic habits backed by modern scientific research"
+      },
+      {
+        "heading_id": 3,
+        "text": "Blending clinical treatment with holistic patient care"
+      },
+      {
+        "heading_id": 4,
+        "text": "Ancient origins and modern demand for whole-person care"
+      },
+      {
+        "heading_id": 5,
+        "text": "High costs and overlooked social health factors"
+      },
+      {
+        "heading_id": 6,
+        "text": "Focusing on simple essentials with critical judgement"
+      },
+      {
+        "heading_id": 7,
+        "text": "Unproven commercial products and weak marketing rules"
+      },
+      {
+        "heading_id": 8,
+        "text": "Why governments have banned herbal remedies worldwide"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows theme words ('herbal', 'regulation/rules') from the intro and Paragraph 3, but Paragraph 3 actually says supplements face looser testing rather than a worldwide ban."
+  }
+}

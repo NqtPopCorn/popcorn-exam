@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "test_number": 2,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Weekend trip to the sea",
+    "instruction": "Choose the word that fits in the gap. The first one (0) is done for you.",
+    "text_with_gaps": "Hi Daniel,\n\nI am writing to invite you on a (0) short trip to the coast this Saturday. My sister has a small house near the (1) _____, and she said we can stay there for the weekend. We plan to leave early (2) _____ car so we avoid the heavy traffic. The weather forecast says it will be sunny and warm, so please (3) _____ your sunglasses and a towel. On Saturday evening, we want to eat fresh fish at a (4) _____ restaurant by the harbour. Let me know if you are (5) _____ to come!\n\nCheers,\nLeo",
+    "example_gap_0": {
+      "options": {
+        "A": "short",
+        "B": "heavy",
+        "C": "loud"
+      },
+      "correct_option": "A",
+      "correct_word": "short"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "Contextual location noun (beach)",
+        "options": {
+          "A": "office",
+          "B": "beach",
+          "C": "kitchen"
+        },
+        "correct_option": "B",
+        "answer_evidence": "a small house near the beach",
+        "distractor_notes": "All three are singular countable location nouns; only 'beach' matches a weekend trip to the coast."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "preposition",
+        "test_focus": "Transport preposition (by car)",
+        "options": {
+          "A": "by",
+          "B": "on",
+          "C": "at"
+        },
+        "correct_option": "A",
+        "answer_evidence": "leave early by car",
+        "distractor_notes": "'by' is the standard preposition before bare transport nouns ('by car', 'by train'); 'on' and 'at' are ungrammatical here."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "High-frequency imperative verb (bring)",
+        "options": {
+          "A": "spend",
+          "B": "learn",
+          "C": "bring"
+        },
+        "correct_option": "C",
+        "answer_evidence": "please bring your sunglasses and a towel",
+        "distractor_notes": "All three are base-form verbs; only 'bring' collocates with carrying personal items on a trip."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "adjective",
+        "test_focus": "Everyday descriptive adjective (local)",
+        "options": {
+          "A": "local",
+          "B": "empty",
+          "C": "angry"
+        },
+        "correct_option": "A",
+        "answer_evidence": "eat fresh fish at a local restaurant by the harbour",
+        "distractor_notes": "All three are adjectives; 'local restaurant' is a natural collocation, whereas 'empty' is unappealing and 'angry' does not modify places."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "adjective",
+        "test_focus": "Functional adjective + infinitive (free to come)",
+        "options": {
+          "A": "tall",
+          "B": "free",
+          "C": "fast"
+        },
+        "correct_option": "B",
+        "answer_evidence": "Let me know if you are free to come",
+        "distractor_notes": "All three are short adjectives; only 'free' means available to accept an invitation."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "biography",
+      "topic": "A famous singer's early career",
+      "instruction": "The sentences below are from a short biography of a singer. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Clara Vance grew up in a quiet fishing village where her parents ran a small bakery.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Following that lucky performance, the producer invited her to London to record her first single."
+        },
+        {
+          "label": "B",
+          "text": "Although she loved singing in the local choir, she never imagined turning music into a career."
+        },
+        {
+          "label": "C",
+          "text": "That debut track quickly climbed the national charts and turned the shy baker's daughter into a household name."
+        },
+        {
+          "label": "D",
+          "text": "During the competition, a visiting record producer happened to sit in the back row and admired her voice."
+        },
+        {
+          "label": "E",
+          "text": "Everything changed at age seventeen when her best friend secretly entered her name in a regional talent show."
+        }
+      ],
+      "correct_order": ["B", "E", "D", "A", "C"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'the local choir' connects to the 'quiet fishing village' in Sentence 0 and establishes her modest starting ambition."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Everything changed at age seventeen' pivots directly from 'never imagined turning music into a career' in B, introducing 'a regional talent show'."
+        },
+        {
+          "transition": "E -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'During the competition' refers back to 'a regional talent show' in E and introduces 'a visiting record producer'."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Following that lucky performance, the producer' refers directly back to 'a visiting record producer' in D and introduces 'her first single'."
+        },
+        {
+          "transition": "A -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'That debut track' refers directly back to 'her first single' in A and closes her rise to fame."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "process_guide",
+      "topic": "Preparing to write about a place",
+      "instruction": "The sentences below are from a guide on travel writing. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "Writing a vivid article about a new city requires much more than copying facts from a guidebook.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "When you sit down to draft your piece, weave these sensory details and local quotes into a clear narrative."
+        },
+        {
+          "label": "B",
+          "text": "While walking through those side streets, jot down small sensory details such as café smells, street music, and architectural colours."
+        },
+        {
+          "label": "C",
+          "text": "Before you even open your laptop, spend a full morning wandering away from the main tourist squares."
+        },
+        {
+          "label": "D",
+          "text": "Finally, read your completed draft aloud to cut any repetitive phrases before sending it to your editor."
+        },
+        {
+          "label": "E",
+          "text": "In addition to your own notes, try chatting briefly with a shopkeeper or bus driver to gather authentic local quotes."
+        }
+      ],
+      "correct_order": ["C", "B", "E", "A", "D"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before you even open your laptop' initiates the preparation stage right after the topic introduction in Sentence 0."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'While walking through those side streets' refers back to 'wandering away from the main tourist squares' in C and introduces 'sensory details'."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "logical_connector",
+          "explanation": "'In addition to your own notes' builds directly on 'jot down small sensory details' in B and adds 'authentic local quotes'."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'weave these sensory details and local quotes' combines the two gathered elements from B and E into the drafting stage."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Finally, read your completed draft aloud' follows 'draft your piece' in A and concludes the writing process."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Music festivals",
+    "instruction": "Four people share their opinions about music festivals. Read the texts and then decide who expresses each opinion below.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Enthusiastic about discovering little-known artists on smaller stages rather than watching famous headliners.",
+        "text": "Everyone rushes toward the main stage to film international superstars on their phones, yet I think that completely misses the magic of a festival. My favourite moments always happen in the tiny afternoon tents where unsigned bands play to fifty curious listeners. You can stand metres from the musicians, chat with them afterwards, and stumble across genres you would never search for online. Even if the weather turns muddy, walking away with three brilliant new albums in my playlist makes every trip unforgettable."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Frustrated by rising ticket costs, overcrowded campsites, and poor basic facilities at modern festivals.",
+        "text": "I used to attend at least two major festivals every summer, but lately the experience feels like a badly managed theme park. Ticket prices have doubled in five years, yet organizers still fail to provide clean toilets, decent drinking water stations, or enough space between tents. Last August, I waited forty minutes just to buy a lukewarm burger and missed half a set. Unless promoters invest more of their profits back into basic visitor comfort, I would rather watch concerts from my sofa."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Values the sense of shared community and temporary escape from daily routines that multi-day festivals create.",
+        "text": "For me, the lineup is actually secondary to the atmosphere of living in a temporary village for three days. When thousands of strangers camp in the same field, normal social barriers melt away remarkably fast. People lend spare tent pegs, share snacks, and sing along together in the pouring rain without worrying about work emails or bills. Of course, sleeping on a thin mat leaves me exhausted by Monday morning, yet that brief feeling of collective kindness keeps me returning every year."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Concerned about the environmental footprint of large outdoor festivals and supports stricter green rules.",
+        "text": "Large outdoor music festivals bring welcome income to rural towns, which I genuinely appreciate. However, seeing fields buried under thousands of abandoned plastic tents and disposable cups on Monday morning is deeply depressing. A few progressive organizers have already banned single-use plastics and introduced refundable cup deposits, proving that cleaner events are completely achievable. Until the wider industry treats waste reduction and public shuttle buses as mandatory rather than optional extras, these gatherings will remain hard to justify."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels that spending a lot more money has not resulted in better practical arrangements for attendees?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Ticket prices have doubled in five years, yet organizers still fail to provide clean toilets, decent drinking water stations, or enough space between tents.",
+        "paraphrase_mapping": "'spending a lot more money' = 'Ticket prices have doubled'; 'better practical arrangements' = 'clean toilets, decent drinking water stations, or enough space'.",
+        "distractor_trap_notes": "Person D mentions 'welcome income to rural towns' (money keyword trap), but D is praising economic benefits rather than complaining about ticket value."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who prefers intimate performances by unfamiliar acts over watching famous headliners?",
+        "correct_person": "A",
+        "answer_evidence_quote": "My favourite moments always happen in the tiny afternoon tents where unsigned bands play to fifty curious listeners.",
+        "paraphrase_mapping": "'intimate performances' = 'tiny afternoon tents ... fifty curious listeners'; 'unfamiliar acts' = 'unsigned bands'; 'famous headliners' = 'international superstars'.",
+        "distractor_trap_notes": "Person C mentions 'the lineup is actually secondary', a trap for not caring about headliners, but C focuses on community rather than discovering unsigned bands."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who believes that festivals could easily become more eco-friendly if existing best practices were required everywhere?",
+        "correct_person": "D",
+        "answer_evidence_quote": "A few progressive organizers have already banned single-use plastics and introduced refundable cup deposits, proving that cleaner events are completely achievable. Until the wider industry treats waste reduction ... as mandatory",
+        "paraphrase_mapping": "'easily become more eco-friendly' = 'cleaner events are completely achievable'; 'required everywhere' = 'wider industry treats ... as mandatory'.",
+        "distractor_trap_notes": "Person B mentions 'organizers still fail' (organizer criticism trap), but B is criticizing visitor comfort rather than environmental standards."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who is willing to tolerate physical discomfort in exchange for a rare sense of togetherness?",
+        "correct_person": "C",
+        "answer_evidence_quote": "sleeping on a thin mat leaves me exhausted by Monday morning, yet that brief feeling of collective kindness keeps me returning every year.",
+        "paraphrase_mapping": "'tolerate physical discomfort' = 'sleeping on a thin mat leaves me exhausted ... keeps me returning'; 'rare sense of togetherness' = 'brief feeling of collective kindness'.",
+        "distractor_trap_notes": "Person B complains about 'basic visitor comfort' (comfort keyword trap), but B refuses to tolerate it and prefers staying home."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who acknowledges that big music events provide financial advantages to surrounding countryside communities?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Large outdoor music festivals bring welcome income to rural towns, which I genuinely appreciate.",
+        "paraphrase_mapping": "'financial advantages' = 'welcome income'; 'surrounding countryside communities' = 'rural towns'.",
+        "distractor_trap_notes": "Person B mentions 'promoters invest more of their profits' (financial trap), but refers to corporate profits rather than rural town income."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who enjoys the chance to broaden their musical taste in ways that algorithms rarely provide?",
+        "correct_person": "A",
+        "answer_evidence_quote": "stumble across genres you would never search for online... walking away with three brilliant new albums in my playlist",
+        "paraphrase_mapping": "'broaden their musical taste' = 'stumble across genres ... new albums in my playlist'; 'ways that algorithms rarely provide' = 'never search for online'.",
+        "distractor_trap_notes": "Person B mentions watching concerts 'from my sofa', a home-media trap, without mentioning discovering new genres."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who points out that bad weather does not spoil the friendly spirit among festivalgoers?",
+        "correct_person": "C",
+        "answer_evidence_quote": "People lend spare tent pegs, share snacks, and sing along together in the pouring rain",
+        "paraphrase_mapping": "'bad weather' = 'pouring rain'; 'friendly spirit among festivalgoers' = 'lend spare tent pegs, share snacks, and sing along together'.",
+        "distractor_trap_notes": "Person A also mentions 'if the weather turns muddy' (weather keyword trap), but A ties enjoyment to discovering new music rather than friendly spirit among strangers."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Mountains and modern climbing",
+    "article_title": "Above the Clouds: How Modern Mountaineering Has Changed",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use. Paragraph 0 is an introduction and does not need a heading.",
+    "intro_paragraph_0": "High mountain peaks have captivated human imagination for centuries, inspiring myths, scientific expeditions, and feats of extraordinary physical endurance. Yet the world of high-altitude mountaineering today looks almost unrecognizable compared with the era of canvas tents and hemp ropes. Advances in forecasting, lightweight gear, and commercial logistics have transformed remote summits into accessible—and increasingly contested—destinations for thousands of climbers each year.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Before the mid-eighteenth century, European travellers rarely viewed alpine summits as places of beauty or recreation. Jagged peaks were widely regarded as barren wastelands inhabited by storms, avalanches, and mythical dangers to be crossed as swiftly as possible. That attitude shifted dramatically during the Enlightenment, when naturalists began ascending glaciers to measure air pressure, map rock formations, and collect rare alpine plants. Soon, Romantic poets celebrated mountain landscapes as symbols of spiritual awe. Within a century, curiosity and scientific inquiry had turned feared obstacles into prized targets for exploration.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Traces how human attitudes toward mountains shifted from fear and avoidance to scientific curiosity and romantic admiration.",
+        "answer_evidence_quote": "Jagged peaks were widely regarded as barren wastelands... Within a century, curiosity and scientific inquiry had turned feared obstacles into prized targets",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions naturalists and Romantic poets as illustrations of the broader historical shift in perception."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Anyone comparing archival photographs from the 1950s with modern expedition gear immediately notices a revolution in materials. Heavy woollen coats, nailed leather boots, and cumbersome oxygen cylinders have been replaced by featherweight down suits, titanium crampons, and satellite weather trackers accurate to the hour. These breakthroughs have dramatically reduced frostbite and prevented countless climbers from being trapped by sudden blizzards. Still, veteran guides caution that superior technology can create a dangerous illusion of invincibility, encouraging less experienced visitors to attempt routes well beyond their genuine technical skill.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Examines how advanced climbing equipment and forecasting have improved safety while potentially encouraging overconfidence.",
+        "answer_evidence_quote": "modern expedition gear immediately notices a revolution in materials... dramatically reduced frostbite... Still, veteran guides caution that superior technology can create a dangerous illusion",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Balances both benefits and risks of modern equipment; contrasts with Heading 6 (commercial guiding industry)."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "While improved equipment lowered physical barriers, the rise of commercial guiding companies reshaped who could reach the highest peaks. Beginning in the 1990s, specialized agencies started selling all-inclusive expedition packages complete with fixed ropes, pre-stocked high camps, and experienced local support teams. Suddenly, ambitious amateurs with substantial budgets could attempt eight-thousand-metre summits once reserved for elite professionals. On peak weather days, however, this surge in guided groups has produced notorious bottlenecks along narrow ridges, forcing climbers to queue in freezing air where every wasted minute drains vital oxygen reserves.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Describes how commercial expedition agencies opened extreme peaks to paying amateurs, resulting in dangerous summit overcrowding.",
+        "answer_evidence_quote": "the rise of commercial guiding companies reshaped who could reach the highest peaks... produced notorious bottlenecks along narrow ridges",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession referring back to equipment ('While improved equipment...') before focusing on commercial guiding and overcrowding."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Behind every publicized summit photograph stands an extensive network of indigenous mountain workers whose contribution rarely receives equal recognition. In the Himalaya, Sherpa and Balti high-altitude guides carry heavy loads through treacherous icefalls, fix kilometres of safety lines, and conduct daring rescues when clients falter. Although expedition wages provide vital income for remote valley communities, local workers shoulder a disproportionate share of fatal accidents. In recent years, climbing associations have pressed international operators to guarantee fair insurance policies, transparent pay scales, and proper credit for the professionals making ascents possible.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Focuses on the essential work, disproportionate risks, and push for fairer treatment of local high-altitude guides.",
+        "answer_evidence_quote": "indigenous mountain workers whose contribution rarely receives equal recognition... local workers shoulder a disproportionate share of fatal accidents.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Shares commercial-expedition context with Heading 6, but centers specifically on local guides' labour and safety rather than paying tourists."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Although mountaineers often speak passionately about wilderness preservation, heavy foot traffic has left an unmistakable mark on fragile alpine ecosystems. Freezing temperatures slow decomposition dramatically, meaning discarded food wrappers, empty gas canisters, and broken tents can remain preserved on snowfields for decades. Melting permafrost has also exposed decades-old human waste, threatening downstream drinking water supplies used by nearby villages. In response, national park authorities now enforce refundable rubbish deposits, weigh every team's gear on departure and return, and organize annual clean-up campaigns to haul tonnes of debris off the slopes.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Explains the severe pollution and waste challenges caused by climbing traffic and the clean-up measures introduced to combat them.",
+        "answer_evidence_quote": "heavy foot traffic has left an unmistakable mark on fragile alpine ecosystems... organize annual clean-up campaigns to haul tonnes of debris off the slopes.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession ('Although mountaineers often speak passionately about wilderness preservation') before detailing waste accumulation and clean-up rules."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Even the most conscientious climbers cannot ignore a broader environmental force reshaping the world's great mountain ranges: rapid climate warming. Across the Alps, Andes, and Himalaya, retreating glaciers are steadily destabilizing rock faces that were previously glued together by permanent ice. Classic summer routes once considered straightforward have grown unpredictably hazardous due to frequent rockfalls and widening crevasses. Guidebooks published only ten years ago are already outdated, forcing local mountain offices to close historic huts during summer heatwaves and shift climbing seasons earlier into the cooler spring.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Details how rising global temperatures and melting glaciers are making traditional mountain routes more unstable and dangerous.",
+        "answer_evidence_quote": "rapid climate warming... retreating glaciers are destabilizing rock faces... Classic summer routes once considered straightforward have grown unpredictably hazardous",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'Melting permafrost' in Paragraph 5 as bait, but Paragraph 6 is wholly dedicated to climate-driven geological instability on climbing routes."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Confronted with crowded trails and unstable peaks, a growing movement within mountaineering is redefining what counts as a worthwhile climb. Rather than chasing famous trophy summits at any cost, many seasoned climbers now advocate 'alpine style' ascents—small, self-sufficient teams travelling light on lesser-known peaks without fixed ropes or bottled oxygen. Meanwhile, governments are experimenting with strict permit quotas and mandatory proficiency tests to ensure climbers possess basic rescue skills before setting foot on major glaciers. Whether through personal restraint or tougher regulation, the future of climbing depends on valuing stewardship above conquest.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Explores new philosophies of minimalist climbing and stricter entry regulations aimed at a more sustainable future for the sport.",
+        "answer_evidence_quote": "a growing movement within mountaineering is redefining what counts as a worthwhile climb... the future of climbing depends on valuing stewardship above conquest.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Unites minimalist 'alpine style' ethos and permit quotas under a forward-looking shift toward responsible mountaineering."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Risks and rights of local mountain workers"
+      },
+      {
+        "heading_id": 2,
+        "text": "Modern gear benefits and hidden overconfidence"
+      },
+      {
+        "heading_id": 3,
+        "text": "How warming temperatures destabilize classic routes"
+      },
+      {
+        "heading_id": 4,
+        "text": "Changing historical attitudes toward high peaks"
+      },
+      {
+        "heading_id": 5,
+        "text": "Redefining climbing through restraint and regulation"
+      },
+      {
+        "heading_id": 6,
+        "text": "Commercial expeditions and crowded summit ridges"
+      },
+      {
+        "heading_id": 7,
+        "text": "Tackling accumulating waste in fragile ecosystems"
+      },
+      {
+        "heading_id": 8,
+        "text": "Why indoor climbing gyms replaced mountain expeditions"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Uses plausible climbing vocabulary ('climbing', 'mountain expeditions'), but indoor gyms are never discussed anywhere in the article."
+  }
+}

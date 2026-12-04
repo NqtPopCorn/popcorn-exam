@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 15,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "note",
+    "topic": "Preparing for a summer camp",
+    "instruction": "Choose one word (A, B or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Ben,\n\nI am so excited that we are going (0) to mountain summer camp together next Monday! I checked the weather forecast this morning, and the nights will be quite (1) _____, so remember to pack a warm sweater. You should also bring a strong pair of (2) _____ because we are planning to hike through the forest every morning. Do not worry about bringing a tent, as the camp leaders will (3) _____ one for each group. The coach leaves the main station at eight o'clock (4) _____, so please arrive fifteen minutes early. Call me tonight if you (5) _____ anything from the shop.\n\nBest,\nNoah",
+    "example_gap_0": {
+      "options": {
+        "A": "to",
+        "B": "in",
+        "C": "by"
+      },
+      "correct_option": "A",
+      "correct_word": "to"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "Contextual weather adjective",
+        "options": {
+          "A": "bright",
+          "B": "heavy",
+          "C": "cold"
+        },
+        "correct_option": "C",
+        "answer_evidence": "the nights will be quite cold, so remember to pack a warm sweater",
+        "distractor_notes": "'bright' and 'heavy' do not explain why someone needs to pack a warm sweater at night."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "noun (plural)",
+        "test_focus": "Everyday hiking gear noun",
+        "options": {
+          "A": "boots",
+          "B": "gloves",
+          "C": "glasses"
+        },
+        "correct_option": "A",
+        "answer_evidence": "bring a strong pair of boots because we are planning to hike through the forest",
+        "distractor_notes": "'gloves' and 'glasses' are worn on hands/eyes and are not described as a 'strong pair' for hiking."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb (base form)",
+        "test_focus": "High-frequency service verb",
+        "options": {
+          "A": "borrow",
+          "B": "provide",
+          "C": "spend"
+        },
+        "correct_option": "B",
+        "answer_evidence": "the camp leaders will provide one for each group",
+        "distractor_notes": "'borrow' means taking temporarily from someone else, and 'spend' collocates with money or time, not tents."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "adverb",
+        "test_focus": "Punctuality collocation (eight o'clock sharp)",
+        "options": {
+          "A": "sharp",
+          "B": "quick",
+          "C": "loud"
+        },
+        "correct_option": "A",
+        "answer_evidence": "leaves the main station at eight o'clock sharp, so please arrive fifteen minutes early",
+        "distractor_notes": "'sharp' collocates with exact clock times to mean punctually; 'quick' and 'loud' cannot modify 'eight o'clock'."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb (base form)",
+        "test_focus": "Everyday verb (need)",
+        "options": {
+          "A": "feel",
+          "B": "hope",
+          "C": "need"
+        },
+        "correct_option": "C",
+        "answer_evidence": "Call me tonight if you need anything from the shop.",
+        "distractor_notes": "'feel' and 'hope' cannot take 'anything from the shop' as a direct object in this context."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "narrative",
+      "topic": "A rescue dog's training journey",
+      "instruction": "The sentences below are from a story about a rescue dog. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "When Elena adopted a nervous young terrier named Milo from an animal shelter, he refused to leave his blanket.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "After two weeks of that gentle routine, Milo finally took a biscuit directly from her hand."
+        },
+        {
+          "label": "B",
+          "text": "Today, he walks calmly beside her through busy parks and greets neighbours with a wagging tail."
+        },
+        {
+          "label": "C",
+          "text": "Rather than forcing him outside immediately, Elena sat quietly on the floor beside him every evening and read aloud."
+        },
+        {
+          "label": "D",
+          "text": "Encouraged by this small breakthrough, she enrolled him in a beginner obedience class with an experienced trainer."
+        },
+        {
+          "label": "E",
+          "text": "During those weekly lessons, Milo learned simple commands and gradually stopped barking at passing bicycles."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Rather than forcing him outside immediately' directly responds to Milo refusing to leave his blanket in Sentence 0."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that gentle routine' refers back to Elena sitting quietly on the floor reading aloud every evening in C."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'this small breakthrough' directly refers to Milo finally taking a biscuit from her hand in A."
+        },
+        {
+          "transition": "D -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'During those weekly lessons' refers directly back to the beginner obedience class introduced in D."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today' concludes the chronological progression from his training lessons (E) to his calm present-day behaviour."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "historical_sequence",
+      "topic": "How weather forecasting improved",
+      "instruction": "The sentences below are from a short text about the history of weather forecasting. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For centuries, farmers and sailors could only predict the weather by watching cloud shapes and wind direction.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "By sending these measurements instantly between distant towns, scientists drew the very first national weather maps."
+        },
+        {
+          "label": "B",
+          "text": "Later, in the twentieth century, orbiting satellites gave meteorologists a continuous view of storms forming over open oceans."
+        },
+        {
+          "label": "C",
+          "text": "That situation changed in the 1840s when the electric telegraph allowed observers to share temperature and pressure readings."
+        },
+        {
+          "label": "D",
+          "text": "Today, supercomputers combine satellite pictures with ground data to forecast rain several days in advance."
+        },
+        {
+          "label": "E",
+          "text": "Those early charts helped warn coastal ports about approaching gales, though their accuracy remained limited to a single day."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "A",
+        "E",
+        "B",
+        "D"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'That situation changed in the 1840s' refers directly to the centuries of relying only on clouds and wind in Sentence 0."
+        },
+        {
+          "transition": "C -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'these measurements' refers directly to the temperature and pressure readings shared via telegraph in C."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Those early charts' refers directly back to 'the very first national weather maps' created in A."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Later, in the twentieth century' advances the timeline from 19th-century telegraph charts (E) to orbiting satellites."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Today' brings the sequence to the present, and 'satellite pictures' chains directly from 'orbiting satellites' in B."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Keeping fit (gyms vs. outdoor exercise)",
+    "instruction": "Read the four people's opinions about keeping fit in gyms versus exercising outdoors. Then match each statement (1-7) to the correct person (A, B, C or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Prefers structured gym workouts for measurable progress, safety, and all-weather reliability.",
+        "text": "I used to jog around the local park, but every time rain poured down or winter darkness arrived at five o'clock, my routine collapsed completely. Joining a gym solved that problem overnight because the lighting and temperature never change. More importantly, machines and free weights let me track every kilogram I lift, which keeps me motivated far more than wandering along a muddy trail. People complain about monthly membership fees, yet I consider mine money well spent for reliable structure."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Loves outdoor running and cycling for mental refreshment and finds gyms stuffy and repetitive.",
+        "text": "Staring at a wall of mirrors while running on a belt that goes nowhere drives me mad within ten minutes. Whenever I step outside onto a riverside path, the fresh breeze and shifting scenery clear my head after a stressful office day in a way no indoor studio ever could. Even if a light drizzle catches me halfway through a run, I still feel energized rather than trapped. Best of all, public parks do not lock you into an expensive yearly contract."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Enjoys group fitness classes at a gym mainly for social accountability rather than equipment.",
+        "text": "Honestly, I have nothing against fresh air, and I enjoy an occasional Sunday walk in the hills. When it comes to serious exercise, however, I simply cannot push myself alone—whether on a treadmill or a forest track. What keeps me coming back to my neighbourhood gym is the Tuesday evening cycling class. Exercising alongside familiar faces and an encouraging instructor makes forty-five minutes fly by. Without that shared energy, I would probably give up after ten minutes."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Combines both depending on fitness goals and warns against injury from poor technique.",
+        "text": "Rather than treating indoor and outdoor training as rivals, I split my week between them. Two mornings a week, I lift weights indoors to protect my knees and build core strength, because running solely on hard city pavements gave me persistent joint pain last year. On Saturdays, I still head to the coastal path for a long, easy run. Whichever setting people pick, learning proper posture matters far more than debating where to sweat."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who says bad weather previously caused them to abandon their exercise habit?",
+        "correct_person": "A",
+        "answer_evidence_quote": "every time rain poured down or winter darkness arrived at five o'clock, my routine collapsed completely.",
+        "paraphrase_mapping": "'bad weather previously caused them to abandon their exercise habit' -> 'rain poured down... my routine collapsed completely'.",
+        "distractor_trap_notes": "Person B mentions 'a light drizzle catches me', a surface rain trap, but says they still feel energized rather than abandoning exercise."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who feels that exercising in nature improves their mood after work?",
+        "correct_person": "B",
+        "answer_evidence_quote": "the fresh breeze and shifting scenery clear my head after a stressful office day in a way no indoor studio ever could.",
+        "paraphrase_mapping": "'exercising in nature' -> 'riverside path, the fresh breeze and shifting scenery'; 'improves their mood after work' -> 'clear my head after a stressful office day'.",
+        "distractor_trap_notes": "Person C mentions 'Sunday walk in the hills', but does not link it to relieving work stress."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who relies on exercising with other people to stay committed?",
+        "correct_person": "C",
+        "answer_evidence_quote": "I simply cannot push myself alone... Exercising alongside familiar faces and an encouraging instructor makes forty-five minutes fly by.",
+        "paraphrase_mapping": "'exercising with other people' -> 'alongside familiar faces and an encouraging instructor'; 'stay committed' -> 'keeps me coming back / Without that shared energy, I would probably give up'.",
+        "distractor_trap_notes": "Person A says tracking weights 'keeps me motivated', which is solo measurement rather than social commitment."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who changed their training routine after suffering a physical problem from outdoor running?",
+        "correct_person": "D",
+        "answer_evidence_quote": "I lift weights indoors to protect my knees and build core strength, because running solely on hard city pavements gave me persistent joint pain last year.",
+        "paraphrase_mapping": "'physical problem from outdoor running' -> 'running solely on hard city pavements gave me persistent joint pain'; 'changed their training routine' -> 'lift weights indoors to protect my knees'.",
+        "distractor_trap_notes": "Person A stopped jogging in the park due to weather and darkness, not because of an injury."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who finds indoor fitness equipment monotonous and mentally unstimulating?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Staring at a wall of mirrors while running on a belt that goes nowhere drives me mad within ten minutes.",
+        "paraphrase_mapping": "'indoor fitness equipment' -> 'running on a belt that goes nowhere'; 'monotonous and mentally unstimulating' -> 'drives me mad within ten minutes'.",
+        "distractor_trap_notes": "Person C mentions 'on a treadmill', a surface trap for indoor equipment, but their issue is exercising alone rather than the equipment being boring."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who appreciates being able to measure exact improvements in their physical strength?",
+        "correct_person": "A",
+        "answer_evidence_quote": "machines and free weights let me track every kilogram I lift, which keeps me motivated",
+        "paraphrase_mapping": "'measure exact improvements in their physical strength' -> 'track every kilogram I lift'.",
+        "distractor_trap_notes": "Person D also lifts weights indoors to build strength, but focuses on injury prevention and posture rather than tracking exact kilograms."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who argues that correct physical form is more important than the exercise venue?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Whichever setting people pick, learning proper posture matters far more than debating where to sweat.",
+        "paraphrase_mapping": "'correct physical form' -> 'proper posture'; 'more important than the exercise venue' -> 'matters far more than debating where to sweat'.",
+        "distractor_trap_notes": "Person C says they have 'nothing against fresh air', but still strongly relies on a specific gym class rather than prioritizing posture."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "The psychology of urban noise and silence",
+    "article_title": "Living in the Hum: How Urban Noise and Silence Shape the Mind",
+    "instruction": "Read the article about urban noise and silence. Match each paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "Stand beside a busy city avenue for sixty seconds and you will hear a layered chorus of diesel engines, sirens, ventilation fans, and distant construction drills. Most city dwellers insist they stopped noticing the racket years ago. Yet acoustic psychologists and neuroscientists warn that the human brain never truly switches off its auditory alarm system—and that constant background noise carries far deeper consequences than mere annoyance.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although long-term residents often boast that they can sleep peacefully beside a railway line, physiological measurements tell a very different story. Even during deep slumber, the auditory cortex continues scanning incoming sounds for signs of danger, an evolutionary habit inherited from early humans who had to wake at the snap of a twig. Passing lorries or aircraft trigger brief surges of stress hormones such as cortisol and elevate blood pressure without necessarily rousing the sleeper. Over years, this silent nocturnal strain has been linked to higher rates of cardiovascular disease and chronic fatigue.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Even when people believe they have adapted to noise, their brains and bodies still suffer unconscious physiological stress during sleep.",
+        "answer_evidence_quote": "physiological measurements tell a very different story... trigger brief surges of stress hormones... without necessarily rousing the sleeper",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Concession opening mentions residents boasting they sleep peacefully, before pivoting to unconscious bodily stress and health risks."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "The cognitive burden of ambient noise is especially visible in classrooms situated beneath flight paths or beside ring roads. Longitudinal studies across several European cities have shown that pupils exposed to chronic traffic din score lower on reading comprehension and memory tests than peers in quieter districts, even after controlling for household income. Rather than simply drowning out a teacher's voice, unpredictable sounds force young brains to expend extra mental energy filtering distractions. Encouragingly, when airports relocate or schools install acoustic glazing, test scores tend to rebound within a couple of academic years.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Chronic environmental noise impairs children's learning, reading, and memory by draining cognitive resources needed to filter distractions.",
+        "answer_evidence_quote": "pupils exposed to chronic traffic din score lower on reading comprehension and memory tests... force young brains to expend extra mental energy",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'acoustic glazing' at the end (surface bait for urban design in Heading 7), but the paragraph's main focus is noise's effect on children's learning."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Surprisingly, not all noise affects the mind equally, and total quiet is not always what people crave. Acoustic researchers distinguish sharply between decibel volume and psychological meaning. A gentle fountain or the murmur of a café can measure louder on a meter than a neighbour's dripping tap or a distant leaf blower, yet listeners consistently rate the natural or social sounds as soothing while finding mechanical hums irritating. Control plays a decisive role: sounds we choose or understand feel harmless, whereas unpredictable noise imposed by others triggers immediate frustration.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "How the brain reacts to sound depends less on sheer loudness than on its source, predictability, and the listener's sense of control.",
+        "answer_evidence_quote": "Acoustic researchers distinguish sharply between decibel volume and psychological meaning... Control plays a decisive role",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Near-synonym pair with Heading 4 (restorative neurological effects of silence): Paragraph 3 focuses on why different sounds are perceived as pleasant versus irritating."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "When the mind finally escapes acoustic clutter, remarkable restorative processes appear to kick in. Brain-imaging research indicates that periods of genuine quiet allow the brain's 'default mode network' to activate—a state associated with daydreaming, self-reflection, and consolidating newly learned memories. In laboratory experiments comparing soothing music, white noise, and two-minute stretches of pure silence, researchers were startled to find that silence produced the sharpest drop in heart rate and mental tension. Far from being an empty absence of stimulation, quiet functions as an active cognitive reset.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Periods of genuine silence actively restore the brain, lowering stress and supporting memory consolidation and reflection.",
+        "answer_evidence_quote": "periods of genuine quiet allow the brain's 'default mode network' to activate... quiet functions as an active cognitive reset.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Paired with Heading 1; Paragraph 4 specifically addresses the neurological and restorative benefits of silence itself."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Yet quietness in modern metropolises is rarely distributed evenly across different neighbourhoods. Detailed acoustic noise maps of major cities consistently reveal that lower-income residential districts cluster along elevated expressways, freight corridors, and heavy industrial zones, while leafy, low-decibel suburban enclaves command steep property premiums. As a result, acoustic calm is increasingly treated as a luxury commodity rather than a basic public health right. Urban sociologists warn that unequal exposure to chronic noise compounds existing disparities in sleep quality, school performance, and long-term wellbeing between wealthy and working-class communities.",
+        "correct_heading_id": 8,
+        "main_idea_summary": "Access to quiet living environments mirrors socioeconomic inequality, exposing lower-income districts to disproportionately high noise.",
+        "answer_evidence_quote": "quietness in modern metropolises is rarely distributed evenly... acoustic calm is increasingly treated as a luxury commodity",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'school performance' and 'sleep quality' (linking back to Paras 1-2), but the central idea is socioeconomic inequality in noise exposure."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While many commuters retreat behind noise-cancelling headphones for personal relief, urban planners argue that structural design must tackle noise at its source. Across Europe and Asia, municipalities are resurfacing main roads with porous asphalt that absorbs tyre roar, lowering urban speed limits, and replacing roaring diesel buses with near-silent electric fleets. Landscape architects are also planting dense earthen berms and hedgerows around public parks, creating acoustic refuges where birdsong replaces engine rumble. Rather than asking citizens to block out the city individually, these measures redesign the shared soundscape.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Cities are redesigning roads, transit fleets, and green spaces to reduce environmental noise at its structural source.",
+        "answer_evidence_quote": "urban planners argue that structural design must tackle noise at its source... these measures redesign the shared soundscape.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about noise-cancelling headphones (bait for personal tech), then pivots to civic and urban-planning solutions."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Curiously, as electric vehicles make streets quieter, acousticians have discovered that absolute silence carries its own unexpected hazards. Visually impaired pedestrians rely heavily on engine noise to judge the speed and distance of approaching cars before stepping off a kerb. In response, international safety standards now require electric cars to emit subtle, artificial hums at low speeds. The lesson for future cities is nuanced: the goal is not a sterile, soundless metropolis, but a thoughtfully balanced acoustic environment where helpful cues remain audible without overwhelming the human nervous system.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Excessive quiet from electric vehicles creates safety risks, showing cities need balanced soundscapes rather than total silence.",
+        "answer_evidence_quote": "absolute silence carries its own unexpected hazards... the goal is not a sterile, soundless metropolis, but a thoughtfully balanced acoustic environment",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'electric vehicles' (echoing Para 6), but the main idea is the safety paradox of making streets too silent."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Why meaning and control shape how we judge sound"
+      },
+      {
+        "heading_id": 2,
+        "text": "Unexpected safety challenges of overly quiet streets"
+      },
+      {
+        "heading_id": 3,
+        "text": "The hidden physical toll of noise during sleep"
+      },
+      {
+        "heading_id": 4,
+        "text": "How true silence actively restores the human brain"
+      },
+      {
+        "heading_id": 5,
+        "text": "Ancient architectural methods for building silent theatres"
+      },
+      {
+        "heading_id": 6,
+        "text": "The impact of traffic din on children's learning"
+      },
+      {
+        "heading_id": 7,
+        "text": "Civic strategies for quieter urban infrastructure"
+      },
+      {
+        "heading_id": 8,
+        "text": "Unequal access to peaceful neighbourhoods in cities"
+      }
+    ],
+    "unused_distractor_heading_id": 5,
+    "unused_distractor_rationale": "Heading 5 ('Ancient architectural methods for building silent theatres') borrows acoustic and architectural vocabulary, but the article never discusses ancient theatres."
+  }
+}

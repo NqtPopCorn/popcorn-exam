@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 12,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Adopting a pet cat",
+    "instruction": "Choose one word (A, B, or C) for each gap (1-5). The first one (0) has been done for you as an example.",
+    "text_with_gaps": "Hi Ben,\n\nI have some exciting news! Yesterday I went to the animal shelter and adopted a lovely grey (0) _____ named Milo. He is two years old and very (1) _____, so he fell asleep on my sofa right away. Before I brought him home, I bought a soft bed and two small (2) _____ for his food and water. He was a bit shy at (3) _____, but now he follows me around the kitchen whenever I open the fridge. You should come (4) _____ this Saturday afternoon to meet him. Just remember to close the front (5) _____ carefully when you arrive!\n\nLove,\nSophie",
+    "example_gap_0": {
+      "options": {
+        "A": "cat",
+        "B": "bus",
+        "C": "hat"
+      },
+      "correct_option": "A",
+      "correct_word": "cat"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "contextual adjective",
+        "options": {
+          "A": "calm",
+          "B": "square",
+          "C": "empty"
+        },
+        "correct_option": "A",
+        "answer_evidence": "very calm, so he fell asleep on my sofa right away",
+        "distractor_notes": "'square' describes shape and 'empty' describes lack of contents; neither explains why a cat fell asleep calmly."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "noun",
+        "test_focus": "contextual vocabulary",
+        "options": {
+          "A": "coats",
+          "B": "bowls",
+          "C": "lamps"
+        },
+        "correct_option": "B",
+        "answer_evidence": "two small bowls for his food and water",
+        "distractor_notes": "'coats' and 'lamps' are plural nouns that cannot hold pet food and water."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "fixed time phrase",
+        "options": {
+          "A": "last",
+          "B": "once",
+          "C": "first"
+        },
+        "correct_option": "C",
+        "answer_evidence": "He was a bit shy at first, but now he follows me around",
+        "distractor_notes": "'at first' contrasts with 'but now'; 'at last' means finally and 'at once' means immediately."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "adverb",
+        "test_focus": "phrasal verb collocation",
+        "options": {
+          "A": "over",
+          "B": "under",
+          "C": "below"
+        },
+        "correct_option": "A",
+        "answer_evidence": "You should come over this Saturday afternoon to meet him.",
+        "distractor_notes": "'come over' is the idiomatic phrasal verb meaning to visit someone's home; 'under' and 'below' do not work."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "noun",
+        "test_focus": "everyday collocation",
+        "options": {
+          "A": "spoon",
+          "B": "clock",
+          "C": "door"
+        },
+        "correct_option": "C",
+        "answer_evidence": "close the front door carefully when you arrive",
+        "distractor_notes": "'spoon' and 'clock' cannot be opened or closed when entering a house."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal narrative",
+      "topic": "A young painter's first exhibition",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "For nearly three years, twenty-two-year-old Elena painted quiet street scenes in her bedroom without showing them to anyone.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "By the end of that opening evening, four of her framed watercolours had already been sold to local buyers."
+        },
+        {
+          "label": "B",
+          "text": "Impressed by her soft use of light, the owner invited her to hang twelve paintings on the cafe walls for a month."
+        },
+        {
+          "label": "C",
+          "text": "Last spring, however, her older brother finally persuaded her to bring a small folder of sketches to a neighbourhood cafe."
+        },
+        {
+          "label": "D",
+          "text": "Encouraged by those unexpected sales, she is now preparing a larger collection for the city arts festival."
+        },
+        {
+          "label": "E",
+          "text": "Elena spent the entire next week framing her favourite pieces and designing simple invitation cards for opening night."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "B",
+        "E",
+        "A",
+        "D"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "logical_connector",
+          "explanation": "'Last spring, however' in C contrasts with 'without showing them to anyone' in Sentence 0."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'the owner' and 'on the cafe walls' in B refer directly back to 'a neighbourhood cafe' introduced in C."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'spent the entire next week framing her favourite pieces' in E follows the cafe owner's invitation to hang twelve paintings in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that opening evening' in A refers directly back to 'opening night' introduced in E."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those unexpected sales' in D refers directly back to 'four of her framed watercolours had already been sold' in A."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "project process",
+      "topic": "Building a school rooftop garden",
+      "instruction": "The sentences below are from a short text. Put the sentences (A-E) in the right order. The first sentence (0) is already in the correct position.",
+      "fixed_first_sentence": "Last September, students at Oakwood High School launched a project to turn their empty concrete roof into a vegetable garden.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Once those timber frames were lined and filled with lightweight soil, biology classes planted tomatoes, herbs, and lettuce."
+        },
+        {
+          "label": "B",
+          "text": "Before buying any supplies, the principal asked an architect to confirm that the roof could safely support the extra weight."
+        },
+        {
+          "label": "C",
+          "text": "Today, the school kitchen uses the fresh harvest every week to prepare free salads for lunchtime meals."
+        },
+        {
+          "label": "D",
+          "text": "Throughout the spring term, student volunteers took turns watering the growing crops and checking them for insects."
+        },
+        {
+          "label": "E",
+          "text": "After receiving that safety approval, parents and teachers spent a sunny weekend building twenty raised wooden beds."
+        }
+      ],
+      "correct_order": [
+        "B",
+        "E",
+        "A",
+        "D",
+        "C"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> B",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before buying any supplies' in B establishes the mandatory first step after launching the rooftop garden project in Sentence 0."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'that safety approval' in E refers directly back to the architect confirming the roof could safely support the weight in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'those timber frames' in A refers directly back to 'twenty raised wooden beds' built in E."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'watering the growing crops' in D directly follows planting tomatoes, herbs, and lettuce in A."
+        },
+        {
+          "transition": "D -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today' and 'the fresh harvest' in C represent the final outcome after tending the growing crops in D."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Choosing a long-term career path",
+    "instruction": "Four people share their views on choosing a long-term career path. Read the texts (A-D) and match each question (1-7) to the correct person.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Practical planner who prioritises financial security and treats work as a means to support life outside.",
+        "text": "When I left college, everyone told me to follow my childhood dream, yet very few people can pay rent with passion alone. I chose accounting because it offered steady demand, clear promotion steps, and predictable hours. Do I feel thrilled by tax regulations? Of course not. Still, having a reliable salary and free weekends allows me to travel, support my parents, and enjoy photography without financial stress. A sensible job can fund a deeply fulfilling life."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Career-switcher who believes modern workers should expect to reinvent themselves multiple times.",
+        "text": "The old idea of picking one profession at eighteen and staying in it until retirement feels completely outdated now. Over the last decade I have worked as a hotel manager, a logistics coordinator, and most recently a user-experience designer. Each change taught me transferable skills—especially handling difficult people and solving problems under pressure. Rather than agonising over finding one perfect lifelong match, young graduates should stay curious and treat their career as an evolving experiment."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Purpose-driven professional who happily accepted lower pay for socially meaningful work.",
+        "text": "For five years I earned an impressive bonus at a corporate advertising firm, yet I dreaded Sunday evenings because I could not see who actually benefited from my effort. Eventually I retrained as a community nurse and took a forty-percent pay cut. My shifts are physically tiring, and I have to budget far more carefully than before, but going home knowing I genuinely helped vulnerable neighbours makes every long day feel worthwhile."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Experience-first pragmatist who thinks real workplace trials reveal more than career tests or advice.",
+        "text": "No personality quiz or university brochure can tell you whether you will enjoy a field—you only find out by spending time inside it. I was convinced I wanted to become a lawyer until I spent six weeks shadowing a legal team and realised I hated reading dense contracts all day. That brief placement saved me years of expensive tuition. Before committing to any degree or profession, try volunteering, interning, or interviewing people who actually do the daily routine."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who changed direction after discovering the reality of a profession through direct observation?",
+        "correct_person": "D",
+        "answer_evidence_quote": "I was convinced I wanted to become a lawyer until I spent six weeks shadowing a legal team and realised I hated reading dense contracts all day.",
+        "paraphrase_mapping": "'changed direction after discovering the reality... through direct observation' paraphrases 'convinced I wanted to become a lawyer until I spent six weeks shadowing... realised I hated'.",
+        "distractor_trap_notes": "Person B and Person C both changed careers, but after years of employment rather than from observing a workplace before training."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who believes a stable, unexciting job is valuable because of the freedom it finances?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Do I feel thrilled by tax regulations? Of course not. Still, having a reliable salary and free weekends allows me to travel... A sensible job can fund a deeply fulfilling life.",
+        "paraphrase_mapping": "'stable, unexciting job' paraphrases 'steady demand... Do I feel thrilled...? Of course not'; 'freedom it finances' paraphrases 'reliable salary and free weekends allows me to travel... fund a deeply fulfilling life'.",
+        "distractor_trap_notes": "Person C left a high-paying job because it lacked meaning, opposing A's acceptance of unexciting work."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who argues that moving across unrelated industries builds broadly useful abilities?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Each change taught me transferable skills—especially handling difficult people and solving problems under pressure.",
+        "paraphrase_mapping": "'moving across unrelated industries' paraphrases 'hotel manager, a logistics coordinator, and... user-experience designer'; 'broadly useful abilities' paraphrases 'transferable skills'.",
+        "distractor_trap_notes": "Person D recommends trying internships before committing, not switching across unrelated paid industries."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who gave up a large income in order to feel their daily work had social value?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Eventually I retrained as a community nurse and took a forty-percent pay cut... going home knowing I genuinely helped vulnerable neighbours makes every long day feel worthwhile.",
+        "paraphrase_mapping": "'gave up a large income' paraphrases 'earned an impressive bonus... took a forty-percent pay cut'; 'social value' paraphrases 'genuinely helped vulnerable neighbours'.",
+        "distractor_trap_notes": "Person A mentions paying rent and financial stress, keeping a stable income rather than sacrificing pay for social impact."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who doubts the usefulness of formal aptitude guides when planning a future job?",
+        "correct_person": "D",
+        "answer_evidence_quote": "No personality quiz or university brochure can tell you whether you will enjoy a field",
+        "paraphrase_mapping": "'doubts the usefulness of formal aptitude guides' paraphrases 'No personality quiz or university brochure can tell you'.",
+        "distractor_trap_notes": "Person A rejects popular advice ('follow my childhood dream'), not formal quizzes or brochures."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who thinks choosing a single permanent occupation early in adulthood is no longer realistic?",
+        "correct_person": "B",
+        "answer_evidence_quote": "The old idea of picking one profession at eighteen and staying in it until retirement feels completely outdated now.",
+        "paraphrase_mapping": "'choosing a single permanent occupation early in adulthood is no longer realistic' paraphrases 'picking one profession at eighteen and staying in it until retirement feels completely outdated'.",
+        "distractor_trap_notes": "Person A mentions 'leaving college' and 'clear promotion steps', supporting long-term stability rather than rejecting it."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who rejects the common advice that personal enthusiasm should be the main factor in choosing work?",
+        "correct_person": "A",
+        "answer_evidence_quote": "everyone told me to follow my childhood dream, yet very few people can pay rent with passion alone.",
+        "paraphrase_mapping": "'rejects the common advice that personal enthusiasm should be the main factor' paraphrases 'everyone told me to follow my childhood dream, yet very few people can pay rent with passion alone'.",
+        "distractor_trap_notes": "Person B mentions 'agonising over finding one perfect lifelong match', focusing on career permanence rather than paying rent with passion."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Artificial intelligence in everyday life",
+    "article_title": "Quietly Everywhere: How Everyday Artificial Intelligence Reshaped Daily Life",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "When most people hear the phrase 'artificial intelligence', they still picture humanoid robots from science-fiction films. In practice, however, the most influential forms of machine intelligence have no metallic face at all. They operate invisibly behind ordinary routines—sorting morning emails, routing delivery vans around traffic jams, translating street signs, and flagging suspicious bank transactions in milliseconds. Far from belonging to a distant future, automated pattern recognition has already become quiet background infrastructure for modern society.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "The biggest shift in recent years lies not in sudden mechanical consciousness, but in how modern software learns from experience. Older computer programmes followed rigid, hand-written rules: if a real-world situation fell outside those explicit instructions, the system simply froze or failed. Modern machine-learning models instead absorb millions of varied examples—from medical scans to spoken sentences—and detect subtle statistical patterns on their own. That leap from fixed rules to adaptive prediction explains why voice assistants now understand regional accents and camera apps recognise handwritten notes with startling speed.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Explains the technical shift from rigid rule-based programming to pattern-learning software.",
+        "answer_evidence_quote": "That leap from fixed rules to adaptive prediction explains why voice assistants now understand regional accents",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions voice assistants and camera apps as illustrations of the broader shift from rule-based coding to machine learning."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Inside households and daily commutes, intelligent tools have quietly trimmed away dozens of minor frustrations. Smart thermostats learn when residents leave for work and lower heating automatically, cutting wasted electricity without complicated manual schedules. Navigation apps pool live speed data from thousands of drivers to steer commuters smoothly around sudden roadworks and accidents, while real-time translation tools allow travellers to read unfamiliar restaurant menus or hold basic conversations abroad. Individually these conveniences seem modest, yet together they save busy citizens millions of hours every single week.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Illustrates how everyday AI tools save time and energy across homes, travel, and commuting.",
+        "answer_evidence_quote": "Inside households and daily commutes, intelligent tools have quietly trimmed away dozens of minor frustrations.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs closely with Heading 3: Paragraph 2 covers routine consumer convenience, whereas Paragraph 3 examines high-stakes clinical healthcare."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Beyond domestic convenience, predictive algorithms are making tangible breakthroughs in everyday medical care. Trained on vast archives of anonymised X-rays, MRI images, and retinal scans, diagnostic software can flag tiny early signs of tumours or diabetic eye disease that fatigued specialists might occasionally overlook during long hospital shifts. Rather than replacing doctors, these systems act as tireless second readers, prioritising urgent cases so clinicians can spend more face-to-face time with patients. In rural clinics short of senior consultants, such reliable decision support can narrow life-or-death gaps.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Details how diagnostic algorithms assist doctors in detecting disease earlier and prioritising care.",
+        "answer_evidence_quote": "Rather than replacing doctors, these systems act as tireless second readers, prioritising urgent cases",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Explicitly rejects 'replacing doctors', countering unused Heading 8 ('Why automated systems will soon replace all human doctors')."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "At first glance, automated decisions appear refreshingly neutral because software feels neither personal prejudice nor afternoon fatigue. In practice, however, algorithms inherit the blind spots buried inside their historical training data. When hiring tools are trained on decades of past recruitment records from male-dominated firms, they can unintentionally penalise qualified female applicants. Similarly, credit-scoring models built on unequal neighbourhood histories risk denying fair loans to reliable borrowers. Ensuring genuine fairness therefore requires auditing the human data behind the code, not assuming mathematics is automatically impartial.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Explains how biased historical data can cause seemingly neutral algorithms to produce unfair outcomes.",
+        "answer_evidence_quote": "In practice, however, algorithms inherit the blind spots buried inside their historical training data.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'At first glance, automated decisions appear refreshingly neutral' before pivoting to inherited bias."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "The same personalisation that makes digital assistants helpful also carries an invisible privacy price. To predict which song you want next or anticipate a weekly grocery reminder, connected household devices continuously gather detailed records of physical locations, short voice clips, web browsing habits, and online purchase histories. Most users click 'agree' on lengthy terms of service without realising how easily separate data trails can be combined into an intimate behavioural profile. Balancing tailored convenience against genuine personal control over sensitive data remains one of the thorniest consumer dilemmas.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Highlights the privacy trade-off involved in letting everyday apps collect continuous personal data.",
+        "answer_evidence_quote": "The same personalisation that makes digital assistants helpful also carries an invisible privacy price.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Contrasts with Heading 4 (algorithmic bias in institutional decisions) by focusing on personal surveillance and data collection."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "While automation promises to eliminate repetitive clerical chores, it has also sparked understandable anxiety across white-collar workplaces. Generative tools can now draft routine legal summaries, translate customer emails, summarise meetings, and write basic computer code in seconds. Economists generally doubt that entire professions will vanish overnight, yet they warn that entry-level tasks—where junior staff once learned their craft—are shrinking rapidly. Helping workers adapt to this new division of labour will depend on continuous practical retraining rather than assuming traditional university degrees guarantee lifelong job security.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Examines how generative automation is reshaping office tasks and challenging traditional career training.",
+        "answer_evidence_quote": "they warn that entry-level tasks—where junior staff once learned their craft—are shrinking rapidly",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with 'While automation promises to eliminate repetitive clerical chores' before pivoting to workplace disruption and retraining needs."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Faced with intelligent digital software that now shapes everything from bank loan approvals to secondary-school essays, national governments and engineers are racing to establish practical guardrails. New regulatory frameworks require major technology companies to disclose clearly when content is machine-generated, test high-risk systems thoroughly before public release, and give ordinary citizens the legal right to request a timely human review of automated rejections. Thoughtful public oversight is not designed to slow useful innovation; instead, it aims to ensure that everyday machine intelligence earns lasting public trust across society.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Outlines emerging transparency rules and human-review safeguards designed to govern AI responsibly.",
+        "answer_evidence_quote": "governments and engineers are racing to establish practical guardrails",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions loan approvals and classroom essays as context for the overarching theme of public governance and accountability."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "The shift from fixed rules to pattern learning"
+      },
+      {
+        "heading_id": 2,
+        "text": "Quiet time-saving conveniences in daily routines"
+      },
+      {
+        "heading_id": 3,
+        "text": "Supporting clinicians with earlier disease detection"
+      },
+      {
+        "heading_id": 4,
+        "text": "How flawed historical records create algorithmic bias"
+      },
+      {
+        "heading_id": 5,
+        "text": "The hidden privacy cost of personalised tools"
+      },
+      {
+        "heading_id": 6,
+        "text": "Changing office workloads and the need for retraining"
+      },
+      {
+        "heading_id": 7,
+        "text": "Building transparency rules and human safeguards"
+      },
+      {
+        "heading_id": 8,
+        "text": "Why automated systems will soon replace all doctors"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Borrows healthcare vocabulary from Paragraph 3, which explicitly states that AI acts as a second reader 'Rather than replacing doctors'."
+  }
+}

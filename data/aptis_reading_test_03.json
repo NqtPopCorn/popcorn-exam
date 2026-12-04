@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "test_number": 3,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "message",
+    "topic": "Moving house & asking a friend for help",
+    "instruction": "Choose the word that fits in the gap. The first one (0) is done for you.",
+    "text_with_gaps": "Hi Tom,\n\nI hope you are having a (0) good week. I am finally moving into my new flat on Sunday morning, and I have packed almost all my (1) _____ into cardboard boxes. My brother is bringing a small van, (2) _____ the sofa and bookshelves are still too heavy for just two people. Could you possibly (3) _____ us carry them up the stairs? It should only take about an (4) _____ from ten o'clock. Afterwards, I would love to (5) _____ you lunch at the pizza place downstairs to say thank you!\n\nThanks so much,\nSam",
+    "example_gap_0": {
+      "options": {
+        "A": "good",
+        "B": "wide",
+        "C": "dark"
+      },
+      "correct_option": "A",
+      "correct_word": "good"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "noun",
+        "test_focus": "Plural everyday noun (things)",
+        "options": {
+          "A": "places",
+          "B": "things",
+          "C": "streets"
+        },
+        "correct_option": "B",
+        "answer_evidence": "packed almost all my things into cardboard boxes",
+        "distractor_notes": "All three are plural countable nouns; only 'things' refers to personal belongings packed in boxes."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "conjunction",
+        "test_focus": "Contrast conjunction (but)",
+        "options": {
+          "A": "or",
+          "B": "so",
+          "C": "but"
+        },
+        "correct_option": "C",
+        "answer_evidence": "My brother is bringing a small van, but the sofa and bookshelves are still too heavy",
+        "distractor_notes": "All three are coordinating conjunctions; 'but' is required to introduce the contrasting problem."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "verb",
+        "test_focus": "Verb + object + bare infinitive (help us carry)",
+        "options": {
+          "A": "help",
+          "B": "tell",
+          "C": "wait"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Could you possibly help us carry them up the stairs",
+        "distractor_notes": "Only 'help' takes 'object + bare infinitive' with the intended meaning of offering physical assistance."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "noun",
+        "test_focus": "Time duration noun following 'an' (hour)",
+        "options": {
+          "A": "hour",
+          "B": "year",
+          "C": "evening"
+        },
+        "correct_option": "A",
+        "answer_evidence": "It should only take about an hour from ten o'clock",
+        "distractor_notes": "'year' does not take 'an' and is unrealistic; 'evening' does not match 'from ten o'clock' in the morning."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "verb",
+        "test_focus": "Verb + indirect object + meal (buy you lunch)",
+        "options": {
+          "A": "sell",
+          "B": "buy",
+          "C": "pay"
+        },
+        "correct_option": "B",
+        "answer_evidence": "I would love to buy you lunch at the pizza place",
+        "distractor_notes": "'pay' requires 'for' ('pay for your lunch'), whereas 'buy someone lunch' is the idiomatic ditransitive collocation."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "narrative",
+      "topic": "Opening a new coffee shop",
+      "instruction": "The sentences below are from a short story about starting a business. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "After ten years of working in a noisy bank, Priya decided to open a neighbourhood coffee shop.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "By the end of that first month, regulars were already queuing outside every morning for her cinnamon pastries."
+        },
+        {
+          "label": "B",
+          "text": "Once the painting and carpentry were complete, she spent two weeks testing roasted beans from local suppliers."
+        },
+        {
+          "label": "C",
+          "text": "She first rented an empty corner bakery that needed fresh paint and new wooden shelves."
+        },
+        {
+          "label": "D",
+          "text": "Encouraged by those busy mornings, she recently hired two part-time baristas to help her keep up."
+        },
+        {
+          "label": "E",
+          "text": "When she finally unlocked the front door on opening day, she felt nervous that nobody would notice the café."
+        }
+      ],
+      "correct_order": ["C", "B", "E", "A", "D"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'She first rented an empty corner bakery' begins the step-by-step sequence right after her decision in Sentence 0."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Once the painting and carpentry were complete' directly refers back to 'needed fresh paint and new wooden shelves' in C."
+        },
+        {
+          "transition": "B -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'When she finally unlocked the front door on opening day' follows the two-week preparation period in B."
+        },
+        {
+          "transition": "E -> A",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'By the end of that first month' anchors directly to 'opening day' in E and resolves her worry that nobody would notice."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Encouraged by those busy mornings' refers directly back to 'queuing outside every morning' in A."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "historical_progression",
+      "topic": "The history of transportation",
+      "instruction": "The sentences below are from a short text about travel history. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For thousands of years, travellers moved across land only as fast as horses or wooden carts could carry them.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "At the start of the twentieth century, however, affordable petrol cars gave ordinary families the freedom to drive anywhere."
+        },
+        {
+          "label": "B",
+          "text": "Soon after these railways connected distant cities, steamships began carrying passengers safely across wide oceans."
+        },
+        {
+          "label": "C",
+          "text": "Today, engineers are designing high-speed electric trains and cleaner aircraft to reduce the pollution left by that petrol era."
+        },
+        {
+          "label": "D",
+          "text": "A few decades later, commercial aeroplanes shrank those same international journeys from several days to a few hours."
+        },
+        {
+          "label": "E",
+          "text": "That slow pace ended in the nineteenth century when steam locomotives started pulling heavy trains along iron tracks."
+        }
+      ],
+      "correct_order": ["E", "B", "A", "D", "C"],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> E",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'That slow pace' refers back to moving 'only as fast as horses or wooden carts' in Sentence 0, introducing 'steam locomotives ... iron tracks'."
+        },
+        {
+          "transition": "E -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Soon after these railways connected distant cities' refers directly to the steam trains on iron tracks in E and introduces 'steamships ... across wide oceans'."
+        },
+        {
+          "transition": "B -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'At the start of the twentieth century, however' advances chronologically from the nineteenth-century steam era (E, B) to 'affordable petrol cars'."
+        },
+        {
+          "transition": "A -> D",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'A few decades later, commercial aeroplanes' follows the early twentieth-century cars in A and links back to the international ocean journeys introduced in B."
+        },
+        {
+          "transition": "D -> C",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Today ... cleaner aircraft to reduce the pollution left by that petrol era' brings the timeline to the present and references both aircraft (D) and petrol (A)."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Extreme sports",
+    "instruction": "Four people share their opinions about extreme sports. Read the texts and then decide who expresses each opinion below.",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Believes extreme sports are wrongly labelled reckless because serious athletes rely on strict preparation and risk management.",
+        "text": "Outsiders often assume that rock climbers and skydivers are reckless thrill-seekers who ignore danger. In reality, every experienced athlete I know spends months checking gear, studying weather patterns, and rehearsing emergency drills before attempting a difficult route. When you are hanging fifty metres above a valley, panic is your worst enemy, so the sport actually rewards calm discipline. Far from being careless, extreme sports demand far more methodical planning than many everyday activities people never question."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Objects to high-risk sports because accidents place unfair financial and physical burdens on emergency rescue teams.",
+        "text": "I completely understand why individuals want excitement, yet personal hobbies stop being private the moment something goes wrong. Every winter, mountain rescue volunteers risk their own lives searching for skiers who intentionally ignored avalanche warnings to film dramatic clips. Public hospitals and coastguards also spend huge sums treating preventable injuries from high-risk stunts. If participants want to push physical limits in remote areas, they should at least be legally required to pay for specialized insurance covering full rescue costs."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Values extreme sports for mental clarity and stress relief, while preferring guided beginner-friendly versions.",
+        "text": "After sitting in front of spreadsheets all week, going white-water rafting on Saturday morning clears my head like nothing else. Because the rapids demand total concentration, worries about deadlines and bills vanish instantly. I have no desire to chase dangerous world records or jump off cliffs without supervision, though. Going with certified instructors on graded rivers gives me that exhilarating rush of living completely in the present moment without putting my family through unnecessary anxiety."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Worries that social media algorithms encourage inexperienced amateurs to attempt dangerous stunts for online attention.",
+        "text": "Extreme sports themselves have existed for decades, so the real problem today is how viral video platforms distort them. Teenagers watch heavily edited ten-second clips of rooftop parkour or cliff diving and rarely see the years of conditioning—or the serious injuries—hidden off camera. Several young people in my town have recently hurt themselves trying to copy stunts purely to gain followers. Until platforms stop promoting reckless amateur videos, the pressure to perform for likes will keep causing avoidable tragedies."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who argues that emergency services should not have to absorb the expense of saving injured thrill-seekers?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Public hospitals and coastguards also spend huge sums treating preventable injuries... they should at least be legally required to pay for specialized insurance covering full rescue costs.",
+        "paraphrase_mapping": "'emergency services' = 'Public hospitals and coastguards / mountain rescue'; 'absorb the expense' = 'spend huge sums ... pay for specialized insurance covering full rescue costs'.",
+        "distractor_trap_notes": "Person A mentions 'rehearsing emergency drills' (emergency keyword trap), but A is praising athletes' preparation rather than discussing rescue costs."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who finds that intense physical challenges help them forget everyday work pressures?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Because the rapids demand total concentration, worries about deadlines and bills vanish instantly.",
+        "paraphrase_mapping": "'forget everyday work pressures' = 'worries about deadlines and bills vanish instantly'; 'intense physical challenges' = 'white-water rafting / rapids demand total concentration'.",
+        "distractor_trap_notes": "Person A mentions 'everyday activities' (everyday keyword trap), but compares planning rather than escaping work stress."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who claims that short online clips hide the hard training required to perform dangerous feats safely?",
+        "correct_person": "D",
+        "answer_evidence_quote": "Teenagers watch heavily edited ten-second clips of rooftop parkour or cliff diving and rarely see the years of conditioning—or the serious injuries—hidden off camera.",
+        "paraphrase_mapping": "'short online clips' = 'heavily edited ten-second clips'; 'hide the hard training' = 'rarely see the years of conditioning ... hidden off camera'.",
+        "distractor_trap_notes": "Person B mentions skiers who 'film dramatic clips' (clips keyword trap), but B focuses on rescue risks rather than how editing misleads viewers about training."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who insists that top participants succeed through careful organization rather than wild risk-taking?",
+        "correct_person": "A",
+        "answer_evidence_quote": "Far from being careless, extreme sports demand far more methodical planning than many everyday activities",
+        "paraphrase_mapping": "'careful organization' = 'methodical planning / checking gear, studying weather patterns'; 'wild risk-taking' = 'reckless thrill-seekers / careless'.",
+        "distractor_trap_notes": "Person C mentions 'certified instructors' (safety trap), but C talks about guided beginner trips rather than how top athletes prepare."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who feels that dangerous hobbies become everyone's concern when volunteers are put in harm's way?",
+        "correct_person": "B",
+        "answer_evidence_quote": "personal hobbies stop being private the moment something goes wrong. Every winter, mountain rescue volunteers risk their own lives",
+        "paraphrase_mapping": "'become everyone's concern' = 'stop being private'; 'put in harm's way' = 'risk their own lives'.",
+        "distractor_trap_notes": "Person C mentions 'unnecessary anxiety' for family, a concern trap, without mentioning volunteers or public responsibility."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who chooses supervised activities in order to enjoy excitement without worrying loved ones?",
+        "correct_person": "C",
+        "answer_evidence_quote": "Going with certified instructors on graded rivers gives me that exhilarating rush... without putting my family through unnecessary anxiety.",
+        "paraphrase_mapping": "'supervised activities' = 'with certified instructors on graded rivers'; 'without worrying loved ones' = 'without putting my family through unnecessary anxiety'.",
+        "distractor_trap_notes": "Person A mentions 'calm discipline' and safety drills, but never mentions certified instructors or family anxiety."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who believes that maintaining emotional self-control is essential during high-altitude sports?",
+        "correct_person": "A",
+        "answer_evidence_quote": "When you are hanging fifty metres above a valley, panic is your worst enemy, so the sport actually rewards calm discipline.",
+        "paraphrase_mapping": "'maintaining emotional self-control' = 'panic is your worst enemy ... rewards calm discipline'; 'high-altitude sports' = 'hanging fifty metres above a valley'.",
+        "distractor_trap_notes": "Person D mentions 'cliff diving' (height trap), but focuses on social media imitation rather than emotional self-control."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Women in mathematics",
+    "article_title": "Hidden Equations: The Past and Future of Women in Mathematics",
+    "instruction": "Read the text below. Match the headings (1-8) to the paragraphs (1-7). There is one extra heading that you do not need to use. Paragraph 0 is an introduction and does not need a heading.",
+    "intro_paragraph_0": "For centuries, textbook histories of mathematics read almost exclusively like a roll call of famous men—from Euclid and Isaac Newton to Carl Friedrich Gauss. Yet behind the formulas that power modern physics, computing, and spaceflight lies a rich, frequently overlooked tradition of female mathematicians. Examining both the obstacles they overcame and the shifts taking place in universities today reveals how much talent the discipline once left untapped.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Long before women were legally allowed to enrol in European universities, determined scholars still found ingenious ways to study advanced mathematics. In fourth-century Alexandria, Hypatia taught astronomy and geometry to students from across the Mediterranean. Centuries later, French mathematician Sophie Germain obtained lecture notes from Paris's elite École Polytechnique by submitting assignments under a male student's name, impressing senior professors long before they discovered her true identity. Across different eras, private tutors, family libraries, and pseudonyms served as essential back doors into a world that formally locked women out.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Shows how early female mathematicians bypassed formal university bans through pseudonyms, private study, and determination.",
+        "answer_evidence_quote": "Long before women were legally allowed to enrol in European universities, determined scholars still found ingenious ways to study advanced mathematics.",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Uses Hypatia and Sophie Germain as examples of the broader theme of overcoming historical exclusion from institutions."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Although many nineteenth- and twentieth-century breakthroughs appeared in journals under male colleagues' names, archival research has increasingly restored women's foundational role in modern theory. Emmy Noether transformed both abstract algebra and theoretical physics with a theorem linking symmetry to conservation laws, earning praise from Albert Einstein himself. Meanwhile, Ada Lovelace recognized that Charles Babbage's mechanical Analytical Engine could manipulate symbols beyond simple arithmetic, writing what historians consider the earliest computer algorithm. Their work did not merely refine existing ideas; it opened entirely new branches of science.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Highlights revolutionary mathematical and computational breakthroughs achieved by pioneering women such as Noether and Lovelace.",
+        "answer_evidence_quote": "archival research has increasingly restored women's foundational role in modern theory... Their work did not merely refine existing ideas; it opened entirely new branches of science.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about male attribution before focusing on groundbreaking conceptual contributions; pairs closely with Heading 1 (applied spaceflight teams)."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Away from university lecture halls, teams of female mathematicians performed vital calculations that shaped twentieth-century technology. Before electronic mainframes existed, government laboratories hired hundreds of women—known officially as 'human computers'—to verify artillery tables, aircraft aerodynamics, and orbital trajectories by hand. At NASA during the Space Race, Katherine Johnson calculated the exact launch windows and re-entry paths needed to bring astronauts safely home, with John Glenn famously insisting she double-check the new electronic computer's figures before liftoff. Only decades later did books and films bring their quiet precision into public view.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Describes the crucial applied calculations performed by female 'human computers' in aviation and space exploration.",
+        "answer_evidence_quote": "teams of female mathematicians performed vital calculations that shaped twentieth-century technology... verify artillery tables, aircraft aerodynamics, and orbital trajectories",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Pairs with Heading 5 (theoretical breakthroughs); Paragraph 3 specifically addresses applied teamwork in aerospace and 'human computer' roles."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Today, formal legal barriers have vanished and girls regularly match or outperform boys in secondary-school mathematics exams across dozens of countries worldwide. Yet as students progress from undergraduate degrees to doctoral research and tenured university professorships, the proportion of women drops sharply—a pattern sociologists widely call the 'leaky pipeline'. Large-scale surveys indicate that this gradual attrition rarely reflects mathematical ability or genuine interest. Instead, subtle cultural stereotypes portraying mathematical genius as an innate male trait, combined with a scarcity of visible senior mentors, quietly erode confidence at crucial career crossroads.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Analyzes why women's representation declines at higher academic levels despite equal early performance.",
+        "answer_evidence_quote": "as students progress from undergraduate degrees to doctoral research and tenured professorships, the proportion of women drops sharply—a pattern sociologists call the 'leaky pipeline'.",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Opens with a concession about girls excelling in school exams before examining the career-stage drop-off."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "Even when women secure permanent academic positions, structural quirks of modern research careers can still create uneven playing fields. Prestigious mathematics fellowships, international prizes, and keynote speaking invitations frequently rely on informal professional networks and strict age cut-offs that penalize anyone taking parental leave. Furthermore, detailed studies of peer-reviewed journals have detected slight biases in citation rates and referee feedback whenever authors' names are visible. Recognizing these hidden institutional frictions, several leading mathematical societies have adopted double-blind manuscript review and extended early-career grant deadlines to account for family responsibilities.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Identifies institutional practices like age limits and citation bias in academia and the policy reforms designed to fix them.",
+        "answer_evidence_quote": "structural quirks of research careers can still create uneven playing fields... several leading mathematical societies have adopted double-blind manuscript review",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'journals' and 'names' (surface overlap with Paragraph 2), but focuses on modern institutional bias and policy reforms."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "At the same time, symbolic milestones over the past decade have powerfully reshaped public imagination. In 2014, Iranian mathematician Maryam Mirzakhani became the first woman to win the Fields Medal, mathematics' highest honour, followed eight years later by Ukrainian scholar Maryna Viazovska for her elegant solution to an ancient sphere-packing puzzle. When Karen Uhlenbeck won the Abel Prize in 2019, she donated part of her award to fund mentoring programmes for young female researchers. Such high-profile recognition sends an unmistakable signal to schoolgirls that the summit of the field belongs to them too.",
+        "correct_heading_id": 7,
+        "main_idea_summary": "Celebrates recent top international prize winners whose visibility inspires the next generation of female mathematicians.",
+        "answer_evidence_quote": "symbolic milestones over the past decade have powerfully reshaped public imagination... sends an unmistakable signal to schoolgirls",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Lists Mirzakhani, Viazovska, and Uhlenbeck as concrete evidence of recent landmark awards changing role-model visibility."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Expanding participation in mathematics is no longer viewed merely as a matter of fairness; industry leaders argue it is an economic and scientific necessity. As artificial intelligence, climate modelling, and medical data analysis reshape daily life, algorithms built by narrow, homogeneous teams risk encoding blind spots that affect millions of citizens. Universities that pair collaborative classroom teaching with paid summer research placements have already seen female graduation rates climb steadily. Broadening who sits at the blackboard ultimately strengthens the questions mathematics asks—and the solutions society receives.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Argues that broader diversity in mathematics is essential for better real-world technology and outlines effective university initiatives.",
+        "answer_evidence_quote": "Expanding participation in mathematics is no longer viewed merely as a matter of fairness; industry leaders argue it is an economic and scientific necessity.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'artificial intelligence' briefly, but the global idea is why greater inclusion benefits society and how universities encourage it."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Essential behind-the-scenes calculations in aerospace history"
+      },
+      {
+        "heading_id": 2,
+        "text": "Addressing hidden institutional barriers in academic careers"
+      },
+      {
+        "heading_id": 3,
+        "text": "Finding creative routes past historical university bans"
+      },
+      {
+        "heading_id": 4,
+        "text": "Why wider inclusion matters for modern society"
+      },
+      {
+        "heading_id": 5,
+        "text": "Pioneering breakthroughs that created new theoretical fields"
+      },
+      {
+        "heading_id": 6,
+        "text": "Why female numbers fall after school years"
+      },
+      {
+        "heading_id": 7,
+        "text": "Landmark international prizes inspiring a new generation"
+      },
+      {
+        "heading_id": 8,
+        "text": "Why modern girls avoid studying mathematics at school"
+      }
+    ],
+    "unused_distractor_heading_id": 8,
+    "unused_distractor_rationale": "Contradicts Paragraph 4, which explicitly states that girls regularly match or outperform boys in secondary-school mathematics exams and that later attrition does not reflect lack of early interest."
+  }
+}

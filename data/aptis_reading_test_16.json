@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "test_number": 16,
+    "exam_variant": "Aptis ESOL General",
+    "skill": "Reading",
+    "year": 2026,
+    "total_parts": 4,
+    "total_scored_items": 29,
+    "time_limit_minutes": 35,
+    "target_cefr_span": "A1-C1"
+  },
+  "part_1": {
+    "cefr_level": "A1-A2",
+    "genre": "informal_email",
+    "topic": "Buying a second-hand bicycle",
+    "instruction": "Choose one word (A, B or C) for each gap. The first one (0) is done for you as an example.",
+    "text_with_gaps": "Hi Lucas,\n\nGuess what? I finally bought a second-hand bicycle (0) from a small shop near the university yesterday! It is dark blue and has a metal basket on the front, which is very (1) _____ for carrying my backpack to work. The shop owner checked both tyres and put a brand-new (2) _____ on the handlebars before I paid. Even though the bike is three years old, it is still in great (3) _____ and rides very smoothly. I plan to (4) _____ it along the canal path this Sunday morning. Would you like to come (5) _____ me for a short ride and a coffee?\n\nCheers,\nHannah",
+    "example_gap_0": {
+      "options": {
+        "A": "from",
+        "B": "with",
+        "C": "for"
+      },
+      "correct_option": "A",
+      "correct_word": "from"
+    },
+    "gaps": [
+      {
+        "gap_number": 1,
+        "pos_tag": "adjective",
+        "test_focus": "Contextual everyday adjective",
+        "options": {
+          "A": "useful",
+          "B": "careful",
+          "C": "hungry"
+        },
+        "correct_option": "A",
+        "answer_evidence": "a metal basket on the front, which is very useful for carrying my backpack",
+        "distractor_notes": "'careful' and 'hungry' describe living beings rather than an object's practicality."
+      },
+      {
+        "gap_number": 2,
+        "pos_tag": "noun",
+        "test_focus": "Everyday bicycle part noun",
+        "options": {
+          "A": "wheel",
+          "B": "bell",
+          "C": "seat"
+        },
+        "correct_option": "B",
+        "answer_evidence": "put a brand-new bell on the handlebars before I paid",
+        "distractor_notes": "Neither a 'wheel' nor a 'seat' is mounted on the handlebars of a bicycle."
+      },
+      {
+        "gap_number": 3,
+        "pos_tag": "noun",
+        "test_focus": "Fixed collocation (in great condition)",
+        "options": {
+          "A": "direction",
+          "B": "situation",
+          "C": "condition"
+        },
+        "correct_option": "C",
+        "answer_evidence": "Even though the bike is three years old, it is still in great condition",
+        "distractor_notes": "'in great condition' is the standard collocation for the physical state of a used item; 'direction' and 'situation' do not fit."
+      },
+      {
+        "gap_number": 4,
+        "pos_tag": "verb (base form)",
+        "test_focus": "Transport verb collocation (ride a bike)",
+        "options": {
+          "A": "drive",
+          "B": "fly",
+          "C": "ride"
+        },
+        "correct_option": "C",
+        "answer_evidence": "I plan to ride it along the canal path this Sunday morning",
+        "distractor_notes": "'drive' is used for cars or buses and 'fly' for planes; bicycles take 'ride'."
+      },
+      {
+        "gap_number": 5,
+        "pos_tag": "preposition",
+        "test_focus": "High-frequency preposition (come with)",
+        "options": {
+          "A": "with",
+          "B": "about",
+          "C": "under"
+        },
+        "correct_option": "A",
+        "answer_evidence": "Would you like to come with me for a short ride and a coffee?",
+        "distractor_notes": "'about' and 'under' cannot express accompanying someone on an outing."
+      }
+    ]
+  },
+  "part_2": [
+    {
+      "task_code": "2A",
+      "cefr_level": "A2-B1",
+      "text_type": "personal_recount",
+      "topic": "A student's first stage play",
+      "instruction": "The sentences below are from a story about a student acting in a play. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "In her final year of secondary school, Amara decided to audition for the annual drama club play.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "When the curtains finally opened on Friday night, however, she remembered every word and delivered a confident performance."
+        },
+        {
+          "label": "B",
+          "text": "Over the next six weeks, she spent every afternoon rehearsing those pages in front of her bedroom mirror."
+        },
+        {
+          "label": "C",
+          "text": "Despite her nerves during the reading, the director offered her a supporting role and handed her a thick script."
+        },
+        {
+          "label": "D",
+          "text": "Even with all that practice, her hands shook violently as she waited backstage just before opening night."
+        },
+        {
+          "label": "E",
+          "text": "After the final applause faded, the director praised her timing and encouraged her to study theatre at university."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "B",
+        "D",
+        "A",
+        "E"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'during the reading' refers directly back to Amara's audition in Sentence 0 and introduces the thick script."
+        },
+        {
+          "transition": "C -> B",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'rehearsing those pages' refers directly back to the 'thick script' handed to her in C."
+        },
+        {
+          "transition": "B -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Even with all that practice' directly references the six weeks of daily mirror rehearsals in B."
+        },
+        {
+          "transition": "D -> A",
+          "cohesion_device": "logical_connector",
+          "explanation": "'When the curtains finally opened... however' directly contrasts her shaking hands backstage just before opening night in D."
+        },
+        {
+          "transition": "A -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'After the final applause faded' follows the confident performance in A and closes the story."
+        }
+      ]
+    },
+    {
+      "task_code": "2B",
+      "cefr_level": "A2-B1",
+      "text_type": "project_sequence",
+      "topic": "Renovating an abandoned railway station",
+      "instruction": "The sentences below are from a short text about restoring an old railway station. Put the sentences in the right order. The first sentence is done for you.",
+      "fixed_first_sentence": "For nearly forty years, the Victorian railway station at Millford stood empty with broken windows and overgrown tracks.",
+      "jumbled_sentences": [
+        {
+          "label": "A",
+          "text": "Today, the bright waiting hall hosts a community café and a weekly farmers' market for the whole town."
+        },
+        {
+          "label": "B",
+          "text": "Once the building was finally weatherproof, local volunteers painted the original iron columns and restored the wooden benches."
+        },
+        {
+          "label": "C",
+          "text": "Three years ago, a group of residents raised enough funding to buy the neglected building from the rail company."
+        },
+        {
+          "label": "D",
+          "text": "Guided by that report, builders spent the first winter repairing the leaking roof and replacing damaged bricks."
+        },
+        {
+          "label": "E",
+          "text": "Before any construction work could start, structural engineers inspected the walls and wrote a detailed safety report."
+        }
+      ],
+      "correct_order": [
+        "C",
+        "E",
+        "D",
+        "B",
+        "A"
+      ],
+      "cohesion_chain_proof": [
+        {
+          "transition": "0 -> C",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'the neglected building' refers back to the empty station with broken windows in Sentence 0 and starts the restoration timeline."
+        },
+        {
+          "transition": "C -> E",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Before any construction work could start' establishes the necessary first step after buying the building in C."
+        },
+        {
+          "transition": "E -> D",
+          "cohesion_device": "anaphoric_reference",
+          "explanation": "'Guided by that report' refers directly back to 'a detailed safety report' written by engineers in E."
+        },
+        {
+          "transition": "D -> B",
+          "cohesion_device": "lexical_chaining",
+          "explanation": "'Once the building was finally weatherproof' directly follows repairing the leaking roof and damaged bricks in D."
+        },
+        {
+          "transition": "B -> A",
+          "cohesion_device": "chronological_marker",
+          "explanation": "'Today' brings the sequence from the volunteer restoration in B to the station's active community use."
+        }
+      ]
+    }
+  ],
+  "part_3": {
+    "cefr_level": "B1-B2",
+    "topic": "Streaming films at home vs. cinema",
+    "instruction": "Read the four people's opinions about watching films on streaming platforms versus going to the cinema. Then match each statement (1-7) to the correct person (A, B, C or D).",
+    "persons": [
+      {
+        "person_id": "A",
+        "stance_summary": "Devoted cinema fan who values the big screen, immersive sound, and distraction-free atmosphere.",
+        "text": "Nothing at home can rival the moment the cinema lights dim and the opening soundtrack fills the entire room. When I stream a movie on my sofa, my phone buzzes, the kettle boils, and someone inevitably pauses the story to answer the door. In a darkened theatre, however, you surrender completely to the filmmaker's world alongside a room full of strangers who laugh and gasp together. Ticket prices have certainly climbed, yet I gladly pay for an evening that truly holds my attention."
+      },
+      {
+        "person_id": "B",
+        "stance_summary": "Strongly prefers streaming for affordability, comfort, and avoiding noisy fellow audience members.",
+        "text": "I used to visit the multiplex every fortnight, but lately the experience has become more irritating than relaxing. Spending nearly thirty pounds on tickets and popcorn only to sit behind teenagers checking glowing phone screens completely ruins the mood. Streaming at home lets me turn on subtitles whenever dialogue is mumbled, adjust the volume properly, and stretch out in pyjamas. For the price of a single night out, my family gets an entire month of films on demand."
+      },
+      {
+        "person_id": "C",
+        "stance_summary": "Appreciates streaming for discovering obscure international and classic films unavailable in local cinemas.",
+        "text": "Living in a small market town means our single local cinema only screens huge superhero franchises and animated sequels. Before subscription platforms existed, tracking down independent documentaries or restored Japanese classics from the 1960s was almost impossible without ordering rare DVDs. Streaming libraries have broadened my cinematic taste enormously, even if the endless menus sometimes make choosing a film take twenty minutes. I still enjoy the occasional cinema outing, yet home platforms offer far richer variety."
+      },
+      {
+        "person_id": "D",
+        "stance_summary": "Saves cinema trips for visually grand blockbusters while streaming quiet dramas at home.",
+        "text": "For me, the choice depends entirely on the kind of film. A sweeping sci-fi epic shot on massive cameras deserves a giant cinema screen; shrinking those landscapes onto a laptop feels unfair to the crew who made it. By contrast, an intimate courtroom drama or a gentle romantic comedy works wonderfully in my living room on a rainy Tuesday. That selective approach keeps cinema trips feeling like a genuine treat while letting streaming handle everyday viewing."
+      }
+    ],
+    "statements": [
+      {
+        "statement_number": 1,
+        "statement_text": "Who feels that household interruptions make it hard to stay absorbed in a film at home?",
+        "correct_person": "A",
+        "answer_evidence_quote": "When I stream a movie on my sofa, my phone buzzes, the kettle boils, and someone inevitably pauses the story to answer the door.",
+        "paraphrase_mapping": "'household interruptions' -> 'phone buzzes, the kettle boils... answer the door'; 'hard to stay absorbed' -> 'holds my attention' (only in cinema).",
+        "distractor_trap_notes": "Person B mentions 'glowing phone screens', a surface trap for phone distractions, but those occur in the cinema from other viewers rather than at home."
+      },
+      {
+        "statement_number": 2,
+        "statement_text": "Who complains about disrespectful behaviour from other cinema-goers?",
+        "correct_person": "B",
+        "answer_evidence_quote": "sit behind teenagers checking glowing phone screens completely ruins the mood.",
+        "paraphrase_mapping": "'disrespectful behaviour from other cinema-goers' -> 'teenagers checking glowing phone screens'; 'complains' -> 'more irritating than relaxing / completely ruins the mood'.",
+        "distractor_trap_notes": "Person A mentions 'a room full of strangers', but views their shared reactions positively rather than complaining."
+      },
+      {
+        "statement_number": 3,
+        "statement_text": "Who says online platforms gave them access to less mainstream cinema?",
+        "correct_person": "C",
+        "answer_evidence_quote": "tracking down independent documentaries or restored Japanese classics from the 1960s was almost impossible... Streaming libraries have broadened my cinematic taste",
+        "paraphrase_mapping": "'less mainstream cinema' -> 'independent documentaries or restored Japanese classics'; 'gave them access' -> 'broadened my cinematic taste enormously'.",
+        "distractor_trap_notes": "Person D mentions 'intimate courtroom drama', but does not claim those films were previously inaccessible."
+      },
+      {
+        "statement_number": 4,
+        "statement_text": "Who decides where to watch a movie based on its visual scale and genre?",
+        "correct_person": "D",
+        "answer_evidence_quote": "the choice depends entirely on the kind of film. A sweeping sci-fi epic... deserves a giant cinema screen... By contrast, an intimate courtroom drama... works wonderfully in my living room",
+        "paraphrase_mapping": "'visual scale and genre' -> 'sweeping sci-fi epic... massive cameras' vs. 'intimate courtroom drama or gentle romantic comedy'.",
+        "distractor_trap_notes": "Person C mentions 'superhero franchises and animated sequels', but as a complaint about limited local cinema programming rather than their own flexible viewing rule."
+      },
+      {
+        "statement_number": 5,
+        "statement_text": "Who mentions a helpful playback feature that makes unclear speech easier to follow?",
+        "correct_person": "B",
+        "answer_evidence_quote": "Streaming at home lets me turn on subtitles whenever dialogue is mumbled, adjust the volume properly",
+        "paraphrase_mapping": "'helpful playback feature' -> 'turn on subtitles'; 'unclear speech easier to follow' -> 'whenever dialogue is mumbled'.",
+        "distractor_trap_notes": "Person A mentions 'opening soundtrack fills the entire room', a sound trap that is about cinema immersion rather than unclear dialogue."
+      },
+      {
+        "statement_number": 6,
+        "statement_text": "Who admits that having too many options on streaming services can slow down picking a movie?",
+        "correct_person": "C",
+        "answer_evidence_quote": "even if the endless menus sometimes make choosing a film take twenty minutes.",
+        "paraphrase_mapping": "'having too many options' -> 'endless menus'; 'slow down picking a movie' -> 'make choosing a film take twenty minutes'.",
+        "distractor_trap_notes": "Person B mentions 'an entire month of films on demand', without complaining about decision fatigue."
+      },
+      {
+        "statement_number": 7,
+        "statement_text": "Who enjoys the collective emotional reactions of watching a film with a live crowd?",
+        "correct_person": "A",
+        "answer_evidence_quote": "alongside a room full of strangers who laugh and gasp together.",
+        "paraphrase_mapping": "'collective emotional reactions' -> 'laugh and gasp together'; 'live crowd' -> 'room full of strangers'.",
+        "distractor_trap_notes": "Person B also mentions sitting with others in a multiplex, but finds fellow audience members annoying rather than enjoyable."
+      }
+    ]
+  },
+  "part_4": {
+    "cefr_level": "B2-C1",
+    "topic": "Vertical farming and future food supply",
+    "article_title": "Harvesting the Sky: The Promise and Limits of Vertical Farming",
+    "instruction": "Read the article about vertical farming. Match each paragraph (1-7) to the most suitable heading (1-8). There is one extra heading that you do not need to use.",
+    "intro_paragraph_0": "Inside converted warehouses on the edges of Tokyo, London, and Newark, rows of lettuce and basil grow in glowing towers stretching ten metres toward the ceiling. Without a single handful of soil or a drop of natural rain, vertical farms promise year-round harvests right beside the cities that eat them. Yet after a decade of bold investment and several high-profile bankruptcies, agronomists are taking a more sober look at what indoor skyscraper farming can—and cannot—achieve.",
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "text": "Although the idea of stacking crops indoors sounds like pure science fiction, its appeal is rooted in urgent agricultural pressures. Traditional open-field farming depends on predictable seasons, fertile topsoil, and vast freshwater irrigation—all three of which are increasingly disrupted by heatwaves, prolonged droughts, and urban sprawl. At the same time, long-distance refrigerated supply chains lose a striking share of delicate leafy greens to spoilage before they ever reach supermarket shelves. Vertical farming emerged as an engineered response to those twin vulnerabilities, aiming to insulate food production from erratic weather while slashing transport miles.",
+        "correct_heading_id": 5,
+        "main_idea_summary": "Climate volatility, resource pressure on open fields, and long-distance spoilage explain why vertical farming attracted urgent interest.",
+        "answer_evidence_quote": "its appeal is rooted in urgent agricultural pressures... emerged as an engineered response to those twin vulnerabilities",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Concession opening ('Although... sounds like pure science fiction') pivots immediately to the real-world agricultural problems driving vertical farming."
+      },
+      {
+        "paragraph_number": 2,
+        "text": "Inside a modern controlled-environment facility, every variable of plant growth is calibrated with laboratory precision. Crops grow in stacked hydroponic or aeroponic trays, where nutrient-rich mist or recirculated water feeds bare roots directly, cutting water usage by up to ninety-five percent compared with conventional fields. Tunable LED strips deliver exact wavelengths of red and blue light, prompting plants to mature weeks faster and even adjusting the peppery bite of rocket or the aroma of basil. Sealed air-filtration systems keep insects out altogether, eliminating the need for chemical pesticides.",
+        "correct_heading_id": 1,
+        "main_idea_summary": "Precision control of water, nutrients, LED lighting, and sealed air allows indoor farms to grow cleaner, faster crops with minimal water.",
+        "answer_evidence_quote": "every variable of plant growth is calibrated with laboratory precision... cutting water usage by up to ninety-five percent... eliminating the need for chemical pesticides",
+        "distractor_trap_type": "detail_vs_global",
+        "distractor_notes": "Mentions 'rocket' and 'basil', tempting readers toward crop limits (Heading 6), whereas the paragraph explains the technical mechanics and environmental efficiencies."
+      },
+      {
+        "paragraph_number": 3,
+        "text": "Yet replacing free sunlight with artificial illumination carries a formidable price tag. Powering thousands of LED fixtures, climate-control chillers, and automated pumps around the clock makes electricity the single largest operating expense for any indoor farm. When global energy prices spiked sharply in recent years, several heavily funded vertical-farming start-ups found their unit costs soaring well above supermarket retail prices and were forced to close. Unless facilities run on cheap, abundant renewable power, their carbon footprint from electricity generation can actually exceed that of sunlit glasshouses.",
+        "correct_heading_id": 3,
+        "main_idea_summary": "Heavy electricity demand for lighting and climate control drives up costs, threatens business survival, and can undermine climate benefits.",
+        "answer_evidence_quote": "replacing free sunlight with artificial illumination carries a formidable price tag... electricity the single largest operating expense... forced to close",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Near-synonym pair with Heading 6 (biological limits on crop varieties): Paragraph 3 focuses strictly on energy costs and financial viability."
+      },
+      {
+        "paragraph_number": 4,
+        "text": "Beyond steep power bills, basic plant biology narrows what vertical farms can realistically put on our plates. Fast-growing, compact, high-margin crops—such as microgreens, herbs, spinach, and strawberries—thrive in shallow stacked trays and sell for enough per kilogram to justify indoor overheads. By contrast, calorie-dense staple crops like wheat, rice, maize, and potatoes require intense light, deep root systems, and vast horizontal acreage to produce modest economic returns. As agronomists frequently point out, indoor towers can supply crisp salads for urban diners, but they cannot feed the world's core caloric needs.",
+        "correct_heading_id": 6,
+        "main_idea_summary": "Biological and economic constraints restrict vertical farms to quick-growing greens and herbs rather than calorie-rich staple crops.",
+        "answer_evidence_quote": "basic plant biology narrows what vertical farms can realistically put on our plates... they cannot feed the world's core caloric needs.",
+        "distractor_trap_type": "near_synonym_pair",
+        "distractor_notes": "Paired closely with Heading 3; both address limitations, but Paragraph 4 is specifically about which crop types can and cannot be grown."
+      },
+      {
+        "paragraph_number": 5,
+        "text": "While early investors hoped vertical farms would compete directly with rural farmers in fertile valleys, the technology shines brightest in extreme environments where conventional agriculture barely exists. In arid Gulf states that import over eighty percent of their fresh produce, or in sub-Arctic towns cut off by winter blizzards, local indoor farms offer reliable access to fresh vitamins regardless of desert heat or frozen soil. Hospitals, cruise ships, and even space-agency research modules are adopting compact vertical units to guarantee fresh greens thousands of kilometres from the nearest farmland.",
+        "correct_heading_id": 8,
+        "main_idea_summary": "Vertical farming delivers its greatest practical value in harsh, remote, or import-dependent regions unsuitable for open-field agriculture.",
+        "answer_evidence_quote": "the technology shines brightest in extreme environments where conventional agriculture barely exists... guarantee fresh greens thousands of kilometres from the nearest farmland",
+        "distractor_trap_type": "concession_opening",
+        "distractor_notes": "Concession opening mentions competing with rural farmers in fertile valleys before pivoting to niche value in harsh and isolated locations."
+      },
+      {
+        "paragraph_number": 6,
+        "text": "Learning from the first wave of costly failures, surviving companies are rethinking both architecture and business models. Rather than building gleaming standalone skyscrapers from scratch, newer operators install modular growing racks directly inside supermarket distribution hubs or vacant underground car parks, capturing waste heat from nearby data centres to warm their trays. Others have pivoted away from selling lettuce altogether, focusing instead on high-value pharmaceutical plants, vanilla orchids, and uniform seedlings that are later transplanted into outdoor fields. Smarter integration is gradually replacing grand, standalone ambition.",
+        "correct_heading_id": 2,
+        "main_idea_summary": "Industry survivors are adapting by co-locating modular units with existing infrastructure and targeting specialized, higher-value crops.",
+        "answer_evidence_quote": "surviving companies are rethinking both architecture and business models... Smarter integration is gradually replacing grand, standalone ambition.",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'costly failures' (recalling Para 3), but the core theme is how companies are innovating and pivoting their business models."
+      },
+      {
+        "paragraph_number": 7,
+        "text": "Viewed without exaggerated commercial hype, vertical farming is unlikely to replace sun-drenched rural fields or traditional orchards anytime soon. Instead, food-systems analysts envision a layered global supply chain in which each agricultural method plays to its natural strengths: broadacre farms cultivate staple grains and pulses outdoors, sunlit greenhouses handle tomatoes and peppers, and urban vertical units deliver ultra-fresh herbs and leafy greens with minimal water waste. By complementing rather than displacing conventional agriculture, indoor farming can serve as a valuable shock absorber in an increasingly unpredictable climate.",
+        "correct_heading_id": 4,
+        "main_idea_summary": "Vertical farming's realistic future lies in complementing—not replacing—open-field farming and greenhouses within a diversified food system.",
+        "answer_evidence_quote": "envision a layered global supply chain in which each method plays to its strengths... complementing rather than displacing conventional agriculture",
+        "distractor_trap_type": "surface_keyword_bait",
+        "distractor_notes": "Mentions 'sunlit greenhouses' and 'water waste' (echoing earlier paragraphs), while the global main idea is a complementary, multi-layered future food system."
+      }
+    ],
+    "headings_pool": [
+      {
+        "heading_id": 1,
+        "text": "Precision indoor techniques that conserve water and space"
+      },
+      {
+        "heading_id": 2,
+        "text": "Adapting business models after early commercial setbacks"
+      },
+      {
+        "heading_id": 3,
+        "text": "The heavy energy costs threatening financial viability"
+      },
+      {
+        "heading_id": 4,
+        "text": "Finding a complementary role in future food systems"
+      },
+      {
+        "heading_id": 5,
+        "text": "Environmental and supply pressures driving indoor farming"
+      },
+      {
+        "heading_id": 6,
+        "text": "Why indoor towers cannot replace staple grain crops"
+      },
+      {
+        "heading_id": 7,
+        "text": "Consumer resistance to eating soil-free vegetables"
+      },
+      {
+        "heading_id": 8,
+        "text": "Where indoor farming proves most valuable today"
+      }
+    ],
+    "unused_distractor_heading_id": 7,
+    "unused_distractor_rationale": "Heading 7 ('Consumer resistance to eating soil-free vegetables') draws on the article's soil-free vocabulary, but no paragraph discusses shopper scepticism or taste rejection."
+  }
+}
