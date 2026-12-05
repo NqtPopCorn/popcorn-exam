@@ -1,0 +1,122 @@
+{
+  "test_id": "test03",
+  "cloudinary_folder": "aptis-listening/test03",
+  "total_uploaded": 19,
+  "generated_at": "2026-12-05T09:46:40.572Z",
+  "recordings": {
+    "test03_r01_p1_q01": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463983/aptis-listening/test03/test03_r01_p1_q01.mp3",
+      "duration": 18.984,
+      "bytes": 304172,
+      "format": "mp3"
+    },
+    "test03_r02_p1_q02": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463983/aptis-listening/test03/test03_r02_p1_q02.mp3",
+      "duration": 15.6,
+      "bytes": 250028,
+      "format": "mp3"
+    },
+    "test03_r03_p1_q03": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463983/aptis-listening/test03/test03_r03_p1_q03.mp3",
+      "duration": 15.936,
+      "bytes": 255404,
+      "format": "mp3"
+    },
+    "test03_r05_p1_q05": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463983/aptis-listening/test03/test03_r05_p1_q05.mp3",
+      "duration": 19.944,
+      "bytes": 319532,
+      "format": "mp3"
+    },
+    "test03_r07_p1_q06": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463985/aptis-listening/test03/test03_r07_p1_q06.mp3",
+      "duration": 16.368,
+      "bytes": 262316,
+      "format": "mp3"
+    },
+    "test03_r07_p1_q07": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463985/aptis-listening/test03/test03_r07_p1_q07.mp3",
+      "duration": 18.312,
+      "bytes": 293420,
+      "format": "mp3"
+    },
+    "test03_r09_p1_q08": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463985/aptis-listening/test03/test03_r09_p1_q08.mp3",
+      "duration": 14.64,
+      "bytes": 234668,
+      "format": "mp3"
+    },
+    "test03_r10_p1_q09": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463986/aptis-listening/test03/test03_r10_p1_q09.mp3",
+      "duration": 16.416,
+      "bytes": 263084,
+      "format": "mp3"
+    },
+    "test03_r10_p1_q10": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463988/aptis-listening/test03/test03_r10_p1_q10.mp3",
+      "duration": 18.36,
+      "bytes": 294188,
+      "format": "mp3"
+    },
+    "test03_r11_p1_q11": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463988/aptis-listening/test03/test03_r11_p1_q11.mp3",
+      "duration": 29.88,
+      "bytes": 478508,
+      "format": "mp3"
+    },
+    "test03_r12_p1_q12": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463988/aptis-listening/test03/test03_r12_p1_q12.mp3",
+      "duration": 23.928,
+      "bytes": 383276,
+      "format": "mp3"
+    },
+    "test03_r13_p1_q13": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463989/aptis-listening/test03/test03_r13_p1_q13.mp3",
+      "duration": 25.32,
+      "bytes": 405548,
+      "format": "mp3"
+    },
+    "test03_r14_p2_q14a": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463990/aptis-listening/test03/test03_r14_p2_q14a.mp3",
+      "duration": 21.144,
+      "bytes": 338732,
+      "format": "mp3"
+    },
+    "test03_r15_p2_q14b": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463991/aptis-listening/test03/test03_r15_p2_q14b.mp3",
+      "duration": 25.8,
+      "bytes": 413228,
+      "format": "mp3"
+    },
+    "test03_r16_p2_q14c": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463991/aptis-listening/test03/test03_r16_p2_q14c.mp3",
+      "duration": 21.12,
+      "bytes": 338348,
+      "format": "mp3"
+    },
+    "test03_r17_p2_q14d": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463992/aptis-listening/test03/test03_r17_p2_q14d.mp3",
+      "duration": 28.296,
+      "bytes": 453164,
+      "format": "mp3"
+    },
+    "test03_r18_p3_q15": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463997/aptis-listening/test03/test03_r18_p3_q15.mp3",
+      "duration": 99.336,
+      "bytes": 1589804,
+      "format": "mp3"
+    },
+    "test03_r19_p4_q16": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463997/aptis-listening/test03/test03_r19_p4_q16.mp3",
+      "duration": 78.576,
+      "bytes": 1257644,
+      "format": "mp3"
+    },
+    "test03_r20_p4_q17": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463997/aptis-listening/test03/test03_r20_p4_q17.mp3",
+      "duration": 76.68,
+      "bytes": 1227308,
+      "format": "mp3"
+    }
+  }
+}
