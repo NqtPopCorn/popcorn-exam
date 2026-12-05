@@ -1,8 +1,8 @@
 {
   "test_id": "test03",
   "cloudinary_folder": "aptis-listening/test03",
-  "total_uploaded": 19,
-  "generated_at": "2026-12-05T09:46:40.572Z",
+  "total_uploaded": 20,
+  "generated_at": "2026-12-05T09:59:20.668Z",
   "recordings": {
     "test03_r01_p1_q01": {
       "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463983/aptis-listening/test03/test03_r01_p1_q01.mp3",
@@ -20,6 +20,12 @@
       "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796463983/aptis-listening/test03/test03_r03_p1_q03.mp3",
       "duration": 15.936,
       "bytes": 255404,
+      "format": "mp3"
+    },
+    "test03_r04_p1_q04": {
+      "url": "https://res.cloudinary.com/duqjgrwdp/video/upload/v1796464757/aptis-listening/test03/test03_r04_p1_q04.mp3",
+      "duration": 22.944,
+      "bytes": 367532,
       "format": "mp3"
     },
     "test03_r05_p1_q05": {
