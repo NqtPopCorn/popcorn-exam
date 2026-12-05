@@ -1,0 +1,736 @@
+{
+  "test_id": "aptis_esol_general_listening_test_03",
+  "test_title": "APTIS ESOL General Listening Practice Test 03",
+  "exam_format": "APTIS ESOL General (2026)",
+  "schema_version": "1.0",
+  "language": "en",
+  "duration_minutes": 40,
+  "max_replays_per_recording": 2,
+  "total_tasks": 17,
+  "total_recordings": 20,
+  "tts_config": {
+    "target_wpm": 148,
+    "accent_distribution_recordings": {
+      "en-GB": 14,
+      "en-AU": 2,
+      "en-IE": 1,
+      "en-US": 2,
+      "en-IN": 1
+    },
+    "gb_ratio_percent": 70.0
+  },
+  "parts": {
+    "part_1": {
+      "part_number": 1,
+      "part_title": "Information Recognition",
+      "cefr_range": "A1-A2",
+      "task_count": 13,
+      "recording_count": 13,
+      "tasks": [
+        {
+          "task_number": 1,
+          "recording_id": "T03_P1_Q01",
+          "context_topic": "Clinic appointment rescheduling",
+          "cefr_level": "A1",
+          "speakers": [
+            {
+              "role": "Clinic Receptionist",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-01"
+            }
+          ],
+          "transcript": "Hello, this is Sarah calling from Elm Street Dental Clinic about your check-up tomorrow. You were booked in for ten fifteen, and I know you asked about two o'clock in the afternoon, which is sadly full. Actually, Dr Patel has a free slot at eleven thirty, so I've moved you there.",
+          "question": "What time is the patient's dental appointment tomorrow?",
+          "options": {
+            "A": "10:15",
+            "B": "11:30",
+            "C": "14:00"
+          },
+          "correct_option": "B",
+          "answer_evidence_quote": "Dr Patel has a free slot at eleven thirty, so I've moved you there.",
+          "distractor_notes": "A (10:15) was the original booking; C (14:00) was requested by the patient but explicitly rejected as 'sadly full'.",
+          "word_count": 52,
+          "estimated_duration_seconds": 21,
+          "correct_answer": "11:30"
+        },
+        {
+          "task_number": 2,
+          "recording_id": "T03_P1_Q02",
+          "context_topic": "Parcel delivery drop-off",
+          "cefr_level": "A1",
+          "speakers": [
+            {
+              "role": "Delivery Driver",
+              "gender": "Male",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-M-01"
+            }
+          ],
+          "transcript": "Hi there, I've just tried delivering your parcel to twenty-two Oak Road. I was going to leave it on the front porch, but it's pouring with rain. I knocked at number fourteen next door, though nobody answered. In the end, I tucked it safely inside your garden shed instead.",
+          "question": "Where did the driver leave the parcel?",
+          "options": {
+            "A": "On the front porch",
+            "B": "With a neighbour",
+            "C": "In the garden shed"
+          },
+          "correct_option": "C",
+          "answer_evidence_quote": "In the end, I tucked it safely inside your garden shed instead.",
+          "distractor_notes": "A (front porch) was rejected due to heavy rain; B (neighbour at number 14) failed because nobody answered.",
+          "word_count": 50,
+          "estimated_duration_seconds": 20,
+          "correct_answer": "In the garden shed"
+        },
+        {
+          "task_number": 3,
+          "recording_id": "T03_P1_Q03",
+          "context_topic": "Birthday party gift",
+          "cefr_level": "A1",
+          "speakers": [
+            {
+              "role": "Friend",
+              "gender": "Female",
+              "accent": "en-AU",
+              "voice_profile_code": "en-AU-F-01"
+            }
+          ],
+          "transcript": "Hey Mia, just a quick update on Hannah's birthday present for Saturday's party. I nearly bought that wool scarf we saw, then remembered she already owns five. Mark beat us to the Italian cookbook, too. So I went ahead and grabbed two jazz concert tickets, which she'll love.",
+          "question": "What did the speaker buy for Hannah's birthday?",
+          "options": {
+            "A": "Concert tickets",
+            "B": "A wool scarf",
+            "C": "A cookbook"
+          },
+          "correct_option": "A",
+          "answer_evidence_quote": "So I went ahead and grabbed two jazz concert tickets, which she'll love.",
+          "distractor_notes": "B (wool scarf) was considered but dropped because Hannah already owns five; C (cookbook) was already purchased by Mark.",
+          "word_count": 48,
+          "estimated_duration_seconds": 19,
+          "correct_answer": "Concert tickets"
+        },
+        {
+          "task_number": 4,
+          "recording_id": "T03_P1_Q04",
+          "context_topic": "Train station platform announcement",
+          "cefr_level": "A1",
+          "speakers": [
+            {
+              "role": "Station Announcer",
+              "gender": "Male",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-M-02"
+            }
+          ],
+          "transcript": "May I have your attention, please? This is a platform alteration for the eight forty express train to Oxford. This service usually departs from platform four, and was briefly listed on platform two. Due to a signal check, please make your way to platform six for immediate boarding.",
+          "question": "Which platform will the 8:40 train to Oxford leave from?",
+          "options": {
+            "A": "Platform 2",
+            "B": "Platform 4",
+            "C": "Platform 6"
+          },
+          "correct_option": "C",
+          "answer_evidence_quote": "Due to a signal check, please make your way to platform six for immediate boarding.",
+          "distractor_notes": "B (Platform 4) is the usual platform; A (Platform 2) was an earlier temporary listing superseded by Platform 6.",
+          "word_count": 48,
+          "estimated_duration_seconds": 19,
+          "correct_answer": "Platform 6"
+        },
+        {
+          "task_number": 5,
+          "recording_id": "T03_P1_Q05",
+          "context_topic": "Hotel room rate",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Hotel Clerk",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-02"
+            }
+          ],
+          "transcript": "Good afternoon, Mr Evans, calling from Harbour View Hotel regarding your Thursday stay. Our standard rooms are eighty-five pounds, and the sea-view room you requested normally costs one hundred and fifteen. Because you're a returning guest, I've applied our weekday discount, bringing your sea-view room down to ninety-five pounds.",
+          "question": "How much will Mr Evans pay for his room?",
+          "options": {
+            "A": "£85",
+            "B": "£95",
+            "C": "£115"
+          },
+          "correct_option": "B",
+          "answer_evidence_quote": "bringing your sea-view room down to ninety-five pounds.",
+          "distractor_notes": "A (£85) is for a standard room rather than the requested sea-view room; C (£115) is the undiscounted regular price.",
+          "word_count": 53,
+          "estimated_duration_seconds": 21,
+          "correct_answer": "£95"
+        },
+        {
+          "task_number": 6,
+          "recording_id": "T03_P1_Q06",
+          "context_topic": "Evening language class schedule",
+          "cefr_level": "A1",
+          "speakers": [
+            {
+              "role": "Language Tutor",
+              "gender": "Female",
+              "accent": "en-IE",
+              "voice_profile_code": "en-IE-F-01"
+            }
+          ],
+          "transcript": "Hi everyone, it's Niamh from the Spanish conversation group. We normally meet on Tuesdays, and I did suggest shifting to Wednesday this week because of the library repair work. However, half the class can't make Wednesday, so let's meet on Thursday evening at seven instead.",
+          "question": "On which day will the Spanish group meet this week?",
+          "options": {
+            "A": "Tuesday",
+            "B": "Wednesday",
+            "C": "Thursday"
+          },
+          "correct_option": "C",
+          "answer_evidence_quote": "so let's meet on Thursday evening at seven instead.",
+          "distractor_notes": "A (Tuesday) is the usual day affected by repair work; B (Wednesday) was proposed but rejected because half the class cannot attend.",
+          "word_count": 45,
+          "estimated_duration_seconds": 18,
+          "correct_answer": "Thursday"
+        },
+        {
+          "task_number": 7,
+          "recording_id": "T03_P1_Q07",
+          "context_topic": "Restaurant table booking",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Customer",
+              "gender": "Male",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-M-03"
+            }
+          ],
+          "transcript": "Hello, I have a dinner reservation under Liam Brooks for Friday night. I originally booked a table for six people, then my two cousins had to cancel. Wait, sorry—my colleague Dan just texted to say he's joining us, so could you change the booking to five, please?",
+          "question": "How many people will be at the dinner table?",
+          "options": {
+            "A": "Five",
+            "B": "Four",
+            "C": "Six"
+          },
+          "correct_option": "A",
+          "answer_evidence_quote": "so could you change the booking to five, please?",
+          "distractor_notes": "C (Six) was the initial reservation; B (Four) is the intermediate count after two cousins cancelled before a colleague joined.",
+          "word_count": 48,
+          "estimated_duration_seconds": 19,
+          "correct_answer": "Five"
+        },
+        {
+          "task_number": 8,
+          "recording_id": "T03_P1_Q08",
+          "context_topic": "Item left at a café",
+          "cefr_level": "A1",
+          "speakers": [
+            {
+              "role": "Friend",
+              "gender": "Male",
+              "accent": "en-US",
+              "voice_profile_code": "en-US-M-01"
+            }
+          ],
+          "transcript": "Hey Chloe, I just got home from the café and thought I'd left my reading glasses behind. Turns out they were at the bottom of my backpack next to my notebook. What's actually missing is my phone charger—could you ask the barista if it's still near our table?",
+          "question": "What did the speaker leave behind at the café?",
+          "options": {
+            "A": "His reading glasses",
+            "B": "His phone charger",
+            "C": "His notebook"
+          },
+          "correct_option": "B",
+          "answer_evidence_quote": "What's actually missing is my phone charger",
+          "distractor_notes": "A (reading glasses) and C (notebook) were both found inside the speaker's backpack.",
+          "word_count": 49,
+          "estimated_duration_seconds": 20,
+          "correct_answer": "His phone charger"
+        },
+        {
+          "task_number": 9,
+          "recording_id": "T03_P1_Q09",
+          "context_topic": "Weekend hike weather advice",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Hiking Organiser",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-03"
+            }
+          ],
+          "transcript": "Hi Sam, I just checked the updated forecast for Sunday's coastal walk. Earlier reports warned of heavy rain, and there's snow up in the northern hills, but our trail should stay completely dry. It's going to be freezing and very windy, though, so definitely pack a windproof jacket.",
+          "question": "What weather is expected on Sunday's coastal walk?",
+          "options": {
+            "A": "Heavy rain",
+            "B": "Snow",
+            "C": "Strong wind"
+          },
+          "correct_option": "C",
+          "answer_evidence_quote": "It's going to be freezing and very windy, though",
+          "distractor_notes": "A (heavy rain) was an outdated forecast now superseded by 'completely dry'; B (snow) is only in the northern hills, not on their coastal trail.",
+          "word_count": 48,
+          "estimated_duration_seconds": 19,
+          "correct_answer": "Strong wind"
+        },
+        {
+          "task_number": 10,
+          "recording_id": "T03_P1_Q10",
+          "context_topic": "Sports centre opening hours",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Leisure Centre Manager",
+              "gender": "Male",
+              "accent": "en-IN",
+              "voice_profile_code": "en-IN-M-01"
+            }
+          ],
+          "transcript": "Hello members, this is a quick announcement from Riverside Sports Centre. Until now, the swimming pool has opened at seven in the morning. We had planned to move that forward to six thirty, but following your feedback, we're actually opening the pool at six a.m. starting Monday.",
+          "question": "What time will the swimming pool open from Monday?",
+          "options": {
+            "A": "6:00 a.m.",
+            "B": "6:30 a.m.",
+            "C": "7:00 a.m."
+          },
+          "correct_option": "A",
+          "answer_evidence_quote": "we're actually opening the pool at six a.m. starting Monday.",
+          "distractor_notes": "C (7:00 a.m.) is the old opening time; B (6:30 a.m.) was an earlier plan changed after member feedback.",
+          "word_count": 48,
+          "estimated_duration_seconds": 19,
+          "correct_answer": "6:00 a.m."
+        },
+        {
+          "task_number": 11,
+          "recording_id": "T03_P1_Q11",
+          "context_topic": "Reason for changing jobs",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Colleague",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-04"
+            }
+          ],
+          "transcript": "I know everyone at the office assumes I'm leaving because of the forty-minute train commute, or because the pay rise this year was pretty modest. Honestly, I didn't mind the journey—I used it to read—and the salary covered my bills comfortably enough. What really pushed me to resign was realising I'd been doing the exact same routine tasks for three years with zero chance of training in data analytics.",
+          "question": "Why did the woman decide to leave her job?",
+          "options": {
+            "A": "Her daily journey to work was too tiring.",
+            "B": "She lacked opportunities to develop new skills.",
+            "C": "Her salary was no longer sufficient."
+          },
+          "correct_option": "B",
+          "answer_evidence_quote": "doing the exact same routine tasks for three years with zero chance of training in data analytics.",
+          "distractor_notes": "A (commute) is dismissed because she didn't mind it and used it to read; C (salary) is negated as it 'covered my bills comfortably enough'.",
+          "word_count": 72,
+          "estimated_duration_seconds": 29,
+          "correct_answer": "She lacked opportunities to develop new skills."
+        },
+        {
+          "task_number": 12,
+          "recording_id": "T03_P1_Q12",
+          "context_topic": "Identifying speaker relationship",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Property Owner",
+              "gender": "Male",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-M-04"
+            }
+          ],
+          "transcript": "Hi Sophie, it's David calling about Flat 4B. Thanks for sending over the photos of the kitchen tap—I've already booked a plumber to fix it on Wednesday morning at my expense, so you won't need to pay a penny. Also, since your current twelve-month tenancy ends next month, let me know if you'd like to renew at the same rent. I'd much rather keep a reliable tenant than go through an agency again.",
+          "question": "Who is David in relation to Sophie?",
+          "options": {
+            "A": "Her flatmate",
+            "B": "Her estate agent",
+            "C": "Her landlord"
+          },
+          "correct_option": "C",
+          "answer_evidence_quote": "let me know if you'd like to renew at the same rent. I'd much rather keep a reliable tenant than go through an agency again.",
+          "distractor_notes": "A (flatmate) is ruled out because he pays for repairs 'at my expense' and calls her a tenant; B (estate agent) is explicitly contrasted with 'than go through an agency again'.",
+          "word_count": 75,
+          "estimated_duration_seconds": 30,
+          "correct_answer": "Her landlord"
+        },
+        {
+          "task_number": 13,
+          "recording_id": "T03_P1_Q13",
+          "context_topic": "Reason for postponing a family visit",
+          "cefr_level": "A2",
+          "speakers": [
+            {
+              "role": "Sibling",
+              "gender": "Female",
+              "accent": "en-US",
+              "voice_profile_code": "en-US-F-01"
+            }
+          ],
+          "transcript": "Hey Luke, I'm really sorry, but I have to push back our weekend trip to Mom and Dad's by a week. Don't worry, the garage finally fixed my car brakes yesterday, and that nasty cold I had is completely gone. The trouble is my manager just moved our client presentation forward to Monday morning, so I'll have to spend Saturday and Sunday finishing the slides instead.",
+          "question": "Why does the speaker need to postpone visiting her parents?",
+          "options": {
+            "A": "She has to prepare for an urgent work deadline.",
+            "B": "Her car is still being repaired at the garage.",
+            "C": "She has not recovered from a cold yet."
+          },
+          "correct_option": "A",
+          "answer_evidence_quote": "my manager just moved our client presentation forward to Monday morning, so I'll have to spend Saturday and Sunday finishing the slides instead.",
+          "distractor_notes": "B (car repair) was already completed yesterday; C (cold) is explicitly negated as 'completely gone'.",
+          "word_count": 66,
+          "estimated_duration_seconds": 27,
+          "correct_answer": "She has to prepare for an urgent work deadline."
+        }
+      ]
+    },
+    "part_2": {
+      "part_number": 2,
+      "part_title": "Information Matching",
+      "cefr_range": "A2-B1",
+      "task_number": 14,
+      "topic": "The internet",
+      "recording_count": 4,
+      "instruction": "Four people are talking about the internet. Complete the sentences below by matching each speaker (A–D) to the correct option (A–F). Two options are not used.",
+      "options_pool": [
+        {
+          "option_id": "A",
+          "text": "Uses it primarily to pick up practical abilities"
+        },
+        {
+          "option_id": "B",
+          "text": "Feels overwhelmed by constant digital notifications"
+        },
+        {
+          "option_id": "C",
+          "text": "Relies on it to maintain distant personal bonds"
+        },
+        {
+          "option_id": "D",
+          "text": "Prefers comparing prices before making purchases"
+        },
+        {
+          "option_id": "E",
+          "text": "Worries about the accuracy of online news"
+        },
+        {
+          "option_id": "F",
+          "text": "Enjoys streaming live entertainment in the evenings"
+        }
+      ],
+      "unused_distractor_options": [
+        "B",
+        "F"
+      ],
+      "speakers_recordings": [
+        {
+          "speaker_label": "Speaker A",
+          "recording_id": "T03_P2_Q14_A",
+          "speakers": [
+            {
+              "role": "Speaker A",
+              "gender": "Male",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-M-05"
+            }
+          ],
+          "transcript": "Whenever something breaks around my house, my first instinct is to search for a step-by-step video guide. Last month I replaced a leaking kitchen valve without hiring a plumber, and this week I've been teaching myself how to bake sourdough bread and write basic spreadsheet formulas. Sure, I occasionally check headlines, but for me the web is basically an endless hands-on workshop.",
+          "correct_option": "A",
+          "answer_evidence_quote": "Last month I replaced a leaking kitchen valve without hiring a plumber, and this week I've been teaching myself how to bake sourdough bread and write basic spreadsheet formulas.",
+          "distractor_notes": "Paraphrases 'pick up practical abilities' via concrete DIY/cooking/spreadsheet examples. Mentions 'check headlines' casually as a minor distractor for E.",
+          "word_count": 65,
+          "estimated_duration_seconds": 26,
+          "correct_answer": "Uses it primarily to pick up practical abilities"
+        },
+        {
+          "speaker_label": "Speaker B",
+          "recording_id": "T03_P2_Q14_B",
+          "speakers": [
+            {
+              "role": "Speaker B",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-05"
+            }
+          ],
+          "transcript": "Two years ago my sister emigrated to Canada and my closest university friend moved to Singapore. Without video calls and shared photo albums, we would have drifted apart ages ago. Every Sunday morning we grab coffee on screen and catch up on ordinary family moments. I rarely bother with online shopping or films, because staying close to the people I love matters far more.",
+          "correct_option": "C",
+          "answer_evidence_quote": "Without video calls and shared photo albums, we would have drifted apart ages ago. Every Sunday morning we grab coffee on screen and catch up",
+          "distractor_notes": "Paraphrases 'maintain distant personal bonds'. Explicitly negates D ('rarely bother with online shopping') and F ('or films').",
+          "word_count": 64,
+          "estimated_duration_seconds": 26,
+          "correct_answer": "Relies on it to maintain distant personal bonds"
+        },
+        {
+          "speaker_label": "Speaker C",
+          "recording_id": "T03_P2_Q14_C",
+          "speakers": [
+            {
+              "role": "Speaker C",
+              "gender": "Male",
+              "accent": "en-AU",
+              "voice_profile_code": "en-AU-M-01"
+            }
+          ],
+          "transcript": "I almost never walk into a high-street shop anymore without doing my homework on my phone first. Before I spend money on anything—from running shoes to a toaster—I open four or five retail tabs, read customer ratings, and check whether a seasonal markdown is coming up. My mates tease me for taking ages, yet I've saved hundreds of dollars simply by refusing to overpay.",
+          "correct_option": "D",
+          "answer_evidence_quote": "I open four or five retail tabs, read customer ratings, and check whether a seasonal markdown is coming up.",
+          "distractor_notes": "Paraphrases 'comparing prices before making purchases' without reusing the words 'comparing', 'prices', or 'purchases'.",
+          "word_count": 67,
+          "estimated_duration_seconds": 27,
+          "correct_answer": "Prefers comparing prices before making purchases"
+        },
+        {
+          "speaker_label": "Speaker D",
+          "recording_id": "T03_P2_Q14_D",
+          "speakers": [
+            {
+              "role": "Speaker D",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-06"
+            }
+          ],
+          "transcript": "What bothers me most about scrolling through my feed is how effortlessly misleading stories go viral. Half the time a dramatic post turns out to be an outdated clip or a completely twisted quote. I've got into the habit of verifying every major claim against two independent broadcasters before I repeat it. Honestly, it's exhausting never knowing at a glance what's genuine.",
+          "correct_option": "E",
+          "answer_evidence_quote": "how effortlessly misleading stories go viral. Half the time a dramatic post turns out to be an outdated clip or a completely twisted quote.",
+          "distractor_notes": "Paraphrases 'worries about the accuracy of online news'. Uses 'exhausting' as a mild lexical lure for B ('overwhelmed'), though the cause is misinformation, not notifications.",
+          "word_count": 62,
+          "estimated_duration_seconds": 25,
+          "correct_answer": "Worries about the accuracy of online news"
+        }
+      ]
+    },
+    "part_3": {
+      "part_number": 3,
+      "part_title": "Opinion Matching",
+      "cefr_range": "B1-B2",
+      "task_number": 15,
+      "topic": "Politics",
+      "recording_id": "T03_P3_Q15",
+      "recording_count": 1,
+      "instruction": "Listen to a man and a woman discussing politics. Read the statements below and decide who expresses each opinion: the Man, the Woman, or Both.",
+      "speakers": [
+        {
+          "role": "Woman",
+          "gender": "Female",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-F-07"
+        },
+        {
+          "role": "Man",
+          "gender": "Male",
+          "accent": "en-GB",
+          "voice_profile_code": "en-GB-M-06"
+        }
+      ],
+      "dialogue_turns": [
+        {
+          "turn": 1,
+          "speaker": "Woman",
+          "voice_profile_code": "en-GB-F-07",
+          "text": "Did you see the turnout figures from last week's regional election? Barely a third of under-twenty-fives bothered showing up."
+        },
+        {
+          "turn": 2,
+          "speaker": "Man",
+          "voice_profile_code": "en-GB-M-06",
+          "text": "I did, and honestly it's no surprise. Young people care deeply about housing and climate, yet traditional parties barely speak their language."
+        },
+        {
+          "turn": 3,
+          "speaker": "Woman",
+          "voice_profile_code": "en-GB-F-07",
+          "text": "Exactly—they're not lazy, they just feel completely disconnected from the main party manifestos."
+        },
+        {
+          "turn": 4,
+          "speaker": "Man",
+          "voice_profile_code": "en-GB-M-06",
+          "text": "That's why I'm starting to think we should follow Australia's lead and make voting legally compulsory, with a small fine if you skip it."
+        },
+        {
+          "turn": 5,
+          "speaker": "Woman",
+          "voice_profile_code": "en-GB-F-07",
+          "text": "Oh, I'm not convinced about that at all. Forcing reluctant citizens into a polling booth doesn't solve apathy—they'll just tick a random box."
+        },
+        {
+          "turn": 6,
+          "speaker": "Man",
+          "voice_profile_code": "en-GB-M-06",
+          "text": "Maybe a few would, sure, but at least politicians would have to appeal to everyone instead of only courting older reliable voters."
+        },
+        {
+          "turn": 7,
+          "speaker": "Woman",
+          "voice_profile_code": "en-GB-F-07",
+          "text": "Still, I'd rather improve how we actually debate issues. Social media has turned politics into a shouting match where outrage beats nuance every single time."
+        },
+        {
+          "turn": 8,
+          "speaker": "Man",
+          "voice_profile_code": "en-GB-M-06",
+          "text": "Hold on, isn't that a bit one-sided? Online platforms have also let grassroots campaigners organise without waiting for permission from big newspaper editors."
+        },
+        {
+          "turn": 9,
+          "speaker": "Woman",
+          "voice_profile_code": "en-GB-F-07",
+          "text": "Fair point, though I think the polarising algorithms still do far more damage than good overall."
+        },
+        {
+          "turn": 10,
+          "speaker": "Man",
+          "voice_profile_code": "en-GB-M-06",
+          "text": "Well, speaking of newspapers, what frustrates me is how little attention they give to local council elections."
+        },
+        {
+          "turn": 11,
+          "speaker": "Woman",
+          "voice_profile_code": "en-GB-F-07",
+          "text": "You're so right. Local councillors decide bus routes, libraries, and bin collections, yet you can barely find a single article explaining who's standing."
+        },
+        {
+          "turn": 12,
+          "speaker": "Man",
+          "voice_profile_code": "en-GB-M-06",
+          "text": "Totally—if local journalism covered council races properly, people might actually realise their vote changes their daily street."
+        }
+      ],
+      "full_transcript": "Woman: Did you see the turnout figures from last week's regional election? Barely a third of under-twenty-fives bothered showing up. Man: I did, and honestly it's no surprise. Young people care deeply about housing and climate, yet traditional parties barely speak their language. Woman: Exactly—they're not lazy, they just feel completely disconnected from the main party manifestos. Man: That's why I'm starting to think we should follow Australia's lead and make voting legally compulsory, with a small fine if you skip it. Woman: Oh, I'm not convinced about that at all. Forcing reluctant citizens into a polling booth doesn't solve apathy—they'll just tick a random box. Man: Maybe a few would, sure, but at least politicians would have to appeal to everyone instead of only courting older reliable voters. Woman: Still, I'd rather improve how we actually debate issues. Social media has turned politics into a shouting match where outrage beats nuance every single time. Man: Hold on, isn't that a bit one-sided? Online platforms have also let grassroots campaigners organise without waiting for permission from big newspaper editors. Woman: Fair point, though I think the polarising algorithms still do far more damage than good overall. Man: Well, speaking of newspapers, what frustrates me is how little attention they give to local council elections. Woman: You're so right. Local councillors decide bus routes, libraries, and bin collections, yet you can barely find a single article explaining who's standing. Man: Totally—if local journalism covered council races properly, people might actually realise their vote changes their daily street.",
+      "turn_count": 12,
+      "word_count": 250,
+      "estimated_duration_seconds": 101,
+      "statements": [
+        {
+          "statement_number": 1,
+          "statement": "Young voters feel alienated from traditional political parties.",
+          "correct_option": "Both",
+          "correct_answer": "Both",
+          "answer_evidence_quote": "Man: 'traditional parties barely speak their language.' / Woman: 'Exactly—they're not lazy, they just feel completely disconnected from the main party manifestos.'",
+          "distractor_notes": "Both speakers explicitly agree on this point, distinguishing between caring about issues and feeling disconnected from formal parties."
+        },
+        {
+          "statement_number": 2,
+          "statement": "Voting in elections should be required by law.",
+          "correct_option": "Man",
+          "correct_answer": "Man",
+          "answer_evidence_quote": "Man: 'we should follow Australia's lead and make voting legally compulsory, with a small fine if you skip it.'",
+          "distractor_notes": "The Woman directly rejects compulsory voting ('I'm not convinced about that at all. Forcing reluctant citizens... doesn't solve apathy')."
+        },
+        {
+          "statement_number": 3,
+          "statement": "Social media has done more harm than good to political discussion.",
+          "correct_option": "Woman",
+          "correct_answer": "Woman",
+          "answer_evidence_quote": "Woman: 'I think the polarising algorithms still do far more damage than good overall.'",
+          "distractor_notes": "The Man pushes back ('isn't that a bit one-sided?') and highlights how online platforms help grassroots campaigners organise."
+        },
+        {
+          "statement_number": 4,
+          "statement": "Local council elections deserve much greater media coverage.",
+          "correct_option": "Both",
+          "correct_answer": "Both",
+          "answer_evidence_quote": "Man: 'what frustrates me is how little attention they give to local council elections.' / Woman: 'You're so right... you can barely find a single article explaining who's standing.'",
+          "distractor_notes": "Both speakers express frustration with the lack of reporting on local elections despite their impact on everyday services."
+        }
+      ]
+    },
+    "part_4": {
+      "part_number": 4,
+      "part_title": "Inference and Attitude",
+      "cefr_range": "B2-C1",
+      "task_count": 2,
+      "recording_count": 2,
+      "tasks": [
+        {
+          "task_number": 16,
+          "recording_id": "T03_P4_Q16",
+          "topic": "A research into happiness",
+          "cefr_level": "B2-C1",
+          "speakers": [
+            {
+              "role": "Psychology Researcher",
+              "gender": "Female",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-F-08"
+            }
+          ],
+          "transcript": "Over the past decade, my team tracked four thousand adults to understand what genuinely sustains long-term happiness. If you walk into any bookshop today, you'll find shelves of glossy manuals promising eternal bliss through five-minute morning mantras or cold showers. I've always found that industry rather cynical—it packages a deeply complex human state into neat commercial formulas that rarely survive a stressful Tuesday. Still, I have to admit my own early assumptions weren't much better. When we launched the project, I was convinced that major milestones—promotions, buying a larger home, or crossing an income bracket—would leave the clearest mark on life satisfaction. In reality, once basic financial security was met, the emotional lift from a pay rise faded within months as people quietly upgraded their expectations. What caught me completely off guard was the sheer weight of unremarkable daily exchanges. Participants who chatted regularly with a neighbour, shared unhurried meals with friends, or volunteered a couple of hours a week consistently outscored wealthier peers who worked in isolation. Even brief, friendly conversations with local shopkeepers nudged mood ratings upward. Looking back, the study hasn't handed us a miracle recipe; instead, it gently reminds us that contentment is less about chasing grand peaks and far more about tending to ordinary social fabric.",
+          "questions": [
+            {
+              "question_id": "16.1",
+              "question": "What is the speaker's attitude towards commercial self-help books on happiness?",
+              "options": {
+                "A": "She is sceptical of their oversimplified promises.",
+                "B": "She believes their morning routines work well for busy people.",
+                "C": "She thinks they accurately summarise academic psychology."
+              },
+              "correct_option": "A",
+              "answer_evidence_quote": "I've always found that industry rather cynical—it packages a deeply complex human state into neat commercial formulas that rarely survive a stressful Tuesday.",
+              "distractor_notes": "B misinterprets her mention of 'five-minute morning mantras' (used sarcastically); C contradicts her contrast between commercial formulas and her team's ten-year study.",
+              "correct_answer": "She is sceptical of their oversimplified promises."
+            },
+            {
+              "question_id": "16.2",
+              "question": "What surprised the speaker most about her team's findings?",
+              "options": {
+                "A": "How quickly volunteers dropped out of the ten-year project.",
+                "B": "How strongly everyday social contact predicted lasting contentment.",
+                "C": "How little basic financial security mattered to participants."
+              },
+              "correct_option": "B",
+              "answer_evidence_quote": "What caught me completely off guard was the sheer weight of unremarkable daily exchanges.",
+              "distractor_notes": "A is never mentioned; C reverses the transcript, which specifies that income lifts faded only 'once basic financial security was met'.",
+              "correct_answer": "How strongly everyday social contact predicted lasting contentment."
+            }
+          ],
+          "word_count": 216,
+          "estimated_duration_seconds": 88
+        },
+        {
+          "task_number": 17,
+          "recording_id": "T03_P4_Q17",
+          "topic": "Life after university",
+          "cefr_level": "B2-C1",
+          "speakers": [
+            {
+              "role": "Recent Graduate",
+              "gender": "Male",
+              "accent": "en-GB",
+              "voice_profile_code": "en-GB-M-07"
+            }
+          ],
+          "transcript": "People love telling students that graduation day is the start of total freedom, yet nobody warns you how strangely disorienting that sudden silence feels. For sixteen years, life runs on clear terms, essay deadlines, and exam grades telling you whether you're on track. Then, overnight, the timetable vanishes and you're left staring at an empty calendar in a shared flat wondering what adulthood is supposed to look like. Looking back at my first twelve months out of university, the biggest mistake I made wasn't taking a junior admin role unrelated to my degree—it was spending every evening scrolling through former classmates' career announcements online. Seeing old friends land prestigious graduate schemes convinced me I'd somehow fallen behind, which drained all the joy out of learning at my own pace. Only much later did I discover that half of them were quietly miserable and plotting career switches of their own. If I could talk to anyone collecting a diploma this summer, I'd urge them to drop the pressure of finding a lifelong calling on day one. Your first job doesn't have to be a grand statement about who you are. Treat it like a paid experiment: notice what energises you, learn what drains you, and give yourself permission to pivot without panic.",
+          "questions": [
+            {
+              "question_id": "17.1",
+              "question": "What does the speaker regret most about his first year after graduating?",
+              "options": {
+                "A": "Accepting an entry-level job outside his field of study.",
+                "B": "Losing touch with his former university classmates.",
+                "C": "Comparing his progress against his peers' online updates."
+              },
+              "correct_option": "C",
+              "answer_evidence_quote": "the biggest mistake I made wasn't taking a junior admin role unrelated to my degree—it was spending every evening scrolling through former classmates' career announcements online.",
+              "distractor_notes": "A is explicitly ruled out ('wasn't taking a junior admin role'); B is false because he still followed their updates and later learned how they felt.",
+              "correct_answer": "Comparing his progress against his peers' online updates."
+            },
+            {
+              "question_id": "17.2",
+              "question": "What main advice does the speaker give to new graduates?",
+              "options": {
+                "A": "Hold out until they secure a prestigious graduate scheme.",
+                "B": "Treat early employment as a flexible way to learn what suits them.",
+                "C": "Create a strict weekly timetable to replace university deadlines."
+              },
+              "correct_option": "B",
+              "answer_evidence_quote": "Treat it like a paid experiment: notice what energises you, learn what drains you, and give yourself permission to pivot without panic.",
+              "distractor_notes": "A contradicts his warning to drop the pressure of finding a lifelong calling immediately; C misuses his earlier mention of missing university timetables.",
+              "correct_answer": "Treat early employment as a flexible way to learn what suits them."
+            }
+          ],
+          "word_count": 212,
+          "estimated_duration_seconds": 86
+        }
+      ]
+    }
+  }
+}
